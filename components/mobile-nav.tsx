@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
-export function MobileNav() {
+import type { MenuGroup } from "@/lib/catalogue";
+export function MobileNav({ groups }: { groups: MenuGroup[] }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="mobile-nav">
@@ -14,8 +15,36 @@ export function MobileNav() {
       </button>
       {open && (
         <nav id="mobile-menu" aria-label="Mobile navigation">
+          <details className="mobile-products">
+            <summary>
+              Products <span>+</span>
+            </summary>
+            <a href="/catalogue/" onClick={() => setOpen(false)}>
+              Search the complete catalogue ↗
+            </a>
+            {groups.map((g) => (
+              <details key={g.id}>
+                <summary>
+                  {g.name}
+                  <span>+</span>
+                </summary>
+                {g.categories.map((c) => (
+                  <a
+                    href={`/catalogue/${c.slug}/`}
+                    key={c.slug}
+                    onClick={() => setOpen(false)}
+                  >
+                    {c.name}
+                    <small>{c.count}</small>
+                  </a>
+                ))}
+              </details>
+            ))}
+            <a href="/products/" onClick={() => setOpen(false)}>
+              Compare solution families ↗
+            </a>
+          </details>
           {[
-            ["Products", "/products/"],
             ["Services", "/services/"],
             ["About us", "/about/"],
             ["Resources", "/resources/"],

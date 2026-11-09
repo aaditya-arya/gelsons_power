@@ -3,6 +3,14 @@ import { notFound } from "next/navigation";
 import { ArrowUpRight, Check, Phone } from "lucide-react";
 import { categories, phone, SITE_URL } from "@/lib/content";
 import { Breadcrumbs, SectionLabel, Faq, CTA } from "@/components/site";
+import { CatalogueBrowser } from "@/components/catalogue-browser";
+import {
+  catalogueCategories,
+  catalogueGroups,
+  familyForOverview,
+  getFamilyProducts,
+  productCards,
+} from "@/lib/catalogue";
 export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }));
 }
@@ -89,6 +97,17 @@ export default async function Category({
               <span>GELSONS / {c.short.toUpperCase()}</span>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="section family-catalogue">
+        <div className="wrap">
+          <CatalogueBrowser
+            items={productCards(getFamilyProducts(familyForOverview[c.slug]))}
+            categories={catalogueCategories}
+            groups={catalogueGroups}
+            initialFamily={familyForOverview[c.slug]}
+            heading={`Explore ${c.short.toLowerCase()}`}
+          />
         </div>
       </section>
       <section className="section">

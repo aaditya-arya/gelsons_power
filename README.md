@@ -1,6 +1,6 @@
 # Gelsons Power Solutions
 
-Responsive, server-rendered business website built with React, TypeScript and Vinext. Includes five product category pages, service information, company profile, three buying guides and a phone-first requirement planner.
+Responsive, server-rendered business website built with React, TypeScript and Vinext. Includes five solution-family pages, a searchable catalogue with 30 categories and 128 individual product/service listings, service information, company profile, three buying guides and a phone-first requirement planner.
 
 ## Run locally
 
@@ -22,6 +22,12 @@ python scripts/check-site.py http://127.0.0.1:3000
 ## Editing
 
 - `lib/content.ts`: contact details, categories, services, FAQs and guides.
+- `lib/catalogue.json`: complete imported catalogue, specifications, image galleries, indicative prices and source references.
+- `lib/catalogue.ts`: catalogue helpers, category descriptions and navigation groups.
+- `CATALOGUE-MIGRATION.md`: source inventory, coverage and details requiring confirmation.
+- `catalogue-audit.json` and `catalogue-review.json`: source evidence and flagged conflicts.
+- `app/catalogue/` and `app/product/`: searchable listing/category pages and individual product/service pages.
+- `components/product-menu.tsx`: complete product navigation; mobile categories live in `components/mobile-nav.tsx`.
 - `app/page.tsx`: homepage.
 - `app/globals.css`: responsive styles and self-hosted fonts.
 - `components/site.tsx`: shared navigation, footer and sections.
@@ -31,3 +37,9 @@ python scripts/check-site.py http://127.0.0.1:3000
 - `.openai/hosting.json`: private Sites identity and deployment configuration.
 
 Read [SEO-LAUNCH.md](SEO-LAUNCH.md) before the domain switch. The private review copy has indexing disabled. No change has been made to the existing website or DNS. No email, WhatsApp integration or callback service is configured.
+
+## Refreshing source data
+
+The audit/import scripts are migration tools, not a live sync. Review changes and URL stability before rerunning against production. `scripts/audit-catalogue.py` requires BeautifulSoup (`python -m pip install beautifulsoup4`). Run the audit, then `scripts/import-catalogue.py` and `node scripts/optimize-catalogue.mjs`. Source snapshots and original downloaded images remain in ignored `.sites-runtime/`; optimised images are saved under `public/images/catalogue/`.
+
+The 92 original brochure URLs return an IndiaMART sign-in page during checks, so the site offers brochure requests by phone. Original URLs remain in the audit data. Ten product video links and 53 minimum-order details are retained. Prices are marked indicative; conflicting topology, phase and brand fields are withheld until confirmed.

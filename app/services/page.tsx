@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowUpRight, Phone } from "lucide-react";
 import { PageIntro, SectionLabel, CTA } from "@/components/site";
 import { services, phone } from "@/lib/content";
+import { catalogueCategories } from "@/lib/catalogue";
 export const metadata: Metadata = {
   title: "UPS Repair, AMC & Battery Replacement in Ahmedabad",
   description:
@@ -36,6 +37,18 @@ export default function Services() {
         </div>
       </section>
       <section className="section cream">
+        <div className="wrap catalogue-related service-catalogue-links">
+          <h2>Explore service & rental listings</h2>
+          <div>
+            {catalogueCategories
+              .filter((c) => c.family === "services")
+              .map((c) => (
+                <a key={c.slug} href={`/catalogue/${c.slug}/`}>
+                  {c.name} ↗
+                </a>
+              ))}
+          </div>
+        </div>
         <div className="wrap two-column">
           <div>
             <SectionLabel>A BETTER SERVICE ENQUIRY</SectionLabel>

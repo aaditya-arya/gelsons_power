@@ -2,10 +2,10 @@
 
 ## Implemented
 
-- 15 server-rendered pages with unique titles, descriptions, canonical URLs, one H1 and descriptive internal links.
-- LocalBusiness schema using the supplied company name, facility address and phone. BreadcrumbList schema on product pages; Article schema on guides.
+- 174 server-rendered pages: the original 15-page structure, full catalogue index, 30 category pages and 128 individual product/service listing pages. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
+- LocalBusiness schema using the supplied company name, facility address, logo and phone. BreadcrumbList schema on product/category pages; Product or Service schema on individual listings; CollectionPage/ItemList on catalogue categories; Article schema on guides. No invented offers, stock status or reviews.
 - Generated sitemap.xml and robots.txt. Useful content is present in HTML before client JavaScript runs.
-- Permanent redirects for 23 principal legacy URLs. A complete old-site URL inventory is still required before switching domains.
+- Permanent redirects for all 30 audited category URLs and six principal legacy URLs. The source-page category structure is preserved under `/catalogue/`. A full Search Console inventory of indexed aliases and inbound links is still required before switching domains.
 - Responsive layout, keyboard focus, skip link, labelled controls, native FAQ disclosures and reduced-motion support.
 - Local images and fonts, explicit image dimensions, lazy-loaded images below the fold, high-priority hero image and social sharing artwork.
 - Phone-first enquiries. The requirement planner stays in the browser and does not collect or transmit personal information.

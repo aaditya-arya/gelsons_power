@@ -2,7 +2,24 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Check, Copy, Phone } from "lucide-react";
 import { categories, phone } from "@/lib/content";
-export function RequirementBuilder() {
+export function RequirementBuilder({
+  itemOptions = [],
+  categoryOptions = [],
+}: {
+  itemOptions?: { slug: string; name: string; variant: string }[];
+  categoryOptions?: { slug: string; name: string }[];
+}) {
+  const options = [
+    ...categories.map((c) => ({ slug: c.slug, name: c.name })),
+    ...categoryOptions.filter(
+      (c) => !categories.some((a) => a.slug === c.slug),
+    ),
+  ];
+  const [selectedItem, setSelectedItem] = useState<{
+    slug: string;
+    name: string;
+    variant: string;
+  } | null>(null);
   const [product, setProduct] = useState("online-ups");
   const [load, setLoad] = useState("");
   const [backup, setBackup] = useState("");
@@ -13,13 +30,19 @@ export function RequirementBuilder() {
   const [copyError, setCopyError] = useState(false);
   useEffect(() => {
     const slug = new URLSearchParams(window.location.search).get("product");
-    if (categories.some((c) => c.slug === slug)) setProduct(slug!);
+    if (options.some((c) => c.slug === slug)) setProduct(slug!);
+    const itemSlug = new URLSearchParams(window.location.search).get("item");
+    const item = itemOptions.find((i) => i.slug === itemSlug);
+    if (item) {
+      setSelectedItem(item);
+      setProduct("item:" + item.slug);
+    }
   }, []);
   function prepare(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setCopied(false);
     setSummary(
-      `Hello Gelsons Power Solutions, I would like to discuss ${categories.find((c) => c.slug === product)?.name || product}.\nLoad / equipment: ${load || "To be discussed"}\nBackup duration: ${backup || "To be discussed"}\nLocation: ${location || "To be discussed"}${notes ? "\nAdditional details: " + notes : ""}`,
+      `Hello Gelsons Power Solutions, I would like to discuss ${product.startsWith("item:") && selectedItem ? selectedItem.name + (selectedItem.variant ? " (" + selectedItem.variant + ")" : "") : options.find((c) => c.slug === product)?.name || product}.\nLoad / equipment: ${load || "To be discussed"}\nBackup duration: ${backup || "To be discussed"}\nLocation: ${location || "To be discussed"}${notes ? "\nAdditional details: " + notes : ""}`,
     );
   }
   async function copy() {
@@ -53,7 +76,13 @@ export function RequirementBuilder() {
               setSummary("");
             }}
           >
-            {categories.map((c) => (
+            {selectedItem && (
+              <option value={"item:" + selectedItem.slug}>
+                {selectedItem.name}
+                {selectedItem.variant ? " · " + selectedItem.variant : ""}
+              </option>
+            )}
+            {options.map((c) => (
               <option value={c.slug} key={c.slug}>
                 {c.name}
               </option>

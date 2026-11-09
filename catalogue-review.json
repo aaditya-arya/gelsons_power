@@ -1,0 +1,153 @@
+{
+  "fieldConflicts": [
+    {
+      "product": "Numeric Online UPS",
+      "slug": "numeric-online-ups",
+      "sourceUrl": "https://www.gelsonspower.in/online-ups.html",
+      "confirm": [
+        "UPS topology"
+      ],
+      "withheldFields": [
+        {
+          "label": "Type",
+          "value": "Online"
+        },
+        {
+          "label": "UPS Topology",
+          "value": "Offline"
+        }
+      ]
+    },
+    {
+      "product": "Online UPS System",
+      "slug": "online-ups-system",
+      "sourceUrl": "https://www.gelsonspower.in/online-ups.html",
+      "confirm": [
+        "input/output phase configuration"
+      ],
+      "withheldFields": [
+        {
+          "label": "Phase",
+          "value": "1 Phase In 1 Phase Out"
+        },
+        {
+          "label": "Configuration",
+          "value": "3 Phase IN - 1 Phase OUT"
+        }
+      ]
+    },
+    {
+      "product": "Single Phase Online UPS",
+      "slug": "single-phase-online-ups",
+      "sourceUrl": "https://www.gelsonspower.in/online-ups.html",
+      "confirm": [
+        "UPS topology"
+      ],
+      "withheldFields": [
+        {
+          "label": "Type",
+          "value": "Online"
+        },
+        {
+          "label": "UPS Topology",
+          "value": "Offline"
+        }
+      ]
+    },
+    {
+      "product": "Socomec Online UPS",
+      "slug": "socomec-online-ups",
+      "sourceUrl": "https://www.gelsonspower.in/online-ups.html",
+      "confirm": [
+        "input/output phase configuration"
+      ],
+      "withheldFields": [
+        {
+          "label": "Phase",
+          "value": "1 Phase In 1 Phase Out"
+        },
+        {
+          "label": "Configuration",
+          "value": "3 Phase IN - 1 Phase OUT"
+        }
+      ]
+    },
+    {
+      "product": "Microtek Inverter Battery",
+      "slug": "microtek-inverter-battery",
+      "sourceUrl": "https://www.gelsonspower.in/smf-battery.html",
+      "confirm": [
+        "brand"
+      ],
+      "withheldFields": [
+        {
+          "label": "Brand",
+          "value": "Luminous"
+        }
+      ]
+    },
+    {
+      "product": "Vertiv Computer UPS",
+      "slug": "vertiv-computer-ups",
+      "sourceUrl": "https://www.gelsonspower.in/computer-ups.html",
+      "confirm": [
+        "brand"
+      ],
+      "withheldFields": [
+        {
+          "label": "Brand",
+          "value": "V=ertiv"
+        }
+      ]
+    },
+    {
+      "product": "Used Online UPS",
+      "slug": "used-online-ups-reputed-make-up-to-50-kva",
+      "sourceUrl": "https://www.gelsonspower.in/ups-rental-service.html",
+      "confirm": [
+        "UPS topology"
+      ],
+      "withheldFields": [
+        {
+          "label": "Type",
+          "value": "Online"
+        },
+        {
+          "label": "UPS Topology",
+          "value": "Offline"
+        }
+      ]
+    },
+    {
+      "product": "IGBT Online UPS",
+      "slug": "igbt-online-ups",
+      "sourceUrl": "https://www.gelsonspower.in/igbt-online-ups.html",
+      "confirm": [
+        "input/output phase configuration"
+      ],
+      "withheldFields": [
+        {
+          "label": "Phase",
+          "value": "3 Phase In / 1 Phase Out"
+        },
+        {
+          "label": "Configuration",
+          "value": "1 Phase IN - 1 Phase OUT"
+        }
+      ]
+    }
+  ],
+  "failedImages": [],
+  "countDiscrepancies": [
+    {
+      "category": "online-ups",
+      "advertised": 42,
+      "retrieved": 40
+    },
+    {
+      "category": "voltage-stabilizer",
+      "advertised": 14,
+      "retrieved": 13
+    }
+  ]
+}

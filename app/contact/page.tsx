@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Phone, ArrowUpRight, MapPin } from "lucide-react";
 import { PageIntro, SectionLabel } from "@/components/site";
 import { RequirementBuilder } from "@/components/requirement-builder";
+import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
 import { phone, address, mapUrl } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Contact Gelsons Power Solutions in Ahmedabad",
@@ -55,7 +56,17 @@ export default function Contact() {
               <p className="fineprint">Please call to confirm a visit.</p>
             </div>
           </div>
-          <RequirementBuilder />
+          <RequirementBuilder
+            itemOptions={catalogueProducts.map((p) => ({
+              slug: p.slug,
+              name: p.name,
+              variant: p.variant,
+            }))}
+            categoryOptions={catalogueCategories.map((c) => ({
+              slug: c.slug,
+              name: c.name,
+            }))}
+          />
         </div>
       </section>
     </>

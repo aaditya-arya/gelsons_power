@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Header, Footer } from "@/components/site";
 import { SITE_URL, INDEXING_ENABLED } from "@/lib/content";
 import "./globals.css";
+import "./catalogue/catalogue.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {

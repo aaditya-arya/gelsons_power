@@ -140,6 +140,13 @@ export const categories = [
 ];
 export const services = [
   {
+    id: "ups-rental",
+    title: "UPS rental & used UPS enquiries",
+    text: "Discuss temporary backup requirements and used UPS equipment. Share your connected load, installation location and the period you need cover for.",
+    detail:
+      "Confirm the available equipment, battery configuration, rental period, installation arrangements and charges by phone. The existing range includes used online UPS listings; availability and terms depend on the requirement.",
+  },
+  {
     id: "ups-repair",
     title: "UPS servicing & repairs",
     text: "Discuss faults, alarms, shutdowns or reduced performance. Share the make, model and symptoms to help identify the next step.",

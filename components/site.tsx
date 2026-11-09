@@ -1,6 +1,8 @@
 import { ArrowUpRight, ArrowRight, Phone, Zap, MapPin } from "lucide-react";
 import { categories, phone, address, mapUrl } from "@/lib/content";
 import { MobileNav } from "./mobile-nav";
+import { ProductMenu } from "./product-menu";
+import { menuGroups } from "@/lib/catalogue";
 function BrandLogo({ footer = false }: { footer?: boolean }) {
   return (
     <a
@@ -37,7 +39,7 @@ export function Header() {
         <div className="wrap nav">
           <BrandLogo />
           <nav className="desktop-nav" aria-label="Main navigation">
-            <a href="/products/">Products</a>
+            <ProductMenu groups={menuGroups} />
             <a href="/services/">Services</a>
             <a href="/about/">About us</a>
             <a href="/resources/">Resources</a>
@@ -46,7 +48,7 @@ export function Header() {
           <a href="/contact/" className="button small nav-cta">
             Discuss your requirement <ArrowUpRight size={16} />
           </a>
-          <MobileNav />
+          <MobileNav groups={menuGroups} />
         </div>
       </header>
     </>
@@ -78,6 +80,7 @@ export function Footer() {
           </div>
           <div>
             <span className="eyebrow">SOLUTIONS</span>
+            <a href="/catalogue/">Complete product catalogue</a>
             {categories.map((c) => (
               <a href={`/products/${c.slug}/`} key={c.slug}>
                 {c.short}
