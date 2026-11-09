@@ -47,7 +47,7 @@ links=set(urlparse(a).path for _,p in pages for a in p.links)
 assert links<=set(PATHS),('Unknown internal links',links-set(PATHS))
 def check_asset(path):
  with urllib.request.urlopen(BASE+path,timeout=60) as r:assert r.status==200,path
-with ThreadPoolExecutor(max_workers=5) as pool:list(pool.map(check_asset,assets|{'/favicon.svg','/og-image.png'}))
+with ThreadPoolExecutor(max_workers=5) as pool:list(pool.map(check_asset,assets|{'/favicon-32.png','/favicon-192.png','/apple-touch-icon.png','/og-image.png'}))
 _,robots=get('/robots.txt');assert 'Disallow: /' in robots,'Preview robots must disallow crawling'
 _,sitemap=get('/sitemap.xml')
 for path in PATHS:assert path+'</loc>' in sitemap,('Missing from sitemap',path)

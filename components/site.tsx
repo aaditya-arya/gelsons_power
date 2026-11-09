@@ -1,6 +1,26 @@
 import { ArrowUpRight, ArrowRight, Phone, Zap, MapPin } from "lucide-react";
 import { categories, phone, address, mapUrl } from "@/lib/content";
 import { MobileNav } from "./mobile-nav";
+function BrandLogo({ footer = false }: { footer?: boolean }) {
+  return (
+    <a
+      className={`brand${footer ? " brand-footer" : ""}`}
+      href="/"
+      aria-label="Gelsons Power Solutions home"
+    >
+      <img
+        className="brand-logo"
+        src="/images/gelsons-power-logo.webp"
+        srcSet="/images/gelsons-power-logo.webp 500w, /images/gelsons-power-logo@2x.webp 1000w"
+        sizes="(max-width: 540px) 140px, (max-width: 800px) 155px, 178px"
+        alt="Gelsons Power"
+        width="1000"
+        height="402"
+        loading={footer ? "lazy" : "eager"}
+      />
+    </a>
+  );
+}
 export function Header() {
   return (
     <>
@@ -15,18 +35,7 @@ export function Header() {
       </div>
       <header className="header">
         <div className="wrap nav">
-          <a
-            className="brand"
-            href="/"
-            aria-label="Gelsons Power Solutions home"
-          >
-            <span className="brand-mark">
-              <Zap fill="currentColor" size={29} />
-            </span>
-            <span>
-              GELSONS<span className="brand-sub">POWER SOLUTIONS</span>
-            </span>
-          </a>
+          <BrandLogo />
           <nav className="desktop-nav" aria-label="Main navigation">
             <a href="/products/">Products</a>
             <a href="/services/">Services</a>
@@ -48,14 +57,7 @@ export function Footer() {
     <footer>
       <div className="wrap">
         <div className="footer-top">
-          <a className="brand light" href="/">
-            <span className="brand-mark">
-              <Zap fill="currentColor" size={27} />
-            </span>
-            <span>
-              GELSONS<span className="brand-sub">POWER SOLUTIONS</span>
-            </span>
-          </a>
+          <BrandLogo footer />
           <p>
             The right power solution starts
             <br />

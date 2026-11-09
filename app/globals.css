@@ -287,23 +287,12 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  font: 800 24px/1 var(--heading);
-  letter-spacing: -0.05em;
+  flex-shrink: 0;
 }
-.brand-sub {
+.brand-logo {
   display: block;
-  font: 600 8px/1.8 var(--body);
-  letter-spacing: 0.27em;
-  margin-top: 5px;
-}
-.brand-mark {
-  height: 46px;
-  width: 42px;
-  border: 1px solid var(--red);
-  color: var(--red);
-  display: grid;
-  place-items: center;
+  width: 178px;
+  height: auto;
 }
 .desktop-nav {
   display: flex;
@@ -880,12 +869,9 @@ footer p {
   padding-bottom: 40px;
   border-bottom: 1px solid #3d494d;
 }
-.brand.light {
-  color: #fff;
-}
-.brand.light .brand-mark {
-  color: #d95c51;
-  border-color: #d95c51;
+.brand-footer {
+  background: #fff;
+  padding: 10px 14px;
 }
 .footer-top > p {
   font-size: 12px;
@@ -1543,12 +1529,8 @@ footer p {
   .nav {
     height: 75px;
   }
-  .brand {
-    font-size: 22px;
-  }
-  .brand-mark {
-    height: 42px;
-    width: 38px;
+  .brand-logo {
+    width: 155px;
   }
   .desktop-nav {
     display: none;
@@ -1856,11 +1838,8 @@ footer p {
   .nav {
     height: 71px;
   }
-  .brand {
-    font-size: 21px;
-  }
-  .brand-sub {
-    font-size: 7px;
+  .brand-logo {
+    width: 140px;
   }
   .mobile-nav nav {
     top: 71px;

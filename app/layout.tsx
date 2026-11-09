@@ -27,7 +27,13 @@ export const metadata: Metadata = {
     ],
   },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/favicon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
+  },
 };
 export default function RootLayout({
   children,
@@ -43,6 +49,12 @@ export default function RootLayout({
     telephone: "+91-7942794168",
     foundingDate: "2021",
     image: `${SITE_URL}/images/facility.jpg`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/images/gelsons-power-logo.png`,
+      width: 1000,
+      height: 402,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress:
