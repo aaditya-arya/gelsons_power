@@ -1,0 +1,256 @@
+import { ArrowUpRight, ArrowRight, Phone, Zap, MapPin } from "lucide-react";
+import { categories, phone, address, mapUrl } from "@/lib/content";
+import { MobileNav } from "./mobile-nav";
+export function Header() {
+  return (
+    <>
+      <div className="topbar">
+        <div className="wrap">
+          <span>
+            <MapPin size={12} /> Kathwada, Ahmedabad
+          </span>
+          <span>Power solutions. Personal support.</span>
+          <a href={phone.href}>Talk to our team ↗</a>
+        </div>
+      </div>
+      <header className="header">
+        <div className="wrap nav">
+          <a
+            className="brand"
+            href="/"
+            aria-label="Gelsons Power Solutions home"
+          >
+            <span className="brand-mark">
+              <Zap fill="currentColor" size={29} />
+            </span>
+            <span>
+              GELSONS<span className="brand-sub">POWER SOLUTIONS</span>
+            </span>
+          </a>
+          <nav className="desktop-nav" aria-label="Main navigation">
+            <a href="/products/">Products</a>
+            <a href="/services/">Services</a>
+            <a href="/about/">About us</a>
+            <a href="/resources/">Resources</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+          <a href="/contact/" className="button small nav-cta">
+            Discuss your requirement <ArrowUpRight size={16} />
+          </a>
+          <MobileNav />
+        </div>
+      </header>
+    </>
+  );
+}
+export function Footer() {
+  return (
+    <footer>
+      <div className="wrap">
+        <div className="footer-top">
+          <a className="brand light" href="/">
+            <span className="brand-mark">
+              <Zap fill="currentColor" size={27} />
+            </span>
+            <span>
+              GELSONS<span className="brand-sub">POWER SOLUTIONS</span>
+            </span>
+          </a>
+          <p>
+            The right power solution starts
+            <br />
+            with the right conversation.
+          </p>
+          <a className="footer-phone" href={phone.href}>
+            {phone.display}
+            <ArrowUpRight size={24} />
+          </a>
+        </div>
+        <div className="footer-grid">
+          <div>
+            <span className="eyebrow">FIND US</span>
+            <p>{address}</p>
+            <a href={mapUrl} target="_blank" rel="noreferrer">
+              Get directions <ArrowUpRight size={14} />
+            </a>
+          </div>
+          <div>
+            <span className="eyebrow">SOLUTIONS</span>
+            {categories.map((c) => (
+              <a href={`/products/${c.slug}/`} key={c.slug}>
+                {c.short}
+              </a>
+            ))}
+          </div>
+          <div>
+            <span className="eyebrow">GELSONS</span>
+            <a href="/about/">Our company</a>
+            <a href="/services/">Service & maintenance</a>
+            <a href="/resources/">Buying guides</a>
+            <a href="/contact/">Contact us</a>
+            <a href="/privacy/">Privacy</a>
+          </div>
+          <div>
+            <span className="eyebrow">COMPANY DETAILS</span>
+            <p>
+              Established in 2021
+              <br />
+              Ahmedabad, Gujarat, India
+            </p>
+            <p>
+              GST: 24AAXFG0898B1Z5
+              <br />
+              UDYAM-GJ-01-0099055
+            </p>
+          </div>
+        </div>
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Gelsons Power Solutions.</span>
+          <span>Built around your power needs.</span>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  );
+}
+export function Breadcrumbs({
+  items,
+}: {
+  items: { name: string; href?: string }[];
+}) {
+  return (
+    <nav className="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      {items.map((i, n) => (
+        <span key={n}>
+          <span aria-hidden="true">/</span>
+          {i.href ? (
+            <a href={i.href}>{i.name}</a>
+          ) : (
+            <span aria-current="page">{i.name}</span>
+          )}
+        </span>
+      ))}
+    </nav>
+  );
+}
+export function SectionLabel({ children }: { children: React.ReactNode }) {
+  return (
+    <p className="eyebrow section-label">
+      <span />
+      {children}
+    </p>
+  );
+}
+export function ProductGrid() {
+  return (
+    <div className="product-grid">
+      {categories.map((c, i) => (
+        <a className="product-card" href={`/products/${c.slug}/`} key={c.slug}>
+          <div className="product-top">
+            <span className="mono">0{i + 1}</span>
+            <ArrowUpRight size={22} />
+          </div>
+          <div className="product-image">
+            <img
+              src={`/images/${c.image}`}
+              alt={c.name}
+              width="280"
+              height="240"
+              loading="lazy"
+            />
+          </div>
+          <div>
+            <p className="product-label">{c.label}</p>
+            <h3>{c.name}</h3>
+            <p className="product-link">
+              Explore solutions <ArrowRight size={15} />
+            </p>
+          </div>
+        </a>
+      ))}
+      <div className="product-card help-card">
+        <span className="round-icon">
+          <Zap size={25} />
+        </span>
+        <h3>
+          Not sure where
+          <br />
+          to start?
+        </h3>
+        <p>
+          Tell us what needs to keep running. Let’s work out the right next
+          step.
+        </p>
+        <a className="button dark" href="/contact/">
+          Let’s talk <ArrowUpRight size={18} />
+        </a>
+      </div>
+    </div>
+  );
+}
+export function Faq({ items }: { items: { q: string; a: string }[] }) {
+  return (
+    <div className="faq-list">
+      {items.map((f, i) => (
+        <details key={f.q}>
+          <summary>
+            <span className="mono">0{i + 1}</span>
+            {f.q}
+            <span className="faq-plus" aria-hidden="true">
+              +
+            </span>
+          </summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  );
+}
+export function CTA() {
+  return (
+    <section className="cta">
+      <div className="wrap cta-inner">
+        <div>
+          <SectionLabel>LET’S GET YOU POWERED</SectionLabel>
+          <h2>
+            Your next power solution
+            <br />
+            starts here.
+          </h2>
+        </div>
+        <div>
+          <p>
+            A new system, a replacement battery or a service enquiry.
+            <br className="desktop-only" /> Tell us what you need. We’ll take it
+            from there.
+          </p>
+          <a href={phone.href} className="button white">
+            <Phone size={18} /> Call {phone.display}
+            <ArrowUpRight size={18} />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+export function PageIntro({
+  label,
+  title,
+  description,
+}: {
+  label: string;
+  title: string;
+  description: string;
+}) {
+  return (
+    <section className="page-intro">
+      <div className="wrap">
+        <Breadcrumbs items={[{ name: label }]} />
+        <SectionLabel>{label.toUpperCase()}</SectionLabel>
+        <h1>{title}</h1>
+        <p className="intro-copy">{description}</p>
+      </div>
+    </section>
+  );
+}

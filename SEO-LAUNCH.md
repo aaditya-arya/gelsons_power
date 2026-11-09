@@ -1,0 +1,38 @@
+# SEO and launch notes
+
+## Implemented
+
+- 15 server-rendered pages with unique titles, descriptions, canonical URLs, one H1 and descriptive internal links.
+- LocalBusiness schema using the supplied company name, facility address and phone. BreadcrumbList schema on product pages; Article schema on guides.
+- Generated sitemap.xml and robots.txt. Useful content is present in HTML before client JavaScript runs.
+- Permanent redirects for 23 principal legacy URLs. A complete old-site URL inventory is still required before switching domains.
+- Responsive layout, keyboard focus, skip link, labelled controls, native FAQ disclosures and reduced-motion support.
+- Local images and fonts, explicit image dimensions, lazy-loaded images below the fold, high-priority hero image and social sharing artwork.
+- Phone-first enquiries. The requirement planner stays in the browser and does not collect or transmit personal information.
+
+## Production launch checklist
+
+The private review site deliberately uses `noindex, nofollow` and disallows crawling. It is not the production domain.
+
+1. Set `NEXT_PUBLIC_SITE_URL` to the approved public origin, for example `https://www.gelsonspower.in`. Set `INDEXING_ENABLED=true` for the production build/runtime. Rebuild and deploy; inspect actual rendered canonicals, robots metadata, sitemap and robots.txt.
+2. Confirm the direct business phone. `079 4279 4168` comes from the IndiaMART-powered reference and may be a platform routing number. Replace it with the business-owned number before leaving that platform. Enable WhatsApp only after verifying the number supports it.
+3. Confirm the facility address, founding year, registrations and service availability with the client. The site uses the facility address rather than the residential registered office. Dealership authorisations, customer logos, prices and model specifications need current evidence before adding them.
+4. Inventory indexed and inbound-linked old URLs using Search Console and the existing sitemap. Add exact permanent redirects to matching pages. Do not redirect niche products to unrelated categories.
+5. Connect domain and HTTPS on the chosen host. Pick a www/non-www canonical origin, redirect the other and retain existing email DNS records.
+6. Verify Google Search Console ownership, submit the canonical sitemap and inspect representative pages. Align the name, address and phone with Google Business Profile. Monitor crawl errors and redirects after launch.
+7. Test the final public site on phones, keyboard navigation and actual call links. Run Lighthouse/Core Web Vitals and Google's Rich Results Test. This build makes no claim of a measured Lighthouse score or guaranteed ranking.
+8. Add approved product photography and detailed product pages when verified specifications, availability and warranty terms are supplied.
+
+## Sources
+
+- Existing profile and supplied screenshots: https://www.gelsonspower.in/profile.html
+- Existing contact page: https://www.gelsonspower.in/enquiry.html
+- Photos and product catalogue: `asset-sources.json`, `scripts/fetch-assets.py`.
+- UPS selection reference: https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/ups-sizing-guide.html
+- Battery safety reference: https://www.se.com/us/en/faqs/FA415454/
+
+No fabricated ratings, testimonials, statistics, certifications, response times or customer endorsements have been added.
+
+## Verification
+
+`npx tsc --noEmit` checks types. `npm run build` builds the production Worker. With a server running, `python scripts/check-site.py http://127.0.0.1:3000` checks rendered pages, metadata, headings, schema, local assets, internal links, sitemap, preview indexing guard, 404 and representative legacy redirects. The script expects preview indexing to be disabled; adjust that assertion when checking the final production configuration.

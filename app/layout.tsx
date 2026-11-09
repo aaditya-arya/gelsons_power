@@ -1,0 +1,76 @@
+import type { Metadata } from "next";
+import { Header, Footer } from "@/components/site";
+import { SITE_URL, INDEXING_ENABLED } from "@/lib/content";
+import "./globals.css";
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "UPS, Batteries & Power Solutions in Ahmedabad | Gelsons",
+    template: "%s | Gelsons Power Solutions",
+  },
+  description:
+    "Explore UPS systems, inverter batteries, servo voltage stabilizers and isolation transformers in Ahmedabad. Call Gelsons Power Solutions for product and service enquiries.",
+  robots: INDEXING_ENABLED
+    ? { index: true, follow: true }
+    : { index: false, follow: false },
+  openGraph: {
+    type: "website",
+    siteName: "Gelsons Power Solutions",
+    locale: "en_IN",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Gelsons Power Solutions — Power on. Business on.",
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image" },
+  icons: { icon: "/favicon.svg" },
+};
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": `${SITE_URL}/#business`,
+    name: "Gelsons Power Solutions",
+    url: SITE_URL,
+    telephone: "+91-7942794168",
+    foundingDate: "2021",
+    image: `${SITE_URL}/images/facility.jpg`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress:
+        "Shed No. 56, Gopal Charan Industrial Globe, near Kathwada G.I.D.C. Road No. 5",
+      addressLocality: "Ahmedabad",
+      addressRegion: "Gujarat",
+      postalCode: "382430",
+      addressCountry: "IN",
+    },
+    areaServed: { "@type": "City", name: "Ahmedabad" },
+    taxID: "24AAXFG0898B1Z5",
+  };
+  return (
+    <html lang="en-IN">
+      <body id="top">
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
+        <Header />
+        <main id="main">{children}</main>
+        <Footer />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
+          }}
+        />
+      </body>
+    </html>
+  );
+}
