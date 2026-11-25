@@ -35,4 +35,4 @@ No fabricated ratings, testimonials, statistics, certifications, response times 
 
 ## Verification
 
-`npx tsc --noEmit` checks types. `npm run build` builds the production Worker. With a server running, `python scripts/check-site.py http://127.0.0.1:3000` checks rendered pages, metadata, headings, schema, local assets, internal links, sitemap, preview indexing guard, 404 and representative legacy redirects. The script expects preview indexing to be disabled; adjust that assertion when checking the final production configuration.
+`npx tsc --noEmit` checks types. `npm run build` builds the production Worker. With the development server running, `python scripts/check-site.py http://127.0.0.1:5173` checks rendered pages, metadata, headings, schema, local assets, internal links, sitemap, preview indexing guard, 404 and representative legacy redirects. The script expects preview indexing to be disabled; adjust that assertion when checking the final production configuration.

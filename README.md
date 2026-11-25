@@ -11,13 +11,18 @@ npm install
 npm run dev
 ```
 
-Open the Local URL printed by the server, normally `http://localhost:3000`.
+Open the Local URL printed by the server, normally `http://127.0.0.1:5173/`. Keep the terminal running while using the website; `Ctrl+C` stops the server.
+
+On startup, Vite may scan and bundle dependencies, especially after a configuration or dependency change. Once the Local URL appears, open it in your browser. The first page request also compiles development modules; subsequent requests are faster. `Sites local sign-in` is the local preview identity and does not require you to sign in.
+
+Run these checks in a second terminal while the development server is running:
 
 ```powershell
 npx tsc --noEmit
-npm run build
-python scripts/check-site.py http://127.0.0.1:3000
+python scripts/check-site.py http://127.0.0.1:5173
 ```
+
+To create the production build, stop the development server and run `npm run build`.
 
 ## Editing
 

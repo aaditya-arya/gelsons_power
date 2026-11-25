@@ -44,6 +44,15 @@ export default defineConfig(async ({ command }) => {
   const { cloudflare } = await import("@cloudflare/vite-plugin");
 
   return {
+    // Lucide's client boundary must stay consistent across the RSC and browser
+    // module graphs. Vinext already optimises the individual icon imports.
+    optimizeDeps: {
+      exclude: ["lucide-react"],
+    },
+    environments: {
+      rsc: { optimizeDeps: { exclude: ["lucide-react"] } },
+      ssr: { optimizeDeps: { exclude: ["lucide-react"] } },
+    },
     server: {
       ...(managedLinux
         ? { host: "0.0.0.0", allowedHosts: ["terminal.local"] }
