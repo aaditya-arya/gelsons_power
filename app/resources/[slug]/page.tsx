@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { guides, SITE_URL } from "@/lib/content";
@@ -73,9 +74,9 @@ export default async function Guide({
           your enquiry. Final equipment selection and installation should be
           reviewed by a qualified professional.
         </aside>
-        <a className="button" href="/contact/">
-          Discuss your requirement ↗
-        </a>
+        <Link prefetch={false} className="button" href="/contact/">
+          Discuss your requirement
+        </Link>
       </article>
       <CTA />
       <script

@@ -1,6 +1,11 @@
 "use client";
 import { useMemo, useState } from "react";
-import { ArrowUpRight, Search, X } from "lucide-react";
+import Link from "next/link";
+import {
+  CATALOGUE_PAGE_SIZE,
+  cataloguePageHref,
+} from "@/lib/catalogue-pagination";
+import { Search, X } from "lucide-react";
 import type { ProductCardData } from "@/lib/catalogue";
 type Option = { slug: string; name: string };
 export function CatalogueBrowser({
@@ -10,6 +15,8 @@ export function CatalogueBrowser({
   initialCategory = "all",
   initialFamily = "all",
   heading = "Explore the range",
+  basePath,
+  initialPage = 1,
 }: {
   items: ProductCardData[];
   categories: Option[];
@@ -17,7 +24,10 @@ export function CatalogueBrowser({
   initialCategory?: string;
   initialFamily?: string;
   heading?: string;
+  basePath?: string;
+  initialPage?: number;
 }) {
+  const [page, setPage] = useState(initialPage);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState(initialCategory);
   const [family, setFamily] = useState(initialFamily);
@@ -47,21 +57,45 @@ export function CatalogueBrowser({
     return result;
   }, [items, query, category, family, brand, sort]);
   function reset() {
+    setPage(1);
     setQuery("");
     setCategory(initialCategory);
     setFamily(initialFamily);
     setBrand("all");
     setSort("original");
   }
+  const activeFilters = Boolean(
+    query.trim() ||
+    category !== initialCategory ||
+    family !== initialFamily ||
+    brand !== "all" ||
+    sort !== "original",
+  );
+  const pages = basePath ? Math.ceil(filtered.length / CATALOGUE_PAGE_SIZE) : 1;
+  const currentPage = Math.min(
+    activeFilters ? page : initialPage,
+    Math.max(1, pages),
+  );
+  const start = basePath ? (currentPage - 1) * CATALOGUE_PAGE_SIZE : 0;
+  const visible = basePath
+    ? filtered.slice(start, start + CATALOGUE_PAGE_SIZE)
+    : filtered;
+  function changeFilter(update: () => void) {
+    update();
+    setPage(1);
+  }
   return (
-    <div className="catalogue-browser">
+    <div className="catalogue-browser" id="catalogue-results">
       <div className="catalogue-toolbar">
         <div>
           <span className="eyebrow">PRODUCT & SERVICE CATALOGUE</span>
           <h2>{heading}</h2>
         </div>
         <p aria-live="polite">
-          {filtered.length} of {items.length} listings
+          {filtered.length
+            ? `${start + 1}–${start + visible.length} of ${filtered.length}`
+            : "0"}{" "}
+          listings
         </p>
       </div>
       <div className="catalogue-controls">
@@ -73,70 +107,94 @@ export function CatalogueBrowser({
           <input
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => changeFilter(() => setQuery(e.target.value))}
             placeholder="Search products, brands, models or capacity…"
           />
         </label>
-        <div className="catalogue-filters">
-          {initialFamily === "all" && (
+        <details className="filter-disclosure">
+          <summary>
+            Filter & sort{" "}
+            <span>
+              {activeFilters ? "Filters applied" : "Solution, category, brand"}
+            </span>
+          </summary>
+          <div className="catalogue-filters">
+            {initialFamily === "all" && (
+              <label>
+                Solution
+                <select
+                  value={family}
+                  onChange={(e) =>
+                    changeFilter(() => setFamily(e.target.value))
+                  }
+                >
+                  <option value="all">All solutions</option>
+                  {groups.map((g) => (
+                    <option key={g.id} value={g.id}>
+                      {g.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+            {initialCategory === "all" && (
+              <label>
+                Category
+                <select
+                  value={category}
+                  onChange={(e) =>
+                    changeFilter(() => setCategory(e.target.value))
+                  }
+                >
+                  <option value="all">All categories</option>
+                  {categories.map((c) => (
+                    <option key={c.slug} value={c.slug}>
+                      {c.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
             <label>
-              Solution
+              Brand
               <select
-                value={family}
-                onChange={(e) => setFamily(e.target.value)}
+                value={brand}
+                onChange={(e) => changeFilter(() => setBrand(e.target.value))}
               >
-                <option value="all">All solutions</option>
-                {groups.map((g) => (
-                  <option key={g.id} value={g.id}>
-                    {g.name}
-                  </option>
+                <option value="all">All brands</option>
+                {brands.map((b) => (
+                  <option key={b}>{b}</option>
                 ))}
               </select>
             </label>
-          )}
-          {initialCategory === "all" && (
             <label>
-              Category
+              Sort
               <select
-                value={category}
-                onChange={(e) => setCategory(e.target.value)}
+                value={sort}
+                onChange={(e) => changeFilter(() => setSort(e.target.value))}
               >
-                <option value="all">All categories</option>
-                {categories.map((c) => (
-                  <option key={c.slug} value={c.slug}>
-                    {c.name}
-                  </option>
-                ))}
+                <option value="original">Catalogue order</option>
+                <option value="name">Name A–Z</option>
               </select>
             </label>
-          )}
-          <label>
-            Brand
-            <select value={brand} onChange={(e) => setBrand(e.target.value)}>
-              <option value="all">All brands</option>
-              {brands.map((b) => (
-                <option key={b}>{b}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Sort
-            <select value={sort} onChange={(e) => setSort(e.target.value)}>
-              <option value="original">Catalogue order</option>
-              <option value="name">Name A–Z</option>
-            </select>
-          </label>
-          <button type="button" className="filter-reset" onClick={reset}>
-            <X size={14} />
-            Reset
+            <button type="button" className="filter-reset" onClick={reset}>
+              <X size={14} />
+              Reset
+            </button>
+          </div>
+        </details>
+        {activeFilters && (
+          <button type="button" className="active-filter-reset" onClick={reset}>
+            Clear filters
           </button>
-        </div>
+        )}
       </div>
       {filtered.length ? (
         <div className="listing-grid">
-          {filtered.map((i) => (
+          {visible.map((i) => (
             <article key={i.id} className="listing-card" id={i.slug}>
-              <a
+              <Link
+                prefetch={false}
                 href={`/product/${i.slug}/`}
                 className="listing-image"
                 aria-label={`View ${i.name}`}
@@ -146,10 +204,9 @@ export function CatalogueBrowser({
                   alt={i.name}
                   width="500"
                   height="500"
-                  loading="lazy"
+                  loading={visible.indexOf(i) < 3 ? "eager" : "lazy"}
                 />
-                <ArrowUpRight size={19} />
-              </a>
+              </Link>
               <div className="listing-content">
                 <p className="listing-brand">
                   {i.kind === "service"
@@ -157,7 +214,9 @@ export function CatalogueBrowser({
                     : i.brand || "POWER EQUIPMENT"}
                 </p>
                 <h3>
-                  <a href={`/product/${i.slug}/`}>{i.name}</a>
+                  <Link prefetch={false} href={`/product/${i.slug}/`}>
+                    {i.name}
+                  </Link>
                 </h3>
                 {i.variant && <p className="listing-variant">{i.variant}</p>}
                 <p className="listing-price">
@@ -169,9 +228,13 @@ export function CatalogueBrowser({
                     <>Call for current price</>
                   )}
                 </p>
-                <a className="listing-details" href={`/product/${i.slug}/`}>
-                  View details <ArrowUpRight size={15} />
-                </a>
+                <Link
+                  prefetch={false}
+                  className="listing-details"
+                  href={`/product/${i.slug}/`}
+                >
+                  View details
+                </Link>
               </div>
             </article>
           ))}
@@ -185,6 +248,46 @@ export function CatalogueBrowser({
             Reset filters
           </button>
         </div>
+      )}
+      {pages > 1 && basePath && (
+        <nav
+          className="catalogue-pagination"
+          aria-label="Product results pages"
+        >
+          <p>
+            Page {currentPage} of {pages}
+          </p>
+          <div>
+            {Array.from({ length: pages }, (_, n) => n + 1).map((n) =>
+              activeFilters ? (
+                <button
+                  key={n}
+                  type="button"
+                  aria-label={`Page ${n}`}
+                  aria-current={n === currentPage ? "page" : undefined}
+                  onClick={() => {
+                    setPage(n);
+                    document
+                      .getElementById("catalogue-results")
+                      ?.scrollIntoView({ block: "start" });
+                  }}
+                >
+                  {n}
+                </button>
+              ) : (
+                <Link
+                  prefetch={false}
+                  key={n}
+                  href={cataloguePageHref(basePath, n)}
+                  aria-label={`Page ${n}`}
+                  aria-current={n === currentPage ? "page" : undefined}
+                >
+                  {n}
+                </Link>
+              ),
+            )}
+          </div>
+        </nav>
       )}
       <p className="catalogue-price-note">
         Indicative catalogue prices are a starting point. Confirm the current

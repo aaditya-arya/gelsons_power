@@ -12,6 +12,7 @@ export function ProductGallery({
     <div className="detail-gallery">
       <div className="detail-main-image">
         <img
+          key={images[active]?.src}
           src={images[active]?.src}
           alt={`${name} — view ${active + 1}`}
           width="760"

@@ -1,5 +1,6 @@
+import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowUpRight, Phone } from "lucide-react";
+import { Phone } from "lucide-react";
 import { PageIntro, SectionLabel, CTA } from "@/components/site";
 import { services, phone } from "@/lib/content";
 import { catalogueCategories } from "@/lib/catalogue";
@@ -29,7 +30,6 @@ export default function Services() {
                 <p>{s.detail}</p>
                 <a className="text-link" href={phone.href}>
                   <Phone size={17} /> Discuss a service enquiry{" "}
-                  <ArrowUpRight size={18} />
                 </a>
               </div>
             </article>
@@ -43,9 +43,13 @@ export default function Services() {
             {catalogueCategories
               .filter((c) => c.family === "services")
               .map((c) => (
-                <a key={c.slug} href={`/catalogue/${c.slug}/`}>
-                  {c.name} ↗
-                </a>
+                <Link
+                  prefetch={false}
+                  key={c.slug}
+                  href={`/catalogue/${c.slug}/`}
+                >
+                  {c.name}
+                </Link>
               ))}
           </div>
         </div>

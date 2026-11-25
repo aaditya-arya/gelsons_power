@@ -1,6 +1,7 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { ChevronDown, ArrowUpRight } from "lucide-react";
+import { ChevronDown, } from "lucide-react";
 import type { MenuGroup } from "@/lib/catalogue";
 export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
   const ref = useRef<HTMLDetailsElement>(null);
@@ -32,21 +33,23 @@ export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
             <span className="eyebrow">THE COMPLETE RANGE</span>
             <h2>Find what powers your next step.</h2>
           </div>
-          <a
+          <Link
+            prefetch={false}
             href="/catalogue/"
             onClick={() => {
               if (ref.current) ref.current.open = false;
             }}
           >
-            Search all products <ArrowUpRight size={16} />
-          </a>
+            Search all products
+          </Link>
         </div>
         <div className="mega-groups">
           {groups.map((g) => (
             <div key={g.id}>
               <h3>{g.name}</h3>
               {g.categories.map((c) => (
-                <a
+                <Link
+                  prefetch={false}
                   key={c.slug}
                   href={`/catalogue/${c.slug}/`}
                   onClick={() => {
@@ -55,13 +58,15 @@ export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
                 >
                   {c.name}
                   <span>{c.count}</span>
-                </a>
+                </Link>
               ))}
             </div>
           ))}
         </div>
         <div className="mega-menu-foot">
-          <a href="/products/">Compare solution families ↗</a>
+          <Link prefetch={false} href="/products/">
+            Compare solution families
+          </Link>
           <span>Equipment, batteries, power protection & service</span>
         </div>
       </div>

@@ -13,6 +13,8 @@ npm run dev
 
 Open the Local URL printed by the server, normally `http://127.0.0.1:5173/`. Keep the terminal running while using the website; `Ctrl+C` stops the server.
 
+If another project is using port 5173, run `npm run dev -- --port 5181` and open `http://127.0.0.1:5181/` instead.
+
 On startup, Vite may scan and bundle dependencies, especially after a configuration or dependency change. Once the Local URL appears, open it in your browser. The first page request also compiles development modules; subsequent requests are faster. `Sites local sign-in` is the local preview identity and does not require you to sign in.
 
 Run these checks in a second terminal while the development server is running:
@@ -35,6 +37,11 @@ To create the production build, stop the development server and run `npm run bui
 - `components/product-menu.tsx`: complete product navigation; mobile categories live in `components/mobile-nav.tsx`.
 - `app/page.tsx`: homepage.
 - `app/globals.css`: responsive styles and self-hosted fonts.
+- `app/refinements.css`: larger typography, responsive catalogue/sidebar, loading and motion.
+- `components/catalogue-sidebar.tsx`: category navigation on desktop and phones.
+- `lib/catalogue-pagination.ts`: 12 listings per page and crawlable page URLs.
+- `app/site-map/page.tsx` and `app/sitemap.ts`: visitor directory and XML/image sitemap.
+- `lib/selection-advice.ts`: buying and service guidance for each solution group.
 - `components/site.tsx`: shared navigation, footer and sections.
 - `components/requirement-builder.tsx`: local call brief tool. It does not submit an enquiry.
 - `public/images/`: existing company photos; provenance in `asset-sources.json`.

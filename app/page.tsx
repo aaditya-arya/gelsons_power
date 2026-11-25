@@ -1,12 +1,11 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import {
-  ArrowUpRight,
   Phone,
   Zap,
   ShieldCheck,
   Settings2,
   BatteryCharging,
-  MoveDown,
   Check,
 } from "lucide-react";
 import { SectionLabel, ProductGrid, Faq, CTA } from "@/components/site";
@@ -41,9 +40,9 @@ export default function Home() {
               essentials moving.
             </p>
             <div className="hero-actions">
-              <a href="/products/" className="button">
-                Explore our solutions <ArrowUpRight size={19} />
-              </a>
+              <Link prefetch={false} href="/products/" className="button">
+                Explore our solutions
+              </Link>
               <a href={phone.href} className="text-link">
                 <Phone size={17} /> Talk to our team
               </a>
@@ -83,7 +82,6 @@ export default function Home() {
                 <br />
                 <strong>what’s next.</strong>
               </span>
-              <ArrowUpRight size={30} />
             </div>
             <div className="vertical-text">
               GELSONS POWER SOLUTIONS — AHMEDABAD
@@ -92,9 +90,7 @@ export default function Home() {
         </div>
         <div className="wrap hero-bottom">
           <span>SUPPLY. PROTECT. MAINTAIN.</span>
-          <a href="#solutions">
-            Discover what powers us <MoveDown size={15} />
-          </a>
+          <a href="#solutions">Discover what powers us</a>
         </div>
       </section>
       <div className="capability-strip">
@@ -145,9 +141,9 @@ export default function Home() {
               A system is only part of the story. Keep maintenance, repairs and
               battery replacement in the plan.
             </p>
-            <a href="/services/" className="text-link">
-              Explore our services <ArrowUpRight size={19} />
-            </a>
+            <Link prefetch={false} href="/services/" className="text-link">
+              Explore our services
+            </Link>
             <div className="service-mini">
               <Settings2 size={30} />
               <p>
@@ -159,14 +155,13 @@ export default function Home() {
           </div>
           <div className="service-rows">
             {services.map((s, i) => (
-              <a href={`/services/#${s.id}`} key={s.id}>
+              <Link prefetch={false} href={`/services/#${s.id}`} key={s.id}>
                 <span className="mono">0{i + 1}</span>
                 <div>
                   <h3>{s.title}</h3>
                   <p>{s.text}</p>
                 </div>
-                <ArrowUpRight size={24} />
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -214,9 +209,9 @@ export default function Home() {
                 <Check size={16} /> Battery replacement support
               </span>
             </div>
-            <a href="/about/" className="text-link">
-              Get to know our company <ArrowUpRight size={19} />
-            </a>
+            <Link prefetch={false} href="/about/" className="text-link">
+              Get to know our company
+            </Link>
           </div>
         </div>
       </section>
@@ -245,9 +240,59 @@ export default function Home() {
               <span key={n}>
                 <small>0{i + 1}</small>
                 {n}
-                <ArrowUpRight size={16} />
               </span>
             ))}
+          </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap reading-block">
+          <div>
+            <SectionLabel>POWER BACKUP, EXPLAINED</SectionLabel>
+            <h2>UPS, batteries and power protection in Ahmedabad.</h2>
+          </div>
+          <div>
+            <p>
+              Gelsons Power Solutions brings together equipment supply, battery
+              options and service enquiries from Kathwada, Ahmedabad. Our{" "}
+              <Link prefetch={false} href="/catalogue/">
+                complete product catalogue
+              </Link>{" "}
+              includes online UPS systems, inverter and industrial batteries,
+              servo voltage stabilizers, inverters and isolation transformers,
+              with individual pages for listed models and configurations.
+            </p>
+            <h3>A better starting point for your requirement.</h3>
+            <p>
+              For a new UPS, share the connected equipment, supply phase and the
+              backup time you need. For a replacement battery, keep the existing
+              model, voltage, capacity and quantity ready. If voltage
+              fluctuations are the concern, explain the supply conditions and
+              equipment rating so the requirement can be discussed in context.
+            </p>
+            <p>
+              Compare the published specifications, then confirm the exact
+              configuration, current price, warranty and installation scope by
+              phone. Our{" "}
+              <Link prefetch={false} href="/resources/">
+                buying guides
+              </Link>{" "}
+              explain the questions to consider before you request a quotation.
+            </p>
+            <h3>Support for the system you already use.</h3>
+            <p>
+              Explore{" "}
+              <Link prefetch={false} href="/services/">
+                UPS repair, maintenance and battery replacement enquiries
+              </Link>
+              , or discuss a rental requirement. Keep the equipment make, model,
+              alarm details and site location ready. The team will confirm the
+              service scope, availability and commercial terms for your
+              requirement.
+            </p>
+            <Link prefetch={false} href="/contact/" className="button dark">
+              Discuss your power requirement
+            </Link>
           </div>
         </div>
       </section>
@@ -263,9 +308,9 @@ export default function Home() {
             <p className="section-copy">
               Start here, or talk to us about your specific requirement.
             </p>
-            <a className="text-link" href="/resources/">
-              Read our buying guides <ArrowUpRight size={18} />
-            </a>
+            <Link prefetch={false} className="text-link" href="/resources/">
+              Read our buying guides
+            </Link>
           </div>
           <Faq items={homeFaqs} />
         </div>

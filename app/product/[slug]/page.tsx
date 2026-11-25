@@ -1,6 +1,7 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Phone, ArrowUpRight, FileText } from "lucide-react";
+import { Phone, FileText } from "lucide-react";
 import { Breadcrumbs, SectionLabel, CTA } from "@/components/site";
 import { ProductGallery } from "@/components/product-gallery";
 import {
@@ -129,14 +130,18 @@ export default async function ProductDetail({
                   <Phone size={17} />
                   Call {phone.display}
                 </a>
-                <a className="text-link" href={`/contact/?item=${p.slug}`}>
-                  Prepare your enquiry <ArrowUpRight size={17} />
-                </a>
+                <Link
+                  prefetch={false}
+                  className="text-link"
+                  href={`/contact/?item=${p.slug}`}
+                >
+                  Prepare your enquiry
+                </Link>
               </div>
               {p.brochureUrl && (
                 <a className="brochure-link" href={phone.href}>
                   <FileText size={17} />
-                  Request brochure by phone <ArrowUpRight size={15} />
+                  Request brochure by phone
                 </a>
               )}
               {p.videoUrl && (
@@ -146,7 +151,7 @@ export default async function ProductDetail({
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Watch product video on YouTube <ArrowUpRight size={15} />
+                  Watch product video on YouTube
                 </a>
               )}
               <p className="detail-small">
@@ -193,10 +198,14 @@ export default async function ProductDetail({
               <h2>More in {category.name}</h2>
               <div>
                 {related.map((a) => (
-                  <a key={a.id} href={`/product/${a.slug}/`}>
+                  <Link
+                    prefetch={false}
+                    key={a.id}
+                    href={`/product/${a.slug}/`}
+                  >
                     {a.name}
-                    {a.variant ? " · " + a.variant : ""} ↗
-                  </a>
+                    {a.variant ? " · " + a.variant : ""}
+                  </Link>
                 ))}
               </div>
             </div>

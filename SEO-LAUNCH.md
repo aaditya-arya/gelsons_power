@@ -2,11 +2,13 @@
 
 ## Implemented
 
-- 174 server-rendered pages: the original 15-page structure, full catalogue index, 30 category pages and 128 individual product/service listing pages. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
+- 190 server-rendered canonical URLs: the original 15-page structure, full catalogue index, 30 category pages, 128 individual product/service pages, a visitor sitemap and 15 additional catalogue pagination URLs. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
 - LocalBusiness schema using the supplied company name, facility address, logo and phone. BreadcrumbList schema on product/category pages; Product or Service schema on individual listings; CollectionPage/ItemList on catalogue categories; Article schema on guides. No invented offers, stock status or reviews.
-- Generated sitemap.xml and robots.txt. Useful content is present in HTML before client JavaScript runs.
+- Generated sitemap.xml, including product image URLs, and robots.txt. The visitor sitemap at `/site-map/` links every listing in the server-rendered HTML. Catalogue pagination uses real `?page=n` links and self-referencing canonicals; search/filter state stays local. Useful content is present in HTML before client JavaScript runs.
+- Added equipment selection guidance, service enquiry checklists and contextual internal links. Product cards appear beside a desktop category sidebar, with a collapsed category picker on smaller screens. Twelve listings per page avoid an excessively long results page.
 - Permanent redirects for all 30 audited category URLs and six principal legacy URLs. The source-page category structure is preserved under `/catalogue/`. A full Search Console inventory of indexed aliases and inbound links is still required before switching domains.
 - Responsive layout, keyboard focus, skip link, labelled controls, native FAQ disclosures and reduced-motion support.
+- Larger navigation/footer and product text, client-side internal links, a hydration loading screen, navigation progress and route/content transitions. Loading feedback adds no artificial delay; the site remains usable without JavaScript.
 - Local images and fonts, explicit image dimensions, lazy-loaded images below the fold, high-priority hero image and social sharing artwork.
 - Phone-first enquiries. The requirement planner stays in the browser and does not collect or transmit personal information.
 
@@ -21,7 +23,7 @@ The private review site deliberately uses `noindex, nofollow` and disallows craw
 5. Connect domain and HTTPS on the chosen host. Pick a www/non-www canonical origin, redirect the other and retain existing email DNS records.
 6. Verify Google Search Console ownership, submit the canonical sitemap and inspect representative pages. Align the name, address and phone with Google Business Profile. Monitor crawl errors and redirects after launch.
 7. Test the final public site on phones, keyboard navigation and actual call links. Run Lighthouse/Core Web Vitals and Google's Rich Results Test. This build makes no claim of a measured Lighthouse score or guaranteed ranking.
-8. Add approved product photography and detailed product pages when verified specifications, availability and warranty terms are supplied.
+8. Replace or confirm flagged catalogue specifications, supply current brochures and confirm pricing, availability and warranty terms. The source audit and review files retain the original evidence.
 
 ## Sources
 

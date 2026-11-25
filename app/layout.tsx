@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { NavigationFeedback } from "@/components/navigation-feedback";
 import { Header, Footer } from "@/components/site";
 import { SITE_URL, INDEXING_ENABLED } from "@/lib/content";
 import "./globals.css";
 import "./catalogue/catalogue.css";
+import "./refinements.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -71,12 +74,32 @@ export default function RootLayout({
   return (
     <html lang="en-IN">
       <body id="top">
+        <Suspense fallback={null}>
+          <NavigationFeedback />
+        </Suspense>
+        <noscript>
+          <style>{`.site-loader { display: none !important; }`}</style>
+        </noscript>
         <a className="skip-link" href="#main">
           Skip to content
         </a>
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              name: "Gelsons Power Solutions",
+              url: SITE_URL + "/",
+              inLanguage: "en-IN",
+              publisher: { "@id": `${SITE_URL}/#business` },
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Check, Copy, Phone } from "lucide-react";
+import { Check, Copy, Phone } from "lucide-react";
 import { categories, phone } from "@/lib/content";
 export function RequirementBuilder({
   itemOptions = [],
@@ -149,7 +149,7 @@ export function RequirementBuilder({
           />
         </label>
         <button className="button dark" type="submit">
-          Prepare my call brief <ArrowUpRight size={18} />
+          Prepare my call brief
         </button>
         <p className="form-note">
           This tool runs in your browser. It does not send an enquiry or request

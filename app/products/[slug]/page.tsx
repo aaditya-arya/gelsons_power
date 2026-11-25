@@ -1,6 +1,7 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, Check, Phone } from "lucide-react";
+import { Check, Phone } from "lucide-react";
 import { categories, phone, SITE_URL } from "@/lib/content";
 import { Breadcrumbs, SectionLabel, Faq, CTA } from "@/components/site";
 import { CatalogueBrowser } from "@/components/catalogue-browser";
@@ -79,9 +80,13 @@ export default async function Category({
                 <span className="location-line">in Ahmedabad.</span>
               </h1>
               <p className="intro-copy">{c.intro}</p>
-              <a className="button" href={`/contact/?product=${c.slug}`}>
-                Discuss your requirement <ArrowUpRight size={18} />
-              </a>
+              <Link
+                prefetch={false}
+                className="button"
+                href={`/contact/?product=${c.slug}`}
+              >
+                Discuss your requirement
+              </Link>
               <p className="micro-copy">
                 Product selection starts with your application.
               </p>
@@ -149,7 +154,6 @@ export default async function Category({
             <a href={phone.href} className="text-link">
               <Phone size={17} />
               {phone.display}
-              <ArrowUpRight size={17} />
             </a>
           </aside>
         </div>
@@ -181,10 +185,9 @@ export default async function Category({
           {categories
             .filter((a) => a.slug !== c.slug)
             .map((a) => (
-              <a key={a.slug} href={`/products/${a.slug}/`}>
+              <Link prefetch={false} key={a.slug} href={`/products/${a.slug}/`}>
                 {a.short}
-                <ArrowUpRight size={17} />
-              </a>
+              </Link>
             ))}
         </div>
       </section>

@@ -1,11 +1,13 @@
-import { ArrowUpRight, ArrowRight, Phone, Zap, MapPin } from "lucide-react";
+import Link from "next/link";
+import { Phone, Zap, MapPin } from "lucide-react";
 import { categories, phone, address, mapUrl } from "@/lib/content";
 import { MobileNav } from "./mobile-nav";
 import { ProductMenu } from "./product-menu";
 import { menuGroups } from "@/lib/catalogue";
 function BrandLogo({ footer = false }: { footer?: boolean }) {
   return (
-    <a
+    <Link
+      prefetch={false}
       className={`brand${footer ? " brand-footer" : ""}`}
       href="/"
       aria-label="Gelsons Power Solutions home"
@@ -20,7 +22,7 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
         height="402"
         loading={footer ? "lazy" : "eager"}
       />
-    </a>
+    </Link>
   );
 }
 export function Header() {
@@ -32,7 +34,7 @@ export function Header() {
             <MapPin size={12} /> Kathwada, Ahmedabad
           </span>
           <span>Power solutions. Personal support.</span>
-          <a href={phone.href}>Talk to our team ↗</a>
+          <a href={phone.href}>Talk to our team </a>
         </div>
       </div>
       <header className="header">
@@ -40,14 +42,26 @@ export function Header() {
           <BrandLogo />
           <nav className="desktop-nav" aria-label="Main navigation">
             <ProductMenu groups={menuGroups} />
-            <a href="/services/">Services</a>
-            <a href="/about/">About us</a>
-            <a href="/resources/">Resources</a>
-            <a href="/contact/">Contact</a>
+            <Link prefetch={false} href="/services/">
+              Services
+            </Link>
+            <Link prefetch={false} href="/about/">
+              About us
+            </Link>
+            <Link prefetch={false} href="/resources/">
+              Resources
+            </Link>
+            <Link prefetch={false} href="/contact/">
+              Contact
+            </Link>
           </nav>
-          <a href="/contact/" className="button small nav-cta">
-            Discuss your requirement <ArrowUpRight size={16} />
-          </a>
+          <Link
+            prefetch={false}
+            href="/contact/"
+            className="button small nav-cta"
+          >
+            Discuss your requirement
+          </Link>
           <MobileNav groups={menuGroups} />
         </div>
       </header>
@@ -67,7 +81,6 @@ export function Footer() {
           </p>
           <a className="footer-phone" href={phone.href}>
             {phone.display}
-            <ArrowUpRight size={24} />
           </a>
         </div>
         <div className="footer-grid">
@@ -75,25 +88,40 @@ export function Footer() {
             <span className="eyebrow">FIND US</span>
             <p>{address}</p>
             <a href={mapUrl} target="_blank" rel="noreferrer">
-              Get directions <ArrowUpRight size={14} />
+              Get directions
             </a>
           </div>
           <div>
             <span className="eyebrow">SOLUTIONS</span>
-            <a href="/catalogue/">Complete product catalogue</a>
+            <Link prefetch={false} href="/catalogue/">
+              Complete product catalogue
+            </Link>
             {categories.map((c) => (
-              <a href={`/products/${c.slug}/`} key={c.slug}>
+              <Link prefetch={false} href={`/products/${c.slug}/`} key={c.slug}>
                 {c.short}
-              </a>
+              </Link>
             ))}
           </div>
           <div>
             <span className="eyebrow">GELSONS</span>
-            <a href="/about/">Our company</a>
-            <a href="/services/">Service & maintenance</a>
-            <a href="/resources/">Buying guides</a>
-            <a href="/contact/">Contact us</a>
-            <a href="/privacy/">Privacy</a>
+            <Link prefetch={false} href="/about/">
+              Our company
+            </Link>
+            <Link prefetch={false} href="/services/">
+              Service & maintenance
+            </Link>
+            <Link prefetch={false} href="/resources/">
+              Buying guides
+            </Link>
+            <Link prefetch={false} href="/contact/">
+              Contact us
+            </Link>
+            <Link prefetch={false} href="/privacy/">
+              Privacy
+            </Link>
+            <Link prefetch={false} href="/site-map/">
+              Sitemap
+            </Link>
           </div>
           <div>
             <span className="eyebrow">COMPANY DETAILS</span>
@@ -112,7 +140,7 @@ export function Footer() {
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Gelsons Power Solutions.</span>
           <span>Built around your power needs.</span>
-          <a href="#top">Back to top ↑</a>
+          <a href="#top">Back to top </a>
         </div>
       </div>
     </footer>
@@ -125,12 +153,16 @@ export function Breadcrumbs({
 }) {
   return (
     <nav className="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a>
+      <Link prefetch={false} href="/">
+        Home
+      </Link>
       {items.map((i, n) => (
         <span key={n}>
           <span aria-hidden="true">/</span>
           {i.href ? (
-            <a href={i.href}>{i.name}</a>
+            <Link prefetch={false} href={i.href}>
+              {i.name}
+            </Link>
           ) : (
             <span aria-current="page">{i.name}</span>
           )}
@@ -151,10 +183,14 @@ export function ProductGrid() {
   return (
     <div className="product-grid">
       {categories.map((c, i) => (
-        <a className="product-card" href={`/products/${c.slug}/`} key={c.slug}>
+        <Link
+          prefetch={false}
+          className="product-card"
+          href={`/products/${c.slug}/`}
+          key={c.slug}
+        >
           <div className="product-top">
             <span className="mono">0{i + 1}</span>
-            <ArrowUpRight size={22} />
           </div>
           <div className="product-image">
             <img
@@ -168,11 +204,9 @@ export function ProductGrid() {
           <div>
             <p className="product-label">{c.label}</p>
             <h3>{c.name}</h3>
-            <p className="product-link">
-              Explore solutions <ArrowRight size={15} />
-            </p>
+            <p className="product-link">Explore solutions</p>
           </div>
-        </a>
+        </Link>
       ))}
       <div className="product-card help-card">
         <span className="round-icon">
@@ -187,9 +221,9 @@ export function ProductGrid() {
           Tell us what needs to keep running. Let’s work out the right next
           step.
         </p>
-        <a className="button dark" href="/contact/">
-          Let’s talk <ArrowUpRight size={18} />
-        </a>
+        <Link prefetch={false} className="button dark" href="/contact/">
+          Let’s talk
+        </Link>
       </div>
     </div>
   );
@@ -232,7 +266,6 @@ export function CTA() {
           </p>
           <a href={phone.href} className="button white">
             <Phone size={18} /> Call {phone.display}
-            <ArrowUpRight size={18} />
           </a>
         </div>
       </div>

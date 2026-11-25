@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Phone, ArrowUpRight, MapPin } from "lucide-react";
+import { Phone, MapPin } from "lucide-react";
 import { PageIntro, SectionLabel } from "@/components/site";
 import { RequirementBuilder } from "@/components/requirement-builder";
 import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
@@ -35,7 +35,6 @@ export default function Contact() {
               </p>
               <a className="contact-number" href={phone.href}>
                 {phone.display}
-                <ArrowUpRight size={25} />
               </a>
               <p className="fineprint">
                 Tap to call on your phone, or dial the number above.
@@ -51,7 +50,7 @@ export default function Contact() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Open in Google Maps <ArrowUpRight size={16} />
+                Open in Google Maps
               </a>
               <p className="fineprint">Please call to confirm a visit.</p>
             </div>

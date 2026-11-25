@@ -115,7 +115,7 @@ export default function About() {
                 />
                 <figcaption>
                   {title}
-                  <span>↗</span>
+                  <span></span>
                 </figcaption>
               </figure>
             ))}

@@ -1,8 +1,12 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL, categories, guides } from "@/lib/content";
 import { catalogueCategories, catalogueProducts } from "@/lib/catalogue";
+import {
+  CATALOGUE_PAGE_SIZE,
+  cataloguePageHref,
+} from "@/lib/catalogue-pagination";
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const paths = [
     "",
     "products/",
     "catalogue/",
@@ -11,9 +15,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "contact/",
     "resources/",
     "privacy/",
+    "site-map/",
     ...categories.map((c) => `products/${c.slug}/`),
     ...guides.map((g) => `resources/${g.slug}/`),
     ...catalogueCategories.map((c) => `catalogue/${c.slug}/`),
     ...catalogueProducts.map((p) => `product/${p.slug}/`),
-  ].map((path) => ({ url: `${SITE_URL}/${path}` }));
+  ];
+  for (const [base, total] of [
+    ["/catalogue/", catalogueProducts.length],
+    ...catalogueCategories.map(
+      (c) => [`/catalogue/${c.slug}/`, c.productIds.length] as const,
+    ),
+  ] as const) {
+    for (let page = 2; page <= Math.ceil(total / CATALOGUE_PAGE_SIZE); page++)
+      paths.push(cataloguePageHref(base, page).slice(1));
+  }
+  return paths.map((path) => {
+    const product = path.startsWith("product/")
+      ? catalogueProducts.find((p) => `product/${p.slug}/` === path)
+      : undefined;
+    return {
+      url: `${SITE_URL}/${path}`,
+      ...(product
+        ? { images: product.images.map((i) => SITE_URL + i.src) }
+        : {}),
+    };
+  });
 }

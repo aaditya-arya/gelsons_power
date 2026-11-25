@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { PageIntro, ProductGrid, CTA } from "@/components/site";
 import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
@@ -31,9 +32,9 @@ export default function Products() {
                 specifications, photos and available brochures.
               </p>
             </div>
-            <a className="button dark" href="/catalogue/">
-              Browse the complete catalogue ↗
-            </a>
+            <Link prefetch={false} className="button dark" href="/catalogue/">
+              Browse the complete catalogue
+            </Link>
           </div>
           <p className="fineprint">
             Product models, specifications, availability and warranty terms are

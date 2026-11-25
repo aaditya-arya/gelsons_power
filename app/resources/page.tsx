@@ -1,5 +1,5 @@
+import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowUpRight } from "lucide-react";
 import { PageIntro, CTA } from "@/components/site";
 import { guides } from "@/lib/content";
 export const metadata: Metadata = {
@@ -19,7 +19,8 @@ export default function Resources() {
       <section className="section compact-top">
         <div className="wrap resource-grid">
           {guides.map((g, i) => (
-            <a
+            <Link
+              prefetch={false}
               key={g.slug}
               href={`/resources/${g.slug}/`}
               className="resource-card"
@@ -33,11 +34,9 @@ export default function Resources() {
                 <span className="eyebrow">{g.tag}</span>
                 <h2>{g.title}</h2>
                 <p>{g.description}</p>
-                <span className="text-link">
-                  Read the guide <ArrowUpRight size={17} />
-                </span>
+                <span className="text-link">Read the guide</span>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </section>

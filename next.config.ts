@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
       { source: "/profile.html", destination: "/about/", permanent: true },
       { source: "/enquiry.html", destination: "/contact/", permanent: true },
       { source: "/products.html", destination: "/catalogue/", permanent: true },
-      { source: "/sitemap.html", destination: "/catalogue/", permanent: true },
+      { source: "/sitemap.html", destination: "/site-map/", permanent: true },
       {
         source:
           "/hitachi-hirel-ups-apc-ups-exide-battery-microtek-invertor.html",
