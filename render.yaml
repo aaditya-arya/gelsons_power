@@ -8,9 +8,9 @@ services:
     buildCommand: npm ci --include=dev && npm run build
     staticPublishPath: out
     envVars:
-      - key: NEXT_PUBLIC_SITE_URL
-        value: https://www.gelsonspower.in
-      # Enter false for review; change this variable to true when the domain launches.
+      # Render supplies RENDER_EXTERNAL_URL for this site's own onrender.com URL.
+      # Set NEXT_PUBLIC_SITE_URL later only if connecting a new custom domain.
+      # Enter false for review; change this variable to true when ready to index.
       - key: INDEXING_ENABLED
         sync: false
     headers:

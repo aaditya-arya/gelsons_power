@@ -1,5 +1,6 @@
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.RENDER_EXTERNAL_URL ||
   "https://gelsons-power-solutions-redesign.aksharconsultancy13.chatgpt.site"
 ).replace(/\/$/, "");
 export const INDEXING_ENABLED = process.env.INDEXING_ENABLED === "true";

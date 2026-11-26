@@ -14,13 +14,13 @@
 
 ## Production launch checklist
 
-Review builds deliberately use `noindex, nofollow` and disallows crawling. The temporary Render URL is publicly accessible but should remain non-indexable until the approved domain is ready.
+Review builds deliberately use `noindex, nofollow` and disallow crawling. The new Render website is separate from the existing `.in` site. Keep indexing disabled while reviewing it; a custom domain is optional.
 
-1. Set `NEXT_PUBLIC_SITE_URL` to the approved public origin, for example `https://www.gelsonspower.in`. Set `INDEXING_ENABLED=true` for the production build. Rebuild and deploy; inspect actual rendered canonicals, robots metadata, sitemap and robots.txt.
+1. Leave `NEXT_PUBLIC_SITE_URL` unset to use the site's own `RENDER_EXTERNAL_URL`, or set it to a new approved custom domain. Do not point it to the existing `.in` site for this separate deployment. Set `INDEXING_ENABLED=true` when ready for indexing. Rebuild and deploy; inspect actual rendered canonicals, robots metadata, sitemap and robots.txt.
 2. Confirm the direct business phone. `079 4279 4168` comes from the IndiaMART-powered reference and may be a platform routing number. Replace it with the business-owned number before leaving that platform. Enable WhatsApp only after verifying the number supports it.
 3. Confirm the facility address, founding year, registrations and service availability with the client. The site uses the facility address rather than the residential registered office. Dealership authorisations, customer logos, prices and model specifications need current evidence before adding them.
-4. Inventory indexed and inbound-linked old URLs using Search Console and the existing sitemap. Add exact permanent redirects to matching pages. Do not redirect niche products to unrelated categories.
-5. Connect domain and HTTPS on the chosen host. Pick a www/non-www canonical origin, redirect the other and retain existing email DNS records.
+4. If an eventual migration of the old website is requested, inventory indexed and inbound-linked old URLs using Search Console and the existing sitemap. Add exact permanent redirects to matching pages. The current separate deployment does not move the old domain.
+5. Use Render's HTTPS address, or optionally connect a new custom domain. For a custom domain, pick a www/non-www canonical origin, redirect the other and retain existing email DNS records.
 6. Verify Google Search Console ownership, submit the canonical sitemap and inspect representative pages. Align the name, address and phone with Google Business Profile. Monitor crawl errors and redirects after launch.
 7. Test the final public site on phones, keyboard navigation and actual call links. Run Lighthouse/Core Web Vitals and Google's Rich Results Test. This build makes no claim of a measured Lighthouse score or guaranteed ranking.
 8. Replace or confirm flagged catalogue specifications, supply current brochures and confirm pricing, availability and warranty terms. The source audit and review files retain the original evidence.
