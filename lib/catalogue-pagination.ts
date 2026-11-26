@@ -1,6 +1,6 @@
 export const CATALOGUE_PAGE_SIZE = 12;
 export function cataloguePageHref(basePath: string, page: number) {
-  return page === 1 ? basePath : `${basePath}?page=${page}`;
+  return page === 1 ? basePath : `${basePath}page/${page}/`;
 }
 export function cataloguePage(
   value: string | string[] | undefined,

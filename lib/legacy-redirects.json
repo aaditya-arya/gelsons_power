@@ -1,0 +1,270 @@
+[
+  {
+    "source": "/index.html",
+    "destination": "/"
+  },
+  {
+    "source": "/profile.html",
+    "destination": "/about/"
+  },
+  {
+    "source": "/enquiry.html",
+    "destination": "/contact/"
+  },
+  {
+    "source": "/products.html",
+    "destination": "/catalogue/"
+  },
+  {
+    "source": "/sitemap.html",
+    "destination": "/site-map/"
+  },
+  {
+    "source": "/hitachi-hirel-ups-apc-ups-exide-battery-microtek-invertor.html",
+    "destination": "/catalogue/"
+  },
+  {
+    "source": "/online-ups.html",
+    "destination": "/catalogue/online-ups/"
+  },
+  {
+    "source": "/inverter-batteries.html",
+    "destination": "/catalogue/inverter-batteries/"
+  },
+  {
+    "source": "/voltage-stabilizer.html",
+    "destination": "/catalogue/voltage-stabilizer/"
+  },
+  {
+    "source": "/ups-battery.html",
+    "destination": "/catalogue/ups-battery/"
+  },
+  {
+    "source": "/servo-voltage-stabilizer.html",
+    "destination": "/catalogue/servo-voltage-stabilizer/"
+  },
+  {
+    "source": "/ups.html",
+    "destination": "/catalogue/ups/"
+  },
+  {
+    "source": "/smf-battery.html",
+    "destination": "/catalogue/smf-battery/"
+  },
+  {
+    "source": "/ups-inverter.html",
+    "destination": "/catalogue/ups-inverter/"
+  },
+  {
+    "source": "/isolation-transformer.html",
+    "destination": "/catalogue/isolation-transformer/"
+  },
+  {
+    "source": "/tubular-battery.html",
+    "destination": "/catalogue/tubular-battery/"
+  },
+  {
+    "source": "/computer-ups.html",
+    "destination": "/catalogue/computer-ups/"
+  },
+  {
+    "source": "/sine-wave-inverter.html",
+    "destination": "/catalogue/sine-wave-inverter/"
+  },
+  {
+    "source": "/exide-battery.html",
+    "destination": "/catalogue/exide-battery/"
+  },
+  {
+    "source": "/golf-cart-batteries.html",
+    "destination": "/catalogue/golf-cart-batteries/"
+  },
+  {
+    "source": "/delta-online-ups.html",
+    "destination": "/catalogue/delta-online-ups/"
+  },
+  {
+    "source": "/home-inverter.html",
+    "destination": "/catalogue/home-inverter/"
+  },
+  {
+    "source": "/traction-battery.html",
+    "destination": "/catalogue/traction-battery/"
+  },
+  {
+    "source": "/ups-rental-service.html",
+    "destination": "/catalogue/ups-rental-service/"
+  },
+  {
+    "source": "/igbt-online-ups.html",
+    "destination": "/catalogue/igbt-online-ups/"
+  },
+  {
+    "source": "/lead-acid-battery.html",
+    "destination": "/catalogue/lead-acid-battery/"
+  },
+  {
+    "source": "/microtek-inverters.html",
+    "destination": "/catalogue/microtek-inverters/"
+  },
+  {
+    "source": "/repairing-service.html",
+    "destination": "/catalogue/repairing-service/"
+  },
+  {
+    "source": "/power-capacitor.html",
+    "destination": "/catalogue/power-capacitor/"
+  },
+  {
+    "source": "/uninterruptible-power-supply.html",
+    "destination": "/catalogue/uninterruptible-power-supply/"
+  },
+  {
+    "source": "/amc-service.html",
+    "destination": "/catalogue/amc-service/"
+  },
+  {
+    "source": "/automatic-voltage-regulator.html",
+    "destination": "/catalogue/automatic-voltage-regulator/"
+  },
+  {
+    "source": "/battery.html",
+    "destination": "/catalogue/battery/"
+  },
+  {
+    "source": "/bpe-ups.html",
+    "destination": "/catalogue/bpe-ups/"
+  },
+  {
+    "source": "/inverters.html",
+    "destination": "/catalogue/inverters/"
+  },
+  {
+    "source": "/three-phase-online-ups-systems.html",
+    "destination": "/catalogue/three-phase-online-ups-systems/"
+  },
+  {
+    "source": "/catalogue/page/1/",
+    "destination": "/catalogue/"
+  },
+  {
+    "source": "/catalogue/online-ups/page/1/",
+    "destination": "/catalogue/online-ups/"
+  },
+  {
+    "source": "/catalogue/inverter-batteries/page/1/",
+    "destination": "/catalogue/inverter-batteries/"
+  },
+  {
+    "source": "/catalogue/voltage-stabilizer/page/1/",
+    "destination": "/catalogue/voltage-stabilizer/"
+  },
+  {
+    "source": "/catalogue/ups-battery/page/1/",
+    "destination": "/catalogue/ups-battery/"
+  },
+  {
+    "source": "/catalogue/servo-voltage-stabilizer/page/1/",
+    "destination": "/catalogue/servo-voltage-stabilizer/"
+  },
+  {
+    "source": "/catalogue/ups/page/1/",
+    "destination": "/catalogue/ups/"
+  },
+  {
+    "source": "/catalogue/smf-battery/page/1/",
+    "destination": "/catalogue/smf-battery/"
+  },
+  {
+    "source": "/catalogue/ups-inverter/page/1/",
+    "destination": "/catalogue/ups-inverter/"
+  },
+  {
+    "source": "/catalogue/isolation-transformer/page/1/",
+    "destination": "/catalogue/isolation-transformer/"
+  },
+  {
+    "source": "/catalogue/tubular-battery/page/1/",
+    "destination": "/catalogue/tubular-battery/"
+  },
+  {
+    "source": "/catalogue/computer-ups/page/1/",
+    "destination": "/catalogue/computer-ups/"
+  },
+  {
+    "source": "/catalogue/sine-wave-inverter/page/1/",
+    "destination": "/catalogue/sine-wave-inverter/"
+  },
+  {
+    "source": "/catalogue/exide-battery/page/1/",
+    "destination": "/catalogue/exide-battery/"
+  },
+  {
+    "source": "/catalogue/golf-cart-batteries/page/1/",
+    "destination": "/catalogue/golf-cart-batteries/"
+  },
+  {
+    "source": "/catalogue/delta-online-ups/page/1/",
+    "destination": "/catalogue/delta-online-ups/"
+  },
+  {
+    "source": "/catalogue/home-inverter/page/1/",
+    "destination": "/catalogue/home-inverter/"
+  },
+  {
+    "source": "/catalogue/traction-battery/page/1/",
+    "destination": "/catalogue/traction-battery/"
+  },
+  {
+    "source": "/catalogue/ups-rental-service/page/1/",
+    "destination": "/catalogue/ups-rental-service/"
+  },
+  {
+    "source": "/catalogue/igbt-online-ups/page/1/",
+    "destination": "/catalogue/igbt-online-ups/"
+  },
+  {
+    "source": "/catalogue/lead-acid-battery/page/1/",
+    "destination": "/catalogue/lead-acid-battery/"
+  },
+  {
+    "source": "/catalogue/microtek-inverters/page/1/",
+    "destination": "/catalogue/microtek-inverters/"
+  },
+  {
+    "source": "/catalogue/repairing-service/page/1/",
+    "destination": "/catalogue/repairing-service/"
+  },
+  {
+    "source": "/catalogue/power-capacitor/page/1/",
+    "destination": "/catalogue/power-capacitor/"
+  },
+  {
+    "source": "/catalogue/uninterruptible-power-supply/page/1/",
+    "destination": "/catalogue/uninterruptible-power-supply/"
+  },
+  {
+    "source": "/catalogue/amc-service/page/1/",
+    "destination": "/catalogue/amc-service/"
+  },
+  {
+    "source": "/catalogue/automatic-voltage-regulator/page/1/",
+    "destination": "/catalogue/automatic-voltage-regulator/"
+  },
+  {
+    "source": "/catalogue/battery/page/1/",
+    "destination": "/catalogue/battery/"
+  },
+  {
+    "source": "/catalogue/bpe-ups/page/1/",
+    "destination": "/catalogue/bpe-ups/"
+  },
+  {
+    "source": "/catalogue/inverters/page/1/",
+    "destination": "/catalogue/inverters/"
+  },
+  {
+    "source": "/catalogue/three-phase-online-ups-systems/page/1/",
+    "destination": "/catalogue/three-phase-online-ups-systems/"
+  }
+]

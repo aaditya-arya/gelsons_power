@@ -5,6 +5,7 @@ import { Check, Phone } from "lucide-react";
 import { categories, phone, SITE_URL } from "@/lib/content";
 import { Breadcrumbs, SectionLabel, Faq, CTA } from "@/components/site";
 import { CatalogueBrowser } from "@/components/catalogue-browser";
+export const dynamicParams = false;
 import {
   catalogueCategories,
   catalogueGroups,

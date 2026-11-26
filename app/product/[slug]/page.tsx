@@ -13,6 +13,7 @@ import {
   catalogueBreadcrumb,
 } from "@/lib/catalogue";
 import { phone, SITE_URL } from "@/lib/content";
+export const dynamicParams = false;
 export function generateStaticParams() {
   return catalogueProducts.map((p) => ({ slug: p.slug }));
 }

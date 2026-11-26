@@ -2,11 +2,11 @@
 
 ## Implemented
 
-- 190 server-rendered canonical URLs: the original 15-page structure, full catalogue index, 30 category pages, 128 individual product/service pages, a visitor sitemap and 15 additional catalogue pagination URLs. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
+- 190 pre-rendered canonical HTML pages: the original 15-page structure, full catalogue index, 30 category pages, 128 individual product/service pages, a visitor sitemap and 15 additional catalogue pagination URLs. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
 - LocalBusiness schema using the supplied company name, facility address, logo and phone. BreadcrumbList schema on product/category pages; Product or Service schema on individual listings; CollectionPage/ItemList on catalogue categories; Article schema on guides. No invented offers, stock status or reviews.
-- Generated sitemap.xml, including product image URLs, and robots.txt. The visitor sitemap at `/site-map/` links every listing in the server-rendered HTML. Catalogue pagination uses real `?page=n` links and self-referencing canonicals; search/filter state stays local. Useful content is present in HTML before client JavaScript runs.
+- Generated sitemap.xml, including product image URLs, and robots.txt. The visitor sitemap at `/site-map/` links every listing in the server-rendered HTML. Catalogue pagination uses real `/page/n/` links and self-referencing canonicals; search/filter state stays local. Useful content is present in HTML before client JavaScript runs.
 - Added equipment selection guidance, service enquiry checklists and contextual internal links. Product cards appear beside a desktop category sidebar, with a collapsed category picker on smaller screens. Twelve listings per page avoid an excessively long results page.
-- Permanent redirects for all 30 audited category URLs and six principal legacy URLs. The source-page category structure is preserved under `/catalogue/`. A full Search Console inventory of indexed aliases and inbound links is still required before switching domains.
+- Render permanent redirects for all 30 audited category URLs and six principal legacy URLs, plus 31 page-one aliases. The source-page category structure is preserved under `/catalogue/`. A full Search Console inventory of indexed aliases and inbound links is still required before switching domains.
 - Responsive layout, keyboard focus, skip link, labelled controls, native FAQ disclosures and reduced-motion support.
 - Larger navigation/footer and product text, client-side internal links, a hydration loading screen, navigation progress and route/content transitions. Loading feedback adds no artificial delay; the site remains usable without JavaScript.
 - Local images and fonts, explicit image dimensions, lazy-loaded images below the fold, high-priority hero image and social sharing artwork.
@@ -14,9 +14,9 @@
 
 ## Production launch checklist
 
-The private review site deliberately uses `noindex, nofollow` and disallows crawling. It is not the production domain.
+Review builds deliberately use `noindex, nofollow` and disallows crawling. The temporary Render URL is publicly accessible but should remain non-indexable until the approved domain is ready.
 
-1. Set `NEXT_PUBLIC_SITE_URL` to the approved public origin, for example `https://www.gelsonspower.in`. Set `INDEXING_ENABLED=true` for the production build/runtime. Rebuild and deploy; inspect actual rendered canonicals, robots metadata, sitemap and robots.txt.
+1. Set `NEXT_PUBLIC_SITE_URL` to the approved public origin, for example `https://www.gelsonspower.in`. Set `INDEXING_ENABLED=true` for the production build. Rebuild and deploy; inspect actual rendered canonicals, robots metadata, sitemap and robots.txt.
 2. Confirm the direct business phone. `079 4279 4168` comes from the IndiaMART-powered reference and may be a platform routing number. Replace it with the business-owned number before leaving that platform. Enable WhatsApp only after verifying the number supports it.
 3. Confirm the facility address, founding year, registrations and service availability with the client. The site uses the facility address rather than the residential registered office. Dealership authorisations, customer logos, prices and model specifications need current evidence before adding them.
 4. Inventory indexed and inbound-linked old URLs using Search Console and the existing sitemap. Add exact permanent redirects to matching pages. Do not redirect niche products to unrelated categories.
@@ -37,4 +37,4 @@ No fabricated ratings, testimonials, statistics, certifications, response times 
 
 ## Verification
 
-`npx tsc --noEmit` checks types. `npm run build` builds the production Worker. With the development server running, `python scripts/check-site.py http://127.0.0.1:5173` checks rendered pages, metadata, headings, schema, local assets, internal links, sitemap, preview indexing guard, 404 and representative legacy redirects. The script expects preview indexing to be disabled; adjust that assertion when checking the final production configuration.
+`npx tsc --noEmit` checks types. `npm run build` exports the production HTML, assets, sitemap and robots.txt to out/. With npm run preview running, `python scripts/check-site.py http://127.0.0.1:5181` checks rendered pages, metadata, headings, schema, local assets, internal links, sitemap, preview indexing guard, 404 and representative legacy redirects. The script expects preview indexing to be disabled; pass --indexing-enabled when checking the final production configuration. See DEPLOY-RENDER.md for deployment and DNS instructions.

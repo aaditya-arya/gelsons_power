@@ -1,6 +1,6 @@
 # Gelsons Power Solutions
 
-Responsive, server-rendered business website built with React, TypeScript and Vinext. Includes five solution-family pages, a searchable catalogue with 30 categories and 128 individual product/service listings, service information, company profile, three buying guides and a phone-first requirement planner.
+Responsive business website built with Next.js, React and TypeScript, exported as HTML for Render Static Sites. Includes five solution-family pages, a searchable catalogue with 30 categories and 128 individual product/service listings, service information, company profile, three buying guides and a phone-first requirement planner. No database is required.
 
 ## Run locally
 
@@ -15,16 +15,31 @@ Open the Local URL printed by the server, normally `http://127.0.0.1:5173/`. Kee
 
 If another project is using port 5173, run `npm run dev -- --port 5181` and open `http://127.0.0.1:5181/` instead.
 
-On startup, Vite may scan and bundle dependencies, especially after a configuration or dependency change. Once the Local URL appears, open it in your browser. The first page request also compiles development modules; subsequent requests are faster. `Sites local sign-in` is the local preview identity and does not require you to sign in.
+The development server compiles routes on demand. Production serves prebuilt files without a framework server.
 
-Run these checks in a second terminal while the development server is running:
+## Build and verify
+
+Stop the development server, then build and preview the exported files:
+
+```powershell
+npm run build
+npm run preview
+```
+
+The build creates `out/` with 190 canonical HTML pages, sitemap.xml, robots.txt, fonts and images. The preview serves those actual files at `http://127.0.0.1:5181/`, including the Render redirects. It does not start a framework server.
+
+Run these checks in a second terminal while the preview is running:
 
 ```powershell
 npx tsc --noEmit
-python scripts/check-site.py http://127.0.0.1:5173
+python scripts/check-site.py http://127.0.0.1:5181
 ```
 
-To create the production build, stop the development server and run `npm run build`.
+For an explicitly indexable production build, set `NEXT_PUBLIC_SITE_URL` and `INDEXING_ENABLED=true` before building, then add `--indexing-enabled` to the verification command. Environment changes require a rebuild because the output is static.
+
+## Deploy to Render
+
+Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this repository so Render applies `render.yaml`, including every legacy URL redirect. The first review deployment should use `INDEXING_ENABLED=false`; enable it when the custom domain is ready. Render publishes `out/` directly and needs no start command.
 
 ## Editing
 
@@ -45,10 +60,12 @@ To create the production build, stop the development server and run `npm run bui
 - `components/site.tsx`: shared navigation, footer and sections.
 - `components/requirement-builder.tsx`: local call brief tool. It does not submit an enquiry.
 - `public/images/`: existing company photos; provenance in `asset-sources.json`.
-- `next.config.ts`: permanent legacy URL redirects.
-- `.openai/hosting.json`: private Sites identity and deployment configuration.
+- `next.config.ts`: static export configuration.
+- `render.yaml` and `lib/legacy-redirects.json`: Render deployment and 67 matching permanent redirects.
+- `scripts/serve-static.mjs`: local verification server for the exported files.
+- `.openai/hosting.json`, `vite.config.ts` and `worker/`: retained configuration from the earlier private Sites preview; the Render build does not use them.
 
-Read [SEO-LAUNCH.md](SEO-LAUNCH.md) before the domain switch. The private review copy has indexing disabled. No change has been made to the existing website or DNS. No email, WhatsApp integration or callback service is configured.
+Read [SEO-LAUNCH.md](SEO-LAUNCH.md) before the domain switch. Review builds have indexing disabled by default. No change has been made to the existing website or DNS. No email, WhatsApp integration or callback service is configured.
 
 ## Refreshing source data
 

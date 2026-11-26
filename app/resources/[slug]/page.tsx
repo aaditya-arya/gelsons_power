@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { guides, SITE_URL } from "@/lib/content";
 import { Breadcrumbs, SectionLabel, CTA } from "@/components/site";
+export const dynamicParams = false;
 export function generateStaticParams() {
   return guides.map((g) => ({ slug: g.slug }));
 }

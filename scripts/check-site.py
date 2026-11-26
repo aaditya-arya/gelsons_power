@@ -1,7 +1,7 @@
 """Check rendered pages and the SEO migration without a browser dependency."""
 import json, urllib.request, urllib.error, sys
 from html.parser import HTMLParser
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse
 import math
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -13,7 +13,8 @@ PATHS += ['/resources/'+x+'/' for x in ['choosing-a-ups','battery-replacement-ch
 CATALOGUE=json.loads((Path(__file__).resolve().parents[1]/'lib/catalogue.json').read_text(encoding='utf-8'))
 PATHS += ['/catalogue/']+['/catalogue/'+c['slug']+'/' for c in CATALOGUE['categories']]+['/product/'+p['slug']+'/' for p in CATALOGUE['products']]
 COLLECTIONS=[('/catalogue/',len(CATALOGUE['products']))]+[('/catalogue/'+c['slug']+'/',len(c['productIds'])) for c in CATALOGUE['categories']]
-PATHS += [base+'?page='+str(page) for base,total in COLLECTIONS for page in range(2,math.ceil(total/12)+1)]
+PATHS += [base+'page/'+str(page)+'/' for base,total in COLLECTIONS for page in range(2,math.ceil(total/12)+1)]
+INDEXING_ENABLED='--indexing-enabled' in sys.argv
 class Page(HTMLParser):
  def __init__(self): super().__init__(); self.h1=0; self.title=''; self.in_title=False; self.description=''; self.canonical=''; self.robots=''; self.links=[]; self.assets=[]; self.schemas=[]; self.schema=False; self.schema_text=''
  def handle_starttag(self,tag,attrs):
@@ -43,7 +44,7 @@ def check_page(path):
  assert p.h1==1,(path,'H1 count',p.h1)
  assert p.title and p.description,(path,'Missing title or description')
  assert urlparse(p.canonical).path==urlparse(path).path and urlparse(p.canonical).query==urlparse(path).query,(path,'Canonical',p.canonical)
- assert 'noindex' in p.robots,(path,'Preview indexing guard missing')
+ assert ('noindex' not in p.robots if INDEXING_ENABLED else 'noindex' in p.robots),(path,'Unexpected indexing directive',p.robots)
  assert any(s.get('@type')=='LocalBusiness' for s in p.schemas),(path,'Missing business schema')
  if path.startswith('/product/'):
   item=next(i for i in CATALOGUE['products'] if '/product/'+i['slug']+'/'==path)
@@ -51,9 +52,10 @@ def check_page(path):
   assert any(s.get('@type')==expected for s in p.schemas),(path,'Missing item schema')
   assert len([s for s in p.schemas if s.get('@type')=='BreadcrumbList'])==1,(path,'Missing breadcrumbs')
  if path.startswith('/catalogue/'):
-  base=urlparse(path).path
+  route=urlparse(path).path
+  base=route.split('page/')[0]
   total=next(total for route,total in COLLECTIONS if route==base)
-  page=int(parse_qs(urlparse(path).query).get('page',['1'])[0])
+  page=int(route.split('page/')[1].strip('/')) if 'page/' in route else 1
   expected=min(12,total-(page-1)*12)
   assert any(s.get('@type')=='CollectionPage' and s.get('mainEntity',{}).get('numberOfItems')==expected for s in p.schemas),(path,'Collection inventory mismatch')
   product_links={a for a in p.links if a.startswith('/product/')}
@@ -72,7 +74,8 @@ assert links<=set(PATHS),('Unknown internal links',links-set(PATHS))
 def check_asset(path):
  with urllib.request.urlopen(BASE+path,timeout=60) as r:assert r.status==200,path
 with ThreadPoolExecutor(max_workers=5) as pool:list(pool.map(check_asset,assets|{'/favicon-32.png','/favicon-192.png','/apple-touch-icon.png','/og-image.png','/images/gelsons-power-logo@2x.webp'}))
-_,robots=get('/robots.txt');assert 'Disallow: /' in robots,'Preview robots must disallow crawling'
+_,robots=get('/robots.txt')
+assert ('Allow: /' in robots and 'Disallow: /' not in robots) if INDEXING_ENABLED else 'Disallow: /' in robots,'Unexpected robots.txt directives'
 _,sitemap=get('/sitemap.xml')
 xml=ET.fromstring(sitemap)
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
@@ -81,13 +84,16 @@ assert len(xml_urls)==len(set(xml_urls))==len(PATHS),('Sitemap duplicates or cov
 for path in PATHS:assert any(urlparse(u).path+('?' + urlparse(u).query if urlparse(u).query else '')==path for u in xml_urls),('Missing from sitemap',path)
 html_map=next(p for path,p in pages if path=='/site-map/')
 assert {'/product/'+p['slug']+'/' for p in CATALOGUE['products']} <= set(html_map.links),'HTML sitemap misses product links'
-for bad in ['/catalogue/?page=999','/catalogue/online-ups/?page=0']:
+for bad in ['/catalogue/page/999/','/catalogue/online-ups/page/0/','/catalogue/page/02/']:
  try:get(bad);raise AssertionError('Invalid page returned 200: '+bad)
  except urllib.error.HTTPError as e:assert e.code==404,e.code
 try:get('/products/this-product-does-not-exist/');raise AssertionError('Missing product returned 200')
 except urllib.error.HTTPError as e:assert e.code==404,e.code
-for old,new in [('/profile.html','/about/'),('/enquiry.html','/contact/'),('/sitemap.html','/site-map/')]+[(c['legacyPath'],'/catalogue/'+c['slug']+'/') for c in CATALOGUE['categories']]:
- with urllib.request.urlopen(BASE+old,timeout=60) as r:assert urlparse(r.url).path==new,(old,r.url)
-report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','preview robots','404','33 legacy redirects']}
-(Path(__file__).resolve().parents[1]/'.sites-runtime/catalogue-verification.json').write_text(json.dumps(report,indent=2))
+REDIRECTS=json.loads((Path(__file__).resolve().parents[1]/'lib/legacy-redirects.json').read_text(encoding='utf-8'))
+for rule in REDIRECTS:
+ with urllib.request.urlopen(BASE+rule['source'],timeout=60) as r:assert urlparse(r.url).path==rule['destination'],(rule,r.url)
+report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
+report_path=Path(__file__).resolve().parents[1]/'.sites-runtime/catalogue-verification.json'
+report_path.parent.mkdir(exist_ok=True)
+report_path.write_text(json.dumps(report,indent=2))
 print(f'Validated {len(pages)} pages, {len(assets)} images, metadata, JSON-LD, local links, sitemap, robots, 404 and legacy redirects.')
