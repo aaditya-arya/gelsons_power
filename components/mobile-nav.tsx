@@ -3,6 +3,8 @@ import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { Menu, X } from "lucide-react";
 import type { MenuGroup } from "@/lib/catalogue";
+import { SearchTrigger } from "./search-trigger";
+
 export function MobileNav({ groups }: { groups: MenuGroup[] }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -30,75 +32,95 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
       window.removeEventListener("resize", resize);
     };
   }, [open]);
+
   return (
     <div className="mobile-nav" ref={ref}>
-      <button
-        ref={button}
-        type="button"
-        aria-expanded={open}
-        aria-controls="mobile-menu"
-        aria-label={open ? "Close navigation" : "Open navigation"}
-        onClick={() => setOpen(!open)}
-      >
-        {open ? <X size={22} /> : <Menu size={22} />}
-      </button>
+      <div className="mobile-nav-bar">
+        <SearchTrigger
+          className="mobile-header-search"
+          label="Search catalogue"
+          iconOnly
+          onAfterClick={() => setOpen(false)}
+        />
+        <button
+          ref={button}
+          type="button"
+          className="mobile-menu-toggle"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          aria-label={open ? "Close navigation" : "Open navigation"}
+          onClick={() => setOpen(!open)}
+        >
+          {open ? <X size={21} /> : <Menu size={21} />}
+        </button>
+      </div>
       {open && (
-        <nav id="mobile-menu" aria-label="Mobile navigation">
-          <details className="mobile-products">
-            <summary>
-              Products <span>+</span>
-            </summary>
-            <Link
-              prefetch={false}
-              href="/catalogue/"
-              onClick={() => setOpen(false)}
-            >
-              Search the complete catalogue
-            </Link>
-            {groups.map((g) => (
-              <details key={g.id}>
-                <summary>
-                  {g.name}
-                  <span>+</span>
-                </summary>
-                {g.categories.map((c) => (
-                  <Link
-                    prefetch={false}
-                    href={`/catalogue/${c.slug}/`}
-                    key={c.slug}
-                    onClick={() => setOpen(false)}
-                  >
-                    {c.name}
-                    <small>{c.count}</small>
-                  </Link>
+        <>
+          <div
+            className="mobile-nav-backdrop"
+            aria-hidden="true"
+            onClick={() => setOpen(false)}
+          />
+          <nav id="mobile-menu" aria-label="Mobile navigation">
+            <SearchTrigger
+              className="mobile-drawer-search"
+              label="Search products & catalogue"
+              onAfterClick={() => setOpen(false)}
+            />
+            <details className="mobile-products">
+              <summary>
+                Products <span className="disclosure-plus" aria-hidden="true">+</span>
+              </summary>
+              <div className="mobile-products-body">
+                {groups.map((g) => (
+                  <details key={g.id}>
+                    <summary>
+                      {g.name}
+                      <span className="disclosure-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div className="mobile-sub-links">
+                      {g.categories.map((c) => (
+                        <Link
+                          prefetch={false}
+                          href={`/catalogue/${c.slug}/`}
+                          key={c.slug}
+                          onClick={() => setOpen(false)}
+                        >
+                          {c.name}
+                          <small>{c.count}</small>
+                        </Link>
+                      ))}
+                    </div>
+                  </details>
                 ))}
-              </details>
+                <Link
+                  prefetch={false}
+                  href="/products/"
+                  className="mobile-compare-link"
+                  onClick={() => setOpen(false)}
+                >
+                  Compare solution families
+                </Link>
+              </div>
+            </details>
+            {[
+              ["Services", "/services/"],
+              ["About us", "/about/"],
+              ["Resources", "/resources/"],
+              ["Contact", "/contact/"],
+            ].map(([label, url]) => (
+              <Link
+                prefetch={false}
+                href={url}
+                key={url}
+                className="mobile-nav-link"
+                onClick={() => setOpen(false)}
+              >
+                {label}
+              </Link>
             ))}
-            <Link
-              prefetch={false}
-              href="/products/"
-              onClick={() => setOpen(false)}
-            >
-              Compare solution families
-            </Link>
-          </details>
-          {[
-            ["Services", "/services/"],
-            ["About us", "/about/"],
-            ["Resources", "/resources/"],
-            ["Contact", "/contact/"],
-          ].map(([label, url]) => (
-            <Link
-              prefetch={false}
-              href={url}
-              key={url}
-              onClick={() => setOpen(false)}
-            >
-              {label}
-              <span></span>
-            </Link>
-          ))}
-        </nav>
+          </nav>
+        </>
       )}
     </div>
   );

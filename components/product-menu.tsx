@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { ChevronDown, } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import type { MenuGroup } from "@/lib/catalogue";
+import { SearchTrigger } from "./search-trigger";
 export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
   const ref = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
@@ -33,15 +34,13 @@ export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
             <span className="eyebrow">THE COMPLETE RANGE</span>
             <h2>Find what powers your next step.</h2>
           </div>
-          <Link
-            prefetch={false}
-            href="/catalogue/"
-            onClick={() => {
+          <SearchTrigger
+            className="mega-search-btn"
+            label="Search products"
+            onAfterClick={() => {
               if (ref.current) ref.current.open = false;
             }}
-          >
-            Search all products
-          </Link>
+          />
         </div>
         <div className="mega-groups">
           {groups.map((g) => (

@@ -14,6 +14,7 @@ import {
   catalogueGroups,
   categoryDescriptions,
   getCategoryProducts,
+  menuGroups,
   productCards,
   safeJson,
   catalogueBreadcrumb,
@@ -98,6 +99,8 @@ export function CatalogueCategoryPage({
               items={productCards(products)}
               categories={catalogueCategories}
               groups={catalogueGroups}
+              menuGroups={menuGroups}
+              activeCategory={c.slug}
               initialCategory={c.slug}
               initialPage={page}
               basePath={`/catalogue/${c.slug}/`}

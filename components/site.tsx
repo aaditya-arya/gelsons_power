@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { Phone, Zap, MapPin } from "lucide-react";
+import { Phone, Zap } from "lucide-react";
 import { categories, phone, address, mapUrl } from "@/lib/content";
 import { MobileNav } from "./mobile-nav";
 import { ProductMenu } from "./product-menu";
+import { SearchTrigger } from "./search-trigger";
 import { menuGroups } from "@/lib/catalogue";
 function BrandLogo({ footer = false }: { footer?: boolean }) {
   return (
@@ -27,34 +28,26 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
 }
 export function Header() {
   return (
-    <>
-      <div className="topbar">
-        <div className="wrap">
-          <span>
-            <MapPin size={12} /> Kathwada, Ahmedabad
-          </span>
-          <span>Power solutions. Personal support.</span>
-          <a href={phone.href}>Talk to our team </a>
-        </div>
-      </div>
-      <header className="header">
-        <div className="wrap nav">
-          <BrandLogo />
-          <nav className="desktop-nav" aria-label="Main navigation">
-            <ProductMenu groups={menuGroups} />
-            <Link prefetch={false} href="/services/">
-              Services
-            </Link>
-            <Link prefetch={false} href="/about/">
-              About us
-            </Link>
-            <Link prefetch={false} href="/resources/">
-              Resources
-            </Link>
-            <Link prefetch={false} href="/contact/">
-              Contact
-            </Link>
-          </nav>
+    <header className="header">
+      <div className="wrap nav">
+        <BrandLogo />
+        <nav className="desktop-nav" aria-label="Main navigation">
+          <ProductMenu groups={menuGroups} />
+          <Link prefetch={false} href="/services/">
+            Services
+          </Link>
+          <Link prefetch={false} href="/about/">
+            About us
+          </Link>
+          <Link prefetch={false} href="/resources/">
+            Resources
+          </Link>
+          <Link prefetch={false} href="/contact/">
+            Contact
+          </Link>
+        </nav>
+        <div className="header-actions">
+          <SearchTrigger className="header-search-btn" label="Search" />
           <Link
             prefetch={false}
             href="/contact/"
@@ -62,10 +55,10 @@ export function Header() {
           >
             Discuss your requirement
           </Link>
-          <MobileNav groups={menuGroups} />
         </div>
-      </header>
-    </>
+        <MobileNav groups={menuGroups} />
+      </div>
+    </header>
   );
 }
 export function Footer() {

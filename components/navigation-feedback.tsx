@@ -1,12 +1,13 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 
 export function NavigationFeedback() {
   const pathname = usePathname();
   const search = useSearchParams().toString();
-  const [booting, setBooting] = useState(true);
   const [pending, setPending] = useState(false);
+  const pendingSince = useRef<number>(0);
+
   useEffect(() => {
     if (
       !window.IntersectionObserver ||
@@ -38,10 +39,14 @@ export function NavigationFeedback() {
       elements.forEach((element) => delete element.dataset.reveal);
     };
   }, [pathname, search]);
+
   useEffect(() => {
-    setBooting(false);
-    setPending(false);
-  }, [pathname, search]);
+    const elapsed = Date.now() - pendingSince.current;
+    const delay = pending && elapsed < 220 ? 220 - elapsed : 0;
+    const timer = setTimeout(() => setPending(false), delay);
+    return () => clearTimeout(timer);
+  }, [pathname, search, pending]);
+
   useEffect(() => {
     let timeout: ReturnType<typeof setTimeout>;
     function finish() {
@@ -63,12 +68,16 @@ export function NavigationFeedback() {
           : null;
       if (!link || link.target === "_blank" || link.hasAttribute("download"))
         return;
+      const hrefAttr = link.getAttribute("href") || "";
+      if (hrefAttr.startsWith("tel:") || hrefAttr.startsWith("mailto:") || hrefAttr.startsWith("#"))
+        return;
       const target = new URL(link.href, location.href);
       if (
         target.origin !== location.origin ||
         target.pathname + target.search === location.pathname + location.search
       )
         return;
+      pendingSince.current = Date.now();
       setPending(true);
       clearTimeout(timeout);
       timeout = setTimeout(finish, 12000);
@@ -83,6 +92,7 @@ export function NavigationFeedback() {
       clearTimeout(timeout);
     };
   }, []);
+
   return (
     <>
       <div
@@ -93,24 +103,14 @@ export function NavigationFeedback() {
         <span />
       </div>
       <div
-        className="site-loader"
-        data-visible={booting}
-        aria-hidden={!booting}
+        className="navigation-spinner"
+        data-active={pending}
+        role="status"
+        aria-live="polite"
       >
-        <div className="loader-card">
-          <img
-            src="/images/gelsons-power-logo.webp"
-            alt="Gelsons Power"
-            width="1000"
-            height="402"
-          />
-          <span className="loader-track" />
-          <p>Getting things ready.</p>
-        </div>
+        <span className="spinner-ring" aria-hidden="true" />
+        <span>Loading…</span>
       </div>
-      <span className="sr-only" role="status" aria-live="polite">
-        {pending ? "Loading page…" : ""}
-      </span>
     </>
   );
 }

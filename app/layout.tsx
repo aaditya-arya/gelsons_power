@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { NavigationFeedback } from "@/components/navigation-feedback";
 import { Header, Footer } from "@/components/site";
@@ -6,6 +6,10 @@ import { SITE_URL, INDEXING_ENABLED } from "@/lib/content";
 import "./globals.css";
 import "./catalogue/catalogue.css";
 import "./refinements.css";
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {

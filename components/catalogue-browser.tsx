@@ -1,17 +1,21 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   CATALOGUE_PAGE_SIZE,
   cataloguePageHref,
 } from "@/lib/catalogue-pagination";
-import { Search, X } from "lucide-react";
-import type { ProductCardData } from "@/lib/catalogue";
+import { Search, SlidersHorizontal, LayoutGrid, X } from "lucide-react";
+import type { MenuGroup, ProductCardData } from "@/lib/catalogue";
+
 type Option = { slug: string; name: string };
+
 export function CatalogueBrowser({
   items,
   categories,
   groups,
+  menuGroups = [],
+  activeCategory,
   initialCategory = "all",
   initialFamily = "all",
   heading = "Explore the range",
@@ -21,6 +25,8 @@ export function CatalogueBrowser({
   items: ProductCardData[];
   categories: Option[];
   groups: { id: string; name: string }[];
+  menuGroups?: MenuGroup[];
+  activeCategory?: string;
   initialCategory?: string;
   initialFamily?: string;
   heading?: string;
@@ -33,6 +39,52 @@ export function CatalogueBrowser({
   const [family, setFamily] = useState(initialFamily);
   const [brand, setBrand] = useState("all");
   const [sort, setSort] = useState("original");
+  const [searchHighlighted, setSearchHighlighted] = useState(false);
+  const [isUpdating, setIsUpdating] = useState(false);
+
+  const searchBoxRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
+  const updateTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const highlightTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const scrollToSearch = useCallback(() => {
+    const target = searchBoxRef.current;
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    setSearchHighlighted(true);
+    if (highlightTimer.current) clearTimeout(highlightTimer.current);
+    highlightTimer.current = setTimeout(() => setSearchHighlighted(false), 1400);
+    setTimeout(() => {
+      searchInputRef.current?.focus({ preventScroll: true });
+    }, 320);
+  }, []);
+
+  useEffect(() => {
+    if (window.location.hash === "#catalogue-search") {
+      requestAnimationFrame(() => scrollToSearch());
+    }
+    function onHashChange() {
+      if (window.location.hash === "#catalogue-search") scrollToSearch();
+    }
+    function onFocusSearch() {
+      scrollToSearch();
+    }
+    window.addEventListener("hashchange", onHashChange);
+    window.addEventListener("gelsons:focus-search", onFocusSearch);
+    return () => {
+      window.removeEventListener("hashchange", onHashChange);
+      window.removeEventListener("gelsons:focus-search", onFocusSearch);
+      if (updateTimer.current) clearTimeout(updateTimer.current);
+      if (highlightTimer.current) clearTimeout(highlightTimer.current);
+    };
+  }, [scrollToSearch]);
+
+  function triggerUpdateFeedback() {
+    setIsUpdating(true);
+    if (updateTimer.current) clearTimeout(updateTimer.current);
+    updateTimer.current = setTimeout(() => setIsUpdating(false), 260);
+  }
+
   const brands = useMemo(
     () =>
       [...new Set(items.map((i) => i.brand).filter(Boolean))].sort((a, b) =>
@@ -56,6 +108,7 @@ export function CatalogueBrowser({
     if (sort === "name") result.sort((a, b) => a.name.localeCompare(b.name));
     return result;
   }, [items, query, category, family, brand, sort]);
+
   function reset() {
     setPage(1);
     setQuery("");
@@ -63,7 +116,9 @@ export function CatalogueBrowser({
     setFamily(initialFamily);
     setBrand("all");
     setSort("original");
+    triggerUpdateFeedback();
   }
+
   const activeFilters = Boolean(
     query.trim() ||
     category !== initialCategory ||
@@ -80,10 +135,13 @@ export function CatalogueBrowser({
   const visible = basePath
     ? filtered.slice(start, start + CATALOGUE_PAGE_SIZE)
     : filtered;
+
   function changeFilter(update: () => void) {
     update();
     setPage(1);
+    triggerUpdateFeedback();
   }
+
   return (
     <div className="catalogue-browser" id="catalogue-results">
       <div className="catalogue-toolbar">
@@ -91,32 +149,63 @@ export function CatalogueBrowser({
           <span className="eyebrow">PRODUCT & SERVICE CATALOGUE</span>
           <h2>{heading}</h2>
         </div>
-        <p aria-live="polite">
+        <p className="catalogue-results-count" aria-live="polite">
+          {isUpdating && <span className="spinner-ring small" aria-hidden="true" />}
           {filtered.length
             ? `${start + 1}–${start + visible.length} of ${filtered.length}`
             : "0"}{" "}
           listings
         </p>
       </div>
-      <div className="catalogue-controls">
+      <div
+        className="catalogue-controls"
+        id="catalogue-search"
+        ref={searchBoxRef}
+        data-highlighted={searchHighlighted}
+      >
         <label className="catalogue-search">
           <span className="sr-only">
             Search by product, brand, capacity or model
           </span>
-          <Search size={18} />
+          <span className="catalogue-search-icon" aria-hidden="true">
+            {isUpdating ? (
+              <span className="spinner-ring small" />
+            ) : (
+              <Search size={18} />
+            )}
+          </span>
           <input
+            ref={searchInputRef}
             type="search"
             value={query}
             onChange={(e) => changeFilter(() => setQuery(e.target.value))}
             placeholder="Search products, brands, models or capacity…"
           />
+          {query && (
+            <button
+              type="button"
+              className="search-clear-btn"
+              aria-label="Clear search"
+              onClick={() => {
+                changeFilter(() => setQuery(""));
+                searchInputRef.current?.focus();
+              }}
+            >
+              <X size={16} />
+            </button>
+          )}
         </label>
+
         <details className="filter-disclosure">
           <summary>
-            Filter & sort{" "}
-            <span>
+            <span className="disclosure-title">
+              <SlidersHorizontal size={16} aria-hidden="true" />
+              Filter & sort
+            </span>
+            <span className="disclosure-hint">
               {activeFilters ? "Filters applied" : "Solution, category, brand"}
             </span>
+            <span className="disclosure-plus" aria-hidden="true">+</span>
           </summary>
           <div className="catalogue-filters">
             {initialFamily === "all" && (
@@ -183,14 +272,54 @@ export function CatalogueBrowser({
             </button>
           </div>
         </details>
+
+        {menuGroups.length > 0 && (
+          <details className="mobile-category-panel">
+            <summary>
+              <span className="disclosure-title">
+                <LayoutGrid size={16} aria-hidden="true" />
+                Browse categories
+              </span>
+              <span className="disclosure-plus" aria-hidden="true">+</span>
+            </summary>
+            <nav aria-label="Mobile catalogue categories">
+              <Link
+                prefetch={false}
+                href="/catalogue/"
+                aria-current={!activeCategory ? "page" : undefined}
+                className="all-categories"
+              >
+                All products & services
+              </Link>
+              {menuGroups.map((group) => (
+                <div className="sidebar-group" key={group.id}>
+                  <h3>{group.name}</h3>
+                  {group.categories.map((c) => (
+                    <Link
+                      prefetch={false}
+                      key={c.slug}
+                      href={`/catalogue/${c.slug}/`}
+                      aria-current={activeCategory === c.slug ? "page" : undefined}
+                    >
+                      <span>{c.name}</span>
+                      <small>{c.count}</small>
+                    </Link>
+                  ))}
+                </div>
+              ))}
+            </nav>
+          </details>
+        )}
+
         {activeFilters && (
           <button type="button" className="active-filter-reset" onClick={reset}>
             Clear filters
           </button>
         )}
       </div>
+
       {filtered.length ? (
-        <div className="listing-grid">
+        <div className="listing-grid" data-updating={isUpdating}>
           {visible.map((i) => (
             <article key={i.id} className="listing-card" id={i.slug}>
               <Link
@@ -267,9 +396,10 @@ export function CatalogueBrowser({
                   aria-current={n === currentPage ? "page" : undefined}
                   onClick={() => {
                     setPage(n);
+                    triggerUpdateFeedback();
                     document
-                      .getElementById("catalogue-results")
-                      ?.scrollIntoView({ block: "start" });
+                      .getElementById("catalogue-search")
+                      ?.scrollIntoView({ behavior: "smooth", block: "start" });
                   }}
                 >
                   {n}

@@ -7,6 +7,7 @@ import {
   catalogueCategories,
   catalogueGroups,
   catalogueProducts,
+  menuGroups,
   productCards,
   safeJson,
   catalogueBreadcrumb,
@@ -31,16 +32,16 @@ export function CataloguePage({ page = 1 }: { page?: number }) {
   const url = SITE_URL + cataloguePageHref("/catalogue/", page);
   return (
     <>
-      <section className="catalogue-heading">
+      <section className="catalogue-heading compact-catalogue-heading">
         <div className="wrap">
           <Breadcrumbs items={[{ name: "Product catalogue" }]} />
-          <SectionLabel>POWER SOLUTIONS IN AHMEDABAD</SectionLabel>
-          <h1>Find the power solution you need.</h1>
-          <p>
-            Compare {catalogueProducts.length} product and service listings
-            across {catalogueCategories.length} categories. Search by brand,
-            model or capacity, or choose a category to narrow your options.
-          </p>
+          <div className="catalogue-heading-row">
+            <h1>Product catalogue</h1>
+            <p>
+              {catalogueProducts.length} products & services across{" "}
+              {catalogueCategories.length} categories
+            </p>
+          </div>
         </div>
       </section>
       <section className="catalogue-section">
@@ -52,6 +53,7 @@ export function CataloguePage({ page = 1 }: { page?: number }) {
               items={productCards(catalogueProducts)}
               categories={catalogueCategories}
               groups={catalogueGroups}
+              menuGroups={menuGroups}
               initialPage={page}
               basePath="/catalogue/"
               heading="Products & services"
