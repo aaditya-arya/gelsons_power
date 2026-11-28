@@ -46,8 +46,8 @@ export default async function BlogArticle({ params }: { params: Promise<{ slug: 
       <div className="wrap blog-article-layout">
         <article id="blog-content" className="blog-content">
           <div className="blog-short-answer"><h2>The short answer</h2><p>{post.answer}</p></div>
-          {post.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           <details className="blog-mobile-contents"><summary>In this article</summary><nav aria-label="Article contents">{contents}</nav></details>
+          {post.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           {post.sections.map((section, i) => (
             <section id={`section-${i + 1}`} key={section.heading} className="blog-prose-section">
               <h2>{section.heading}</h2>

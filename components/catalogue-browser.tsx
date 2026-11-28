@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   CATALOGUE_PAGE_SIZE,
@@ -44,19 +44,19 @@ export function CatalogueBrowser({
 
   const searchBoxRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const filterRef = useRef<HTMLDetailsElement>(null);
+  const categoryRef = useRef<HTMLDetailsElement>(null);
   const updateTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const highlightTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const scrollToSearch = useCallback(() => {
     const target = searchBoxRef.current;
     if (!target) return;
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    searchInputRef.current?.focus({ preventScroll: true });
+    target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
     setSearchHighlighted(true);
     if (highlightTimer.current) clearTimeout(highlightTimer.current);
     highlightTimer.current = setTimeout(() => setSearchHighlighted(false), 1400);
-    setTimeout(() => {
-      searchInputRef.current?.focus({ preventScroll: true });
-    }, 320);
   }, []);
 
   useEffect(() => {
@@ -141,6 +141,13 @@ export function CatalogueBrowser({
     setPage(1);
     triggerUpdateFeedback();
   }
+  function changeResultsPage(next: number) {
+    setPage(next);
+    triggerUpdateFeedback();
+    document.getElementById("catalogue-results")?.scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start",
+    });
+  }
 
   return (
     <div className="catalogue-browser" id="catalogue-results">
@@ -149,7 +156,7 @@ export function CatalogueBrowser({
           <span className="eyebrow">PRODUCT & SERVICE CATALOGUE</span>
           <h2>{heading}</h2>
         </div>
-        <p className="catalogue-results-count" aria-live="polite">
+        <p className="catalogue-results-count" aria-live="polite" aria-atomic="true">
           {isUpdating && <span className="spinner-ring small" aria-hidden="true" />}
           {filtered.length
             ? `${start + 1}–${start + visible.length} of ${filtered.length}`
@@ -177,9 +184,14 @@ export function CatalogueBrowser({
           <input
             ref={searchInputRef}
             type="search"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="search"
             value={query}
             onChange={(e) => changeFilter(() => setQuery(e.target.value))}
-            placeholder="Search products, brands, models or capacity…"
+            placeholder="Search UPS, batteries, brands…"
+            onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
           />
           {query && (
             <button
@@ -196,7 +208,7 @@ export function CatalogueBrowser({
           )}
         </label>
 
-        <details className="filter-disclosure">
+        <details className="filter-disclosure" ref={filterRef} onToggle={(e) => { if (e.currentTarget.open && categoryRef.current) categoryRef.current.open = false; }}>
           <summary>
             <span className="disclosure-title">
               <SlidersHorizontal size={16} aria-hidden="true" />
@@ -274,11 +286,11 @@ export function CatalogueBrowser({
         </details>
 
         {menuGroups.length > 0 && (
-          <details className="mobile-category-panel">
+          <details className="mobile-category-panel" ref={categoryRef} onToggle={(e) => { if (e.currentTarget.open && filterRef.current) filterRef.current.open = false; }}>
             <summary>
               <span className="disclosure-title">
                 <LayoutGrid size={16} aria-hidden="true" />
-                Browse categories
+                Categories
               </span>
               <span className="disclosure-plus" aria-hidden="true">+</span>
             </summary>
@@ -319,7 +331,7 @@ export function CatalogueBrowser({
       </div>
 
       {filtered.length ? (
-        <div className="listing-grid" data-updating={isUpdating}>
+        <div className="listing-grid" data-updating={isUpdating} aria-busy={isUpdating}>
           {visible.map((i) => (
             <article key={i.id} className="listing-card" id={i.slug}>
               <Link
@@ -386,21 +398,19 @@ export function CatalogueBrowser({
           <p>
             Page {currentPage} of {pages}
           </p>
-          <div>
-            {Array.from({ length: pages }, (_, n) => n + 1).map((n) =>
+          <div className="pagination-pages">
+            {Array.from({ length: pages }, (_, n) => n + 1).map((n) => (
+              <Fragment key={n}>
+              {((n === currentPage - 1 && currentPage > 3) || (n === pages && currentPage < pages - 2)) && <span className="pagination-ellipsis" aria-hidden="true">…</span>}
+              {(
               activeFilters ? (
                 <button
                   key={n}
                   type="button"
                   aria-label={`Page ${n}`}
                   aria-current={n === currentPage ? "page" : undefined}
-                  onClick={() => {
-                    setPage(n);
-                    triggerUpdateFeedback();
-                    document
-                      .getElementById("catalogue-search")
-                      ?.scrollIntoView({ behavior: "smooth", block: "start" });
-                  }}
+                  className={n !== 1 && n !== pages && Math.abs(n - currentPage) > 1 ? "pagination-distant" : undefined}
+                  onClick={() => changeResultsPage(n)}
                 >
                   {n}
                 </button>
@@ -408,14 +418,20 @@ export function CatalogueBrowser({
                 <Link
                   prefetch={false}
                   key={n}
-                  href={cataloguePageHref(basePath, n)}
+                  href={`${cataloguePageHref(basePath, n)}#catalogue-results`}
                   aria-label={`Page ${n}`}
                   aria-current={n === currentPage ? "page" : undefined}
+                  className={n !== 1 && n !== pages && Math.abs(n - currentPage) > 1 ? "pagination-distant" : undefined}
                 >
                   {n}
                 </Link>
-              ),
-            )}
+              ))}
+              </Fragment>
+            ))}
+          </div>
+          <div className="pagination-directions">
+            {currentPage === 1 ? <button type="button" disabled>Previous</button> : activeFilters ? <button type="button" onClick={() => changeResultsPage(currentPage - 1)}>Previous</button> : <Link prefetch={false} href={`${cataloguePageHref(basePath, currentPage - 1)}#catalogue-results`}>Previous</Link>}
+            {currentPage === pages ? <button type="button" disabled>Next</button> : activeFilters ? <button type="button" onClick={() => changeResultsPage(currentPage + 1)}>Next</button> : <Link prefetch={false} href={`${cataloguePageHref(basePath, currentPage + 1)}#catalogue-results`}>Next</Link>}
           </div>
         </nav>
       )}

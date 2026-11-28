@@ -81,13 +81,10 @@ export default async function Category({
                 <span className="location-line">in Ahmedabad.</span>
               </h1>
               <p className="intro-copy">{c.intro}</p>
-              <Link
-                prefetch={false}
-                className="button"
-                href={`/contact/?product=${c.slug}`}
-              >
-                Discuss your requirement
-              </Link>
+              <div className="category-actions">
+                <a className="button" href="#family-products">Browse products</a>
+                <a className="text-link" href={phone.href}>Call for help</a>
+              </div>
               <p className="micro-copy">
                 Product selection starts with your application.
               </p>
@@ -105,7 +102,7 @@ export default async function Category({
           </div>
         </div>
       </section>
-      <section className="section family-catalogue">
+      <section className="section family-catalogue" id="family-products">
         <div className="wrap">
           <CatalogueBrowser
             items={productCards(getFamilyProducts(familyForOverview[c.slug]))}

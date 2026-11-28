@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Phone, FileText } from "lucide-react";
 import { Breadcrumbs, SectionLabel, CTA } from "@/components/site";
 import { ProductGallery } from "@/components/product-gallery";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 import {
   catalogueProducts,
   catalogueCategories,
@@ -83,8 +84,7 @@ export default async function ProductDetail({
             ]}
           />
           <div className="detail-layout">
-            <ProductGallery name={p.name} images={p.images} />
-            <div className="detail-copy">
+            <div className="detail-heading">
               <SectionLabel>
                 {p.kind === "service"
                   ? "SERVICE & RENTAL"
@@ -92,11 +92,9 @@ export default async function ProductDetail({
               </SectionLabel>
               <h1>{p.name}</h1>
               {p.variant && <p className="detail-variant">{p.variant}</p>}
-              <p className="detail-description">
-                {p.kind === "service"
-                  ? `Discuss ${p.name.toLowerCase()} with Gelsons Power Solutions in Ahmedabad. Share your equipment, site location and service requirements to confirm the scope and arrangements.`
-                  : `Explore ${p.name} from Gelsons Power Solutions in Ahmedabad. Review the listed details below and confirm the exact configuration for your application.`}
-              </p>
+            </div>
+            <ProductGallery name={p.name} images={p.images} />
+            <div className="detail-copy">
               <div className="detail-price">
                 {p.price ? (
                   <>
@@ -131,14 +129,17 @@ export default async function ProductDetail({
                   <Phone size={17} />
                   Call {phone.display}
                 </a>
-                <Link
-                  prefetch={false}
-                  className="text-link"
-                  href={`/contact/?item=${p.slug}`}
-                >
-                  Prepare your enquiry
-                </Link>
+                <WhatsAppLink label="Ask on WhatsApp" message={`Hi Gelsons Power, I would like to ask about ${p.name}.`} />
               </div>
+              <nav className="detail-shortcuts" aria-label="Product information">
+                <a href="#product-specifications">{p.kind === "service" ? "Service details" : "Specifications"}</a>
+                <Link prefetch={false} href={`/catalogue/${category.slug}/`}>More in this category</Link>
+              </nav>
+              <p className="detail-description">
+                {p.kind === "service"
+                  ? `Discuss ${p.name.toLowerCase()} with Gelsons Power Solutions in Ahmedabad. Share your equipment, site location and service requirements to confirm the scope and arrangements.`
+                  : `Explore ${p.name} from Gelsons Power Solutions in Ahmedabad. Review the listed details below and confirm the exact configuration for your application.`}
+              </p>
               {p.brochureUrl && (
                 <a className="brochure-link" href={phone.href}>
                   <FileText size={17} />
@@ -161,7 +162,7 @@ export default async function ProductDetail({
               </p>
             </div>
           </div>
-          <div className="detail-spec-layout">
+          <div className="detail-spec-layout" id="product-specifications">
             <div>
               <SectionLabel>
                 {p.kind === "service"

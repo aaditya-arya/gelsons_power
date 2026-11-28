@@ -1,10 +1,10 @@
 import { whatsapp } from "@/lib/content";
 
-export function WhatsAppLink({ floating = false, label, greeting = false }: { floating?: boolean; label?: string; greeting?: boolean }) {
+export function WhatsAppLink({ floating = false, label, greeting = false, message }: { floating?: boolean; label?: string; greeting?: boolean; message?: string }) {
   return (
     <a
       className={floating ? "whatsapp-float" : "whatsapp-link"}
-      href={greeting ? `${whatsapp.href}?text=${encodeURIComponent("Hi Gelsons Power")}` : whatsapp.href}
+      href={message || greeting ? `${whatsapp.href}?text=${encodeURIComponent(message || "Hi Gelsons Power")}` : whatsapp.href}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Chat with Gelsons Power Solutions on WhatsApp at ${whatsapp.display}`}

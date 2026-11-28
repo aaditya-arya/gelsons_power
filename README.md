@@ -58,6 +58,8 @@ Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this r
 - `app/globals.css`: responsive styles and self-hosted fonts.
 - `app/refinements.css`: larger typography, responsive catalogue/sidebar, loading and motion.
 - `app/experience-polish.css`: transparent-to-white header, rotating search hints, sector tiles, linked service cards and white footer, including mobile layouts and reduced-motion support.
+- `app/mobile-experience.css`: compact phone layouts, two-column solution tiles, horizontal catalogue cards, smaller product galleries, touch targets and safe-area spacing. The homepage brings products and services ahead of decorative imagery on phones.
+- `components/mobile-contact-bar.tsx`: persistent mobile Call/WhatsApp actions, hidden while the menu or an input is active. Individual product enquiries include the product name in the WhatsApp message.
 - `components/catalogue-sidebar.tsx`: category navigation on desktop and phones.
 - `lib/catalogue-pagination.ts`: 12 listings per page and crawlable page URLs.
 - `app/site-map/page.tsx` and `app/sitemap.ts`: visitor directory and XML/image sitemap.

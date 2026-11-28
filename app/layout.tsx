@@ -10,14 +10,17 @@ import {
   mapUrl,
 } from "@/lib/content";
 import { WhatsAppLink } from "@/components/whatsapp-link";
+import { MobileContactBar } from "@/components/mobile-contact-bar";
 import "./globals.css";
 import "./catalogue/catalogue.css";
 import "./refinements.css";
 import "./official-updates.css";
 import "./experience-polish.css";
+import "./mobile-experience.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -102,6 +105,7 @@ export default function RootLayout({
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppLink floating />
+        <MobileContactBar />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

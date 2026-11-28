@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Boxes, Wrench } from "lucide-react";
 import type { MenuGroup } from "@/lib/catalogue";
 import { SearchTrigger } from "./search-trigger";
 
@@ -11,6 +11,8 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
   const button = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (!open) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     function close(event: PointerEvent) {
       if (!ref.current?.contains(event.target as Node)) setOpen(false);
     }
@@ -18,6 +20,17 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
       if (event.key === "Escape") {
         setOpen(false);
         button.current?.focus();
+      }
+      if (event.key === "Tab") {
+        const focusable = Array.from(ref.current?.querySelectorAll<HTMLElement>("a[href], button, summary") || [])
+          .filter((element) => element.getClientRects().length > 0);
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault(); last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault(); first?.focus();
+        }
       }
     }
     function resize() {
@@ -27,6 +40,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
     document.addEventListener("keydown", escape);
     window.addEventListener("resize", resize);
     return () => {
+      document.body.style.overflow = previousOverflow;
       document.removeEventListener("pointerdown", close);
       document.removeEventListener("keydown", escape);
       window.removeEventListener("resize", resize);
@@ -52,6 +66,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
           onClick={() => setOpen(!open)}
         >
           {open ? <X size={21} /> : <Menu size={21} />}
+          <span>{open ? "Close" : "Menu"}</span>
         </button>
       </div>
       {open && (
@@ -59,7 +74,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
           <div
             className="mobile-nav-backdrop"
             aria-hidden="true"
-            onClick={() => setOpen(false)}
+            onClick={() => { setOpen(false); button.current?.focus(); }}
           />
           <nav id="mobile-menu" aria-label="Mobile navigation">
             <SearchTrigger
@@ -68,9 +83,13 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
               rotating
               onAfterClick={() => setOpen(false)}
             />
+            <div className="mobile-menu-shortcuts">
+              <Link prefetch={false} href="/catalogue/" onClick={() => setOpen(false)}><Boxes size={21} aria-hidden="true" /><span>All products</span></Link>
+              <Link prefetch={false} href="/services/" onClick={() => setOpen(false)}><Wrench size={21} aria-hidden="true" /><span>UPS services</span></Link>
+            </div>
             <details className="mobile-products">
               <summary>
-                Products{" "}
+                Browse product categories{" "}
                 <span className="disclosure-plus" aria-hidden="true">
                   +
                 </span>

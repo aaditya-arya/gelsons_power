@@ -36,9 +36,8 @@ export default function Home() {
               <span>Business on.</span>
             </h1>
             <p>
-              Need a UPS, a replacement battery or help with a power problem?
-              Talk to Gelsons Power in Ahmedabad. We’ll help you find the right
-              equipment or service for your home or business.
+              UPS, batteries, inverters and repairs in Ahmedabad. Tell us what
+              you need to keep running. We’ll help you find the right next step.
             </p>
             <div className="hero-actions">
               <a href={phone.href} className="button">
@@ -48,6 +47,10 @@ export default function Home() {
             </div>
             <p className="hero-reassurance">No technical brief needed. Just tell us what you need.</p>
             <Link prefetch={false} href="/products/" className="text-link hero-explore">Explore our solutions</Link>
+            <nav className="mobile-home-shortcuts" aria-label="Find your solution">
+              <Link prefetch={false} href="/catalogue/"><BatteryCharging size={19} aria-hidden="true" /> Browse products</Link>
+              <Link prefetch={false} href="/services/"><Settings2 size={19} aria-hidden="true" /> UPS services</Link>
+            </nav>
           </div>
           <div className="hero-visual">
             <div className="photo-label">
@@ -104,16 +107,11 @@ export default function Home() {
         <div className="wrap">
           <div className="section-heading">
             <div>
-              <SectionLabel>BUILT AROUND YOUR REQUIREMENT</SectionLabel>
-              <h2>
-                Different needs.
-                <br />
-                The right power solution.
-              </h2>
+              <SectionLabel>PRODUCTS & EQUIPMENT</SectionLabel>
+              <h2>Explore UPS, batteries & more.</h2>
             </div>
             <p>
-              From everyday backup to business-critical equipment, explore a
-              focused range of power solutions.
+              Pick a category, or call us if you’re not sure where to start.
             </p>
           </div>
           <ProductGrid />

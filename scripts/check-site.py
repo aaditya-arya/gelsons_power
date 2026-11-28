@@ -2,7 +2,7 @@
 import json, urllib.request, urllib.error, sys
 from html.parser import HTMLParser
 from html import unescape
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 import math
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -56,6 +56,7 @@ def check_page(path):
  footer=html.split('<footer',1)[-1].split('</footer>',1)[0]
  assert '/our-clients/' in footer,(path,'Client portfolio missing from footer')
  assert 'View all products' in header,(path,'Catalogue shortcut missing from menu')
+ assert 'class="mobile-contact-bar"' in html and 'aria-label="Quick contact"' in html,(path,'Mobile contact navigation missing')
  if path=='/blog/':
   assert {'/blog/'+post['slug']+'/' for post in BLOG} <= set(p.links),'Blog directory misses an article'
   assert any(s.get('@type')=='CollectionPage' and s.get('mainEntity',{}).get('numberOfItems')==20 for s in p.schemas),'Blog collection schema mismatch'
@@ -96,6 +97,9 @@ def check_page(path):
   expected='Service' if item['kind']=='service' else 'Product'
   assert any(s.get('@type')==expected for s in p.schemas),(path,'Missing item schema')
   assert len([s for s in p.schemas if s.get('@type')=='BreadcrumbList'])==1,(path,'Missing breadcrumbs')
+  assert html.index('class="detail-heading"') < html.index('class="detail-gallery"'),(path,'Product name should precede the gallery in reading order')
+  assert 'id="product-specifications"' in html and 'href="#product-specifications"' in html,(path,'Direct specification navigation missing')
+  assert 'https://wa.me/918511127347?text='+quote('Hi Gelsons Power, I would like to ask about '+item['name']+'.',safe="~()*!.'-_") in html,(path,'Product WhatsApp enquiry loses product context')
  if path.startswith('/catalogue/'):
   route=urlparse(path).path
   base=route.split('page/')[0]
