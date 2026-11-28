@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageIntro, CTA } from "@/components/site";
 import { ServiceGrid } from "@/components/service-grid";
+import { BlogLinks } from "@/components/blog-links";
 import { services, SITE_URL } from "@/lib/content";
 import { safeJson } from "@/lib/catalogue";
 
@@ -21,6 +22,9 @@ export default function Services() {
       <section className="service-overview" aria-label="Our services">
         <div className="wrap"><ServiceGrid /></div>
       </section>
+      <BlogLinks title="Questions about repairs, maintenance or replacement?" slugs={[
+        "ups-beeping-continuously", "ups-servicing-what-is-checked", "ups-amc-what-is-included", "ups-battery-replacement-signs", "ups-rental-for-office-or-event",
+      ]} />
       <CTA />
       <script
         type="application/ld+json"

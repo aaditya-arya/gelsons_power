@@ -1,0 +1,302 @@
+{
+  "researchedAt": "2026-11-28",
+  "method": "Qualitative research using official manufacturer support pages, FAQs, product information and manuals. Plain-language query examples are editorial hypotheses, not measured search-volume or ranking data.",
+  "editorialApproach": "One distinct useful article per question; original explanations and enquiry guidance; source-backed model notes; contextual links rather than automatic redirects.",
+  "sourcesRegistry": "lib/blog.ts",
+  "importantLimits": [
+    "No invented search volume, testimonials, diagnoses, repair prices, stock or guaranteed response times.",
+    "Manufacturer examples are labelled and never treated as a universal fault code or Gelsons contract scope.",
+    "Only external observations and normal user controls; no internal wiring, terminal work or live electrical testing instructions.",
+    "Review-domain indexing remains disabled until the intended public launch is configured."
+  ],
+  "topics": [
+    {
+      "slug": "inverter-not-turning-on",
+      "primaryQuery": "my inverter is switched off why is it not working",
+      "secondaryQueryExamples": [
+        "inverter not turning on no light",
+        "inverter dead after power cut"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/products/inverters/",
+      "productDestination": "/catalogue/inverter-batteries/",
+      "sourceKeys": [
+        "microtek"
+      ]
+    },
+    {
+      "slug": "inverter-on-but-no-power",
+      "primaryQuery": "inverter is on but fan not working",
+      "secondaryQueryExamples": [
+        "inverter light on but no power",
+        "inverter no output during power cut"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/products/inverters/",
+      "productDestination": "/products/ups-inverter-batteries/",
+      "sourceKeys": [
+        "luminousManual"
+      ]
+    },
+    {
+      "slug": "inverter-battery-not-charging",
+      "primaryQuery": "inverter battery not charging",
+      "secondaryQueryExamples": [
+        "electricity is on but battery not charging",
+        "inverter charging light stays on"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#battery-replacement",
+      "productDestination": "/catalogue/inverter-batteries/",
+      "sourceKeys": [
+        "exideCharging",
+        "exideWarranty"
+      ]
+    },
+    {
+      "slug": "inverter-keeps-beeping",
+      "primaryQuery": "why is my inverter beeping",
+      "secondaryQueryExamples": [
+        "inverter continuous beep",
+        "inverter making sound at night"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/products/inverters/",
+      "productDestination": "/products/ups-inverter-batteries/",
+      "sourceKeys": [
+        "luminousManual"
+      ]
+    },
+    {
+      "slug": "inverter-battery-backup-low",
+      "primaryQuery": "inverter battery backup very low",
+      "secondaryQueryExamples": [
+        "battery used to last longer",
+        "inverter battery drains quickly"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#battery-replacement",
+      "productDestination": "/catalogue/inverter-batteries/",
+      "sourceKeys": [
+        "exideCharging",
+        "luminousCare"
+      ]
+    },
+    {
+      "slug": "inverter-overload-light",
+      "primaryQuery": "inverter overload with few appliances",
+      "secondaryQueryExamples": [
+        "inverter switches off when appliance starts",
+        "inverter overload light on"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/products/inverters/",
+      "productDestination": "/products/online-ups/",
+      "sourceKeys": [
+        "apcLights"
+      ]
+    },
+    {
+      "slug": "inverter-battery-hot-or-smelling",
+      "primaryQuery": "inverter battery is hot",
+      "secondaryQueryExamples": [
+        "inverter battery unusual smell",
+        "battery looks swollen"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#battery-replacement",
+      "productDestination": "/products/ups-inverter-batteries/",
+      "sourceKeys": [
+        "luminousCare",
+        "exideWarranty"
+      ]
+    },
+    {
+      "slug": "ups-beeping-continuously",
+      "primaryQuery": "why is my UPS beeping continuously",
+      "secondaryQueryExamples": [
+        "UPS making sound",
+        "UPS alarm when power is on"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/catalogue/repairing-service/",
+      "productDestination": "/catalogue/ups-battery/",
+      "sourceKeys": [
+        "apcAlarms"
+      ]
+    },
+    {
+      "slug": "computer-shuts-down-even-with-ups",
+      "primaryQuery": "computer shuts down even with UPS",
+      "secondaryQueryExamples": [
+        "PC turns off during power cut with UPS",
+        "UPS not giving backup to computer"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/catalogue/repairing-service/",
+      "productDestination": "/products/online-ups/",
+      "sourceKeys": [
+        "eatonTroubleshooting",
+        "apcSelector"
+      ]
+    },
+    {
+      "slug": "ups-battery-replacement-signs",
+      "primaryQuery": "when to replace UPS battery",
+      "secondaryQueryExamples": [
+        "UPS replace battery light",
+        "UPS battery gives only few minutes backup"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#battery-replacement",
+      "productDestination": "/catalogue/ups-battery/",
+      "sourceKeys": [
+        "apcLights",
+        "apcBattery"
+      ]
+    },
+    {
+      "slug": "online-ups-fault-light",
+      "primaryQuery": "online UPS red fault light",
+      "secondaryQueryExamples": [
+        "UPS shows bypass and fault",
+        "what does UPS fault message mean"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/product/online-ups-repairing-services/",
+      "productDestination": "/catalogue/online-ups/",
+      "sourceKeys": [
+        "apcOnline"
+      ]
+    },
+    {
+      "slug": "ups-overheating-or-noisy-fan",
+      "primaryQuery": "UPS fan running all the time",
+      "secondaryQueryExamples": [
+        "UPS fan suddenly noisy",
+        "UPS overheating warning"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#ups-service",
+      "productDestination": "/products/online-ups/",
+      "sourceKeys": [
+        "apcFans",
+        "eatonMaintenance"
+      ]
+    },
+    {
+      "slug": "ups-servicing-what-is-checked",
+      "primaryQuery": "what is checked during UPS servicing",
+      "secondaryQueryExamples": [
+        "does UPS need servicing",
+        "UPS maintenance visit what is included"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/services/#ups-service",
+      "productDestination": "/catalogue/ups/",
+      "sourceKeys": [
+        "eatonMaintenance"
+      ]
+    },
+    {
+      "slug": "ups-amc-what-is-included",
+      "primaryQuery": "what is included in UPS AMC",
+      "secondaryQueryExamples": [
+        "does UPS AMC cover batteries",
+        "UPS AMC response time meaning"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/catalogue/amc-service/",
+      "productDestination": "/products/online-ups/",
+      "sourceKeys": [
+        "eatonAgreements"
+      ]
+    },
+    {
+      "slug": "ups-repair-or-replacement",
+      "primaryQuery": "should I repair or replace my UPS",
+      "secondaryQueryExamples": [
+        "is UPS repair worth it",
+        "battery replacement or new UPS"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/catalogue/repairing-service/",
+      "productDestination": "/products/online-ups/",
+      "sourceKeys": [
+        "apcBattery",
+        "apcSelector"
+      ]
+    },
+    {
+      "slug": "ups-rental-for-office-or-event",
+      "primaryQuery": "can I rent a UPS for office",
+      "secondaryQueryExamples": [
+        "UPS rental for temporary use",
+        "UPS for event on rent"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/catalogue/ups-rental-service/",
+      "productDestination": "/catalogue/online-ups/",
+      "sourceKeys": [
+        "apcSelector"
+      ]
+    },
+    {
+      "slug": "how-much-ups-backup-do-i-need",
+      "primaryQuery": "how much UPS backup do I need",
+      "secondaryQueryExamples": [
+        "how many minutes does 1kVA UPS give",
+        "UPS for computers and router"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/products/online-ups/",
+      "productDestination": "/catalogue/online-ups/",
+      "sourceKeys": [
+        "apcSelector",
+        "apcRuntime"
+      ]
+    },
+    {
+      "slug": "stabilizer-or-ups-for-power-cuts",
+      "primaryQuery": "do I need UPS or stabilizer",
+      "secondaryQueryExamples": [
+        "does stabilizer work in power cut",
+        "stabilizer or inverter for backup"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/products/",
+      "productDestination": "/products/servo-voltage-stabilizers/",
+      "sourceKeys": [
+        "vguard"
+      ]
+    },
+    {
+      "slug": "stabilizer-not-working",
+      "primaryQuery": "stabilizer on but no output",
+      "secondaryQueryExamples": [
+        "stabilizer keeps cutting off",
+        "stabilizer not working"
+      ],
+      "intent": "service or equipment decision",
+      "commercialDestination": "/product/stabilizer-repairing-services/",
+      "productDestination": "/products/servo-voltage-stabilizers/",
+      "sourceKeys": [
+        "vguard"
+      ]
+    },
+    {
+      "slug": "inverter-battery-water",
+      "primaryQuery": "does my inverter battery need water",
+      "secondaryQueryExamples": [
+        "can I put drinking water in inverter battery",
+        "low inverter battery water level"
+      ],
+      "intent": "troubleshooting and service discovery",
+      "commercialDestination": "/services/#battery-replacement",
+      "productDestination": "/products/ups-inverter-batteries/",
+      "sourceKeys": [
+        "luminousWater"
+      ]
+    }
+  ]
+}

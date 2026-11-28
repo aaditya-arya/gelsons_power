@@ -2,15 +2,16 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/site";
 import { categories, guides } from "@/lib/content";
+import { blogPosts, blogTopics } from "@/lib/blog";
 import {
   catalogueCategories,
   catalogueProducts,
   itemTitle,
 } from "@/lib/catalogue";
 export const metadata: Metadata = {
-  title: "Website Sitemap – Products, Services & Buying Guides",
+  title: "Website Sitemap – Products, Services, Blog & Guides",
   description:
-    "Find every Gelsons Power Solutions product category, individual listing, service and buying guide in one organised website directory.",
+    "Find every Gelsons Power Solutions product, service, buying guide and practical inverter or UPS article in one organised website directory.",
   alternates: { canonical: "/site-map/" },
 };
 export default function SiteMap() {
@@ -34,6 +35,7 @@ export default function SiteMap() {
                 ["Our clients", "/our-clients/"],
                 ["Contact & enquiries", "/contact/"],
                 ["Resources", "/resources/"],
+                ["Power backup blog", "/blog/"],
                 ["Privacy", "/privacy/"],
               ].map(([name, href]) => (
                 <Link prefetch={false} key={href} href={href}>
@@ -65,6 +67,15 @@ export default function SiteMap() {
                   {g.title}
                 </Link>
               ))}
+            </div>
+          </div>
+          <div className="sitemap-products">
+            <h2>Everyday power backup questions</h2>
+            <div className="sitemap-groups">
+              {blogTopics.map((topic) => <div key={topic.id}>
+                <h3>{topic.name}</h3>
+                {blogPosts.filter((post) => post.topic === topic.id).map((post) => <Link prefetch={false} key={post.slug} href={`/blog/${post.slug}/`}>{post.title}</Link>)}
+              </div>)}
             </div>
           </div>
           <div className="sitemap-products">

@@ -2,7 +2,7 @@
 
 ## Implemented
 
-- 191 pre-rendered canonical HTML pages: the original 15-page structure, full catalogue index, 30 category pages, 128 individual product/service pages, a visitor sitemap, the client portfolio and 15 additional catalogue pagination URLs. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
+- 212 pre-rendered canonical HTML pages: the original 15-page structure, full catalogue index, 30 category pages, 128 individual product/service pages, a visitor sitemap, the client portfolio, 15 additional catalogue pagination URLs, a blog directory and 20 long-form articles. Each has titles, descriptions, canonical URLs, one H1 and descriptive internal links.
 - LocalBusiness schema using the supplied company name, facility address, logo and phone. BreadcrumbList schema on product/category pages; Product or Service schema on individual listings; CollectionPage/ItemList on catalogue categories; Article schema on guides. No invented offers, stock status or reviews.
 - Generated sitemap.xml, including product image URLs, and robots.txt. The visitor sitemap at `/site-map/` links every listing in the server-rendered HTML. Catalogue pagination uses real `/page/n/` links and self-referencing canonicals; search/filter state stays local. Useful content is present in HTML before client JavaScript runs.
 - Added equipment selection guidance, service enquiry checklists and contextual internal links. Product cards appear beside a desktop category sidebar, with a collapsed category picker on smaller screens. Twelve listings per page avoid an excessively long results page.
@@ -11,6 +11,7 @@
 - Larger navigation/footer and product text, client-side internal links, a hydration loading screen, navigation progress and route/content transitions. Loading feedback adds no artificial delay; the site remains usable without JavaScript.
 - Local images and fonts, explicit image dimensions, lazy-loaded images below the fold, high-priority hero image and social sharing artwork.
 - Official contact information, an embedded location map, a floating WhatsApp link and a six-sector client portfolio with source-backed logos. No invented reviews or ratings.
+- Twenty distinct articles answer ordinary inverter, UPS, battery, stabilizer, servicing, AMC and rental questions. They contain original explanations, manufacturer references, contextual product/service links, related articles and BlogPosting metadata. The blog directory, resources, services, footer and HTML/XML sitemaps provide crawlable entry points. Query research is qualitative; no search volume or ranking promise is implied.
 - Phone-first enquiries. The requirement planner stays in the browser and does not collect or transmit personal information.
 
 ## Production launch checklist

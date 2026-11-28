@@ -109,6 +109,9 @@ export function Footer() {
             <Link prefetch={false} href="/resources/">
               Buying guides
             </Link>
+            <Link prefetch={false} href="/blog/">
+              Power backup blog
+            </Link>
             <Link prefetch={false} href="/contact/">
               Contact us
             </Link>

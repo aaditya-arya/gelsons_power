@@ -2,7 +2,7 @@
 
 Repository: https://github.com/aaditya-arya/gelsons_power
 
-This is a **Static Site**, with 191 pre-rendered HTML pages. It needs no database, running backend, or start command. Product updates require a Git push and rebuild.
+This is a **Static Site**, with 212 pre-rendered HTML pages, including 20 practical blog articles. It needs no database, running backend, or start command. Product and article updates require a Git push and rebuild.
 
 ## 1. Deploy a new, separate website
 

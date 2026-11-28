@@ -1,6 +1,7 @@
 """Check rendered pages and the SEO migration without a browser dependency."""
 import json, urllib.request, urllib.error, sys
 from html.parser import HTMLParser
+from html import unescape
 from urllib.parse import urlparse
 import math
 import xml.etree.ElementTree as ET
@@ -11,6 +12,8 @@ PATHS=['/','/products/','/about/','/services/','/contact/','/resources/','/priva
 PATHS += ['/products/'+x+'/' for x in ['online-ups','ups-inverter-batteries','servo-voltage-stabilizers','inverters','isolation-transformers']]
 PATHS += ['/resources/'+x+'/' for x in ['choosing-a-ups','battery-replacement-checklist','ups-vs-voltage-stabilizer']]
 CATALOGUE=json.loads((Path(__file__).resolve().parents[1]/'lib/catalogue.json').read_text(encoding='utf-8'))
+BLOG=json.loads((Path(__file__).resolve().parents[1]/'lib/blog-posts.json').read_text(encoding='utf-8'))
+PATHS += ['/blog/']+['/blog/'+post['slug']+'/' for post in BLOG]
 PATHS += ['/catalogue/']+['/catalogue/'+c['slug']+'/' for c in CATALOGUE['categories']]+['/product/'+p['slug']+'/' for p in CATALOGUE['products']]
 COLLECTIONS=[('/catalogue/',len(CATALOGUE['products']))]+[('/catalogue/'+c['slug']+'/',len(c['productIds'])) for c in CATALOGUE['categories']]
 PATHS += [base+'page/'+str(page)+'/' for base,total in COLLECTIONS for page in range(2,math.ceil(total/12)+1)]
@@ -53,6 +56,21 @@ def check_page(path):
  footer=html.split('<footer',1)[-1].split('</footer>',1)[0]
  assert '/our-clients/' in footer,(path,'Client portfolio missing from footer')
  assert 'View all products' in header,(path,'Catalogue shortcut missing from menu')
+ if path=='/blog/':
+  assert {'/blog/'+post['slug']+'/' for post in BLOG} <= set(p.links),'Blog directory misses an article'
+  assert any(s.get('@type')=='CollectionPage' and s.get('mainEntity',{}).get('numberOfItems')==20 for s in p.schemas),'Blog collection schema mismatch'
+ if path.startswith('/blog/') and path!='/blog/':
+  post=next(post for post in BLOG if path=='/blog/'+post['slug']+'/')
+  article=next((s for s in p.schemas if s.get('@type')=='BlogPosting'),None)
+  assert article and article.get('headline')==post['title'] and article.get('wordCount',0)>=800,(path,'Article schema or substantive content missing')
+  assert len([s for s in p.schemas if s.get('@type')=='BreadcrumbList'])==1,(path,'Missing article breadcrumbs')
+  body=unescape(html.split('<article id="blog-content"',1)[1].split('</article>',1)[0])
+  for section in post['sections']:
+   for paragraph in section['paragraphs']:
+    assert paragraph in body,(path,'Article content not rendered in HTML')
+  assert post['action']['href'] in p.links and post['product']['href'] in p.links and '/services/' in p.links,(path,'Relevant product/service links missing')
+  assert {'/blog/'+slug+'/' for slug in post['related']} <= set(p.links),(path,'Related articles missing')
+  assert article.get('citation') and all(url.startswith('https://') for url in article['citation']),(path,'Manufacturer references missing')
  if path=='/':
   assert 'client-motion-toggle' not in html,'Client pause control remains'
   assert 'client-sector-tag' in html,'Moving client logos need visible sector labels'
@@ -111,7 +129,8 @@ assert len(xml_urls)==len(set(xml_urls))==len(PATHS),('Sitemap duplicates or cov
 for path in PATHS:assert any(urlparse(u).path+('?' + urlparse(u).query if urlparse(u).query else '')==path for u in xml_urls),('Missing from sitemap',path)
 html_map=next(p for path,p in pages if path=='/site-map/')
 assert {'/product/'+p['slug']+'/' for p in CATALOGUE['products']} <= set(html_map.links),'HTML sitemap misses product links'
-for bad in ['/catalogue/page/999/','/catalogue/online-ups/page/0/','/catalogue/page/02/']:
+assert {'/blog/'+post['slug']+'/' for post in BLOG} <= set(html_map.links),'HTML sitemap misses blog links'
+for bad in ['/catalogue/page/999/','/catalogue/online-ups/page/0/','/catalogue/page/02/','/blog/this-article-does-not-exist/']:
  try:get(bad);raise AssertionError('Invalid page returned 200: '+bad)
  except urllib.error.HTTPError as e:assert e.code==404,e.code
 try:get('/products/this-product-does-not-exist/');raise AssertionError('Missing product returned 200')
@@ -119,7 +138,7 @@ except urllib.error.HTTPError as e:assert e.code==404,e.code
 REDIRECTS=json.loads((Path(__file__).resolve().parents[1]/'lib/legacy-redirects.json').read_text(encoding='utf-8'))
 for rule in REDIRECTS:
  with urllib.request.urlopen(BASE+rule['source'],timeout=60) as r:assert urlparse(r.url).path==rule['destination'],(rule,r.url)
-report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','confirmed call, WhatsApp and email contacts','linked service cards and combined solutions overview','header/footer navigation','sector labels and friendly WhatsApp links','official map','54 client logos and portfolio schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
+report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'blogArticles':len(BLOG),'checks':['20 long-form articles in HTML, BlogPosting and breadcrumbs','blog directory and contextual service/product links','unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','confirmed call, WhatsApp and email contacts','linked service cards and combined solutions overview','header/footer navigation','sector labels and friendly WhatsApp links','official map','54 client logos and portfolio schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
 report_path=Path(__file__).resolve().parents[1]/'.sites-runtime/catalogue-verification.json'
 report_path.parent.mkdir(exist_ok=True)
 report_path.write_text(json.dumps(report,indent=2))

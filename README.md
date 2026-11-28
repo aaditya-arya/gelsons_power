@@ -1,6 +1,6 @@
 # Gelsons Power Solutions
 
-Responsive business website built with Next.js, React and TypeScript, exported as HTML for Render Static Sites. Includes five solution-family pages, a searchable catalogue with 30 categories and 128 individual product/service listings, service information, company profile, three buying guides and a phone-first requirement planner. No database is required.
+Responsive business website built with Next.js, React and TypeScript, exported as HTML for Render Static Sites. Includes five solution-family pages, a searchable catalogue with 30 categories and 128 individual product/service listings, service information, company profile, three buying guides, 20 practical blog articles and a phone-first requirement planner. No database is required.
 
 ## Run locally
 
@@ -26,7 +26,7 @@ npm run build
 npm run preview
 ```
 
-The build creates `out/` with 191 canonical HTML pages, sitemap.xml, robots.txt, fonts and images. The preview serves those actual files at `http://127.0.0.1:5181/`, including the Render redirects. It does not start a framework server.
+The build creates `out/` with 212 canonical HTML pages, sitemap.xml, robots.txt, fonts and images. The preview serves those actual files at `http://127.0.0.1:5181/`, including the Render redirects. It does not start a framework server.
 
 Run these checks in a second terminal while the preview is running:
 
@@ -44,6 +44,10 @@ Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this r
 ## Editing
 
 - `lib/content.ts`: contact details, categories, services, FAQs and guides.
+- `lib/blog-posts.json`: the 20 long-form articles, related links, concise SEO titles and contextual service/product destinations.
+- `lib/blog.ts`: blog topics, source references, publication date and article word counts.
+- `blog-research.json`: qualitative search-intent research and plain-language query examples. It does not contain measured search-volume data.
+- `app/blog/`: static blog directory and individual article routes, with mobile contents lists, source notes, metadata, BlogPosting and breadcrumb schema.
 - `lib/catalogue.json`: complete imported catalogue, specifications, image galleries, indicative prices and source references.
 - `lib/catalogue.ts`: catalogue helpers, category descriptions and navigation groups.
 - `CATALOGUE-MIGRATION.md`: source inventory, coverage and details requiring confirmation.

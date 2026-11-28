@@ -1,0 +1,2014 @@
+[
+  {
+    "slug": "inverter-not-turning-on",
+    "title": "My inverter is switched off and not turning on. What should I do?",
+    "description": "Inverter has no light or will not start? Understand the difference between a power supply problem, an empty battery and a fault before buying anything.",
+    "topic": "inverter",
+    "answer": "An inverter that will not turn on does not automatically need replacing. The incoming supply, battery condition, front switch or a protective shutdown may be involved. First describe what you can see: no lights at all, a display without output, or a unit that starts and stops. Do not open the inverter or bridge its battery terminals to test it.",
+    "intro": [
+      "The power goes off, the fans stop, and you notice that the inverter is also off. You press its button, but nothing happens. The natural question is simple: why is my inverter not working when I need it? A useful answer starts with the exact behaviour rather than a guess about which part has failed.",
+      "This guide helps you collect the right information from outside the equipment. It is for an ordinary home or small office enquiry, not an instruction to repair the inside of an inverter. If there is smoke, a burning smell, leaking liquid or a damaged cable, keep people away and seek professional help instead of trying to start it again."
+    ],
+    "sections": [
+      {
+        "heading": "Is it completely dead, or is only the backup missing?",
+        "paragraphs": [
+          "No light, no sound and no display is different from a green light with no power at the fan. Look at the front panel from a normal viewing position. Write down any word, symbol or error number. A photograph taken without reaching behind the equipment is often easier to explain than saying the inverter is dead.",
+          "Also note whether the problem appears while normal electricity is available or only during a power cut. That distinction helps the person receiving your call decide what information to ask for next. Do not move a heavy battery or pull the inverter out of a cabinet just to find a hidden label."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Check the ordinary things you can see safely",
+        "paragraphs": [
+          "Check whether the rest of the building has electricity and whether the normal wall switch supplying the inverter has been left off. Look for an obviously damaged plug or cable without handling it. Read the front switch position against the user manual. These simple observations can prevent a mistaken battery purchase.",
+          "If a breaker has tripped, do not keep resetting it. A repeated trip needs an electrician or service technician to establish the cause. A wall socket looking normal is not proof that the electrical supply is correct, so leave voltage measurements and wiring checks to someone qualified."
+        ],
+        "checks": [
+          "Is normal mains electricity available elsewhere?",
+          "Are any front-panel lights or messages visible?",
+          "Did a breaker trip, or did someone switch the supply off?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Could the battery be too low to start the system?",
+        "paragraphs": [
+          "A battery that has been discharged or left unused can be part of a no-start problem. Microtek lists very low battery voltage among possible reasons for no response in one of its inverter manuals. That is a possible explanation, not a diagnosis of your model. The appropriate charging or service procedure comes from its own manual.",
+          "Think about what happened beforehand. Was there a long power cut? Has the property been closed for weeks? Was the battery recently changed? Share that history before asking for a replacement. An invoice date or a clear battery label can help identify the existing setup, but you do not need those details to make the first call."
+        ],
+        "checks": [],
+        "sources": [
+          "microtek"
+        ]
+      },
+      {
+        "heading": "Why repeatedly pressing reset may not help",
+        "paragraphs": [
+          "A protection message is information worth preserving. Repeatedly switching the unit off and on can make it harder to explain what first happened and can interrupt equipment that still has power. Record the original message, the approximate time and which appliances were running before asking about a reset.",
+          "Do not copy a button sequence from a video for a different brand or model. Some instructions are intended for trained personnel or a specific fault. Never bypass a fuse, open the casing, join exposed wires or change a protection setting simply to get the display back on."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What to say when you call for help",
+        "paragraphs": [
+          "You can say: my inverter has no lights, the house has normal electricity, and it stopped after yesterday's power cut. That is already a useful description. Add the brand, approximate battery age and your location if known. If the unit shows a code, read the code rather than guessing what it means.",
+          "For a WhatsApp enquiry, start with a hi and one clear sentence about the symptom. Send a front-panel photo only if it is safe to take. Ask whether the next step is a supply check, a battery assessment or an equipment inspection, and confirm which services are available for your inverter."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Should you buy a new inverter straight away?",
+        "paragraphs": [
+          "Not until you know what the quotation is meant to solve. A battery enquiry, an electrical supply problem and a failed inverter are different purchases. Ask what has been checked and whether the existing battery and new inverter would be compatible before agreeing to an equipment change.",
+          "If replacement becomes the sensible option, explain the appliances you want to run and your required backup time. Compare the full combination, installation scope and warranty rather than just the inverter's name. Gelsons Power Solutions in Kathwada, Ahmedabad can discuss listed inverter and battery options and help you frame the right enquiry."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does no light mean the inverter battery is dead?",
+        "a": "No. No lights describe the symptom, not the failed part. Supply conditions, a low battery or an equipment fault may need assessment. Explain when it stopped and what the panel shows before ordering a battery."
+      },
+      {
+        "q": "Can I send a photo instead of explaining technical details?",
+        "a": "Yes. A safe front-panel photo, the brand and a sentence about what happened are useful starting points. Do not open the casing or move battery connections to take the picture."
+      }
+    ],
+    "action": {
+      "title": "Need help with an inverter or battery enquiry?",
+      "text": "Tell us what is happening before choosing replacement equipment. Confirm the available inspection or service scope when you call.",
+      "href": "/products/inverters/",
+      "label": "Explore inverter options"
+    },
+    "product": {
+      "href": "/catalogue/inverter-batteries/",
+      "label": "Browse inverter batteries"
+    },
+    "related": [
+      "inverter-on-but-no-power",
+      "inverter-battery-not-charging",
+      "inverter-battery-backup-low"
+    ],
+    "seoTitle": "Inverter Not Turning On? Simple Checks & Next Steps"
+  },
+  {
+    "slug": "inverter-on-but-no-power",
+    "title": "My inverter is on, but the fan and lights are not working",
+    "description": "The inverter light is on but there is no backup power? Learn what to note about the display, connected rooms and timing before requesting help.",
+    "topic": "inverter",
+    "answer": "An inverter light being on does not prove that battery backup is reaching every appliance. The system may be showing mains status, low battery, overload or another condition. The affected circuit or appliance may also need checking. Note whether everything stops or only one room, and avoid changing wiring or bypassing the inverter yourself.",
+    "intro": [
+      "You can see the inverter is on, so why is the ceiling fan not moving? This is a different problem from an inverter with no lights at all. The useful question is whether the inverter is producing backup, whether the intended circuit is receiving it, and whether the connected appliance itself works.",
+      "There is no need to describe all of that in technical language when you call. You can simply explain which lights and fans have stopped, whether the normal electricity is off, and what the inverter panel says. The pattern matters more than guessing that the inverter or the battery must be faulty."
+    ],
+    "sections": [
+      {
+        "heading": "What exactly does the inverter display say?",
+        "paragraphs": [
+          "Look for the words mains, charging, battery low, overload, fault or a model-specific symbol. A power light can describe one part of the system's state rather than confirm usable backup. Luminous inverter documentation, for example, distinguishes charging indications and protective alarms. Read your own model's manual before interpreting a similar-looking light.",
+          "Take one clear photograph of the complete panel rather than a close-up of a single lamp. That keeps the neighbouring labels visible. If there is a sound as well, note whether it begins immediately when the power goes off or only after the system has been running for some time."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousManual"
+        ]
+      },
+      {
+        "heading": "Are all backup appliances off, or only some of them?",
+        "paragraphs": [
+          "Describe the scope of the problem room by room. If one fan stops but a nearby light continues working, that is a different enquiry from every backup circuit going off together. Do not assume that every socket or appliance in the building was connected to the inverter when it was installed.",
+          "A simple written list helps: living-room fan off, hallway light on, bedroom light off. Ask your electrician or installer which circuits are intended to be backed up. Do not open a distribution board or move a circuit onto backup yourself, even if an online diagram makes the change look simple."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Did the problem start after adding another appliance?",
+        "paragraphs": [
+          "Tell the technician if a new appliance, extension board or extra room was added just before the problem began. An equipment list gives context that the sentence no output does not. If the display says overload, report that exact message and explain what was switched on at the time.",
+          "You may switch off nonessential appliances using their normal controls where it is safe to do so, but do not force the inverter to restart repeatedly. If a trip or fault returns, leave diagnosis to a qualified person. The aim is to describe a repeatable pattern, not to recreate a failure with increasingly heavy appliances."
+        ],
+        "checks": [
+          "Which appliances were running before the failure?",
+          "Was anything newly installed or connected?",
+          "Does the same room or appliance lose power every time?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Does the backup last briefly and then disappear?",
+        "paragraphs": [
+          "If the fan runs for a minute and then stops, say that rather than saying there is never any output. Note whether the battery had a normal charging period before the outage and whether this backup time is shorter than it used to be. Avoid deliberately draining the battery again just to obtain a more exact number.",
+          "An approximate timeline is enough for an initial enquiry. For example: power went off at about eight, one fan and two lights worked briefly, then the low-battery indication appeared. That account helps the service conversation focus on runtime and charging instead of treating it as a completely dead unit."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "When the building wiring needs attention",
+        "paragraphs": [
+          "If there is a damaged socket, repeated breaker trip, burning smell near a switchboard or signs of water around electrical equipment, stop trying to restore the circuit yourself. Keep people away from the affected area and contact a qualified electrician. Do not connect the inverter output to an arbitrary socket as a workaround.",
+          "Also tell the person you call if electrical work was carried out recently. A changed backup circuit, moved appliance or replaced switchboard may be relevant even when the inverter display looks normal. Share the observation without trying to decide whose work caused the fault."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to ask for the right next step",
+        "paragraphs": [
+          "A useful message is: the inverter display is on, but the living-room fan and lights do not work during a power cut; another light still works. Add the panel photo and your area if possible. Ask whether the battery, inverter output or building circuit should be assessed first.",
+          "If a new inverter or battery is suggested, request a clear explanation of the existing problem and the proposed setup. Confirm the essential appliances, required backup time and installation responsibility. Gelsons can discuss inverter and battery listings, while the appropriate service and electrical checks should be confirmed for your particular installation."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should all my home sockets work on the inverter?",
+        "a": "Only circuits included in the backup installation should be expected to receive inverter power. Ask the installer or electrician which circuits are covered. Do not add another circuit or connect the output to a socket yourself."
+      },
+      {
+        "q": "Is a glowing charging light proof that the battery is healthy?",
+        "a": "A charging indication describes a charging state; it does not establish how long the battery will support your equipment. Explain the actual backup behaviour and ask whether a battery assessment is needed."
+      }
+    ],
+    "action": {
+      "title": "Describe the symptom before changing the equipment",
+      "text": "Explain which appliances stop and what the panel shows. Ask about inverter and battery options after the required checks are understood.",
+      "href": "/products/inverters/",
+      "label": "View inverter solutions"
+    },
+    "product": {
+      "href": "/products/ups-inverter-batteries/",
+      "label": "Explore battery options"
+    },
+    "related": [
+      "inverter-not-turning-on",
+      "inverter-overload-light",
+      "inverter-battery-backup-low"
+    ],
+    "seoTitle": "Inverter Is On but No Backup Power? What to Check"
+  },
+  {
+    "slug": "inverter-battery-not-charging",
+    "title": "Why is my inverter battery not charging, even when electricity is on?",
+    "description": "No charging light, slow charging or a battery that never seems full? Learn what to observe and what to ask before replacing an inverter battery.",
+    "topic": "inverter",
+    "answer": "A battery that seems not to charge may need a supply, charger, battery or settings assessment. The charging light alone is not enough to identify the cause, and different batteries take different amounts of time to recharge. Note the recent outage, charging indication and actual backup performance. Do not open the charger or alter battery connections to experiment.",
+    "intro": [
+      "Normal electricity has been back for hours, but your inverter battery still seems empty. Perhaps the charging light never comes on, or perhaps it stays on all day. Both can lead to the same search: inverter battery not charging. They do not necessarily describe the same fault.",
+      "Before buying a battery, separate what you know from what you suspect. You may know that the display has not changed or that backup was short during the last outage. You may not yet know whether the battery, charging system or incoming supply is responsible. That is what a proper assessment is meant to establish."
+    ],
+    "sections": [
+      {
+        "heading": "No charging light and slow charging are different problems",
+        "paragraphs": [
+          "Write down the actual symptom. Is the panel blank, does it show mains but no charging symbol, or does it show charging without reaching the usual full indication? Check your user manual for the meaning of that indicator. Avoid comparing it with the display on a different brand's inverter.",
+          "Also note whether the battery still provides backup. A unit with a charging indication but no useful backup needs a different conversation from one that is working normally after a short interruption. A safe photo of the display and the battery label, if easily visible, can make this distinction much clearer."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How long should an inverter battery take to charge?",
+        "paragraphs": [
+          "There is no single number that applies to every inverter battery. Exide explains that charging time depends on battery capacity, charging current and how far the battery was discharged. A larger or more deeply discharged battery may take longer than the smaller setup your neighbour uses.",
+          "Tell the technician how long mains electricity was available after the last power cut. Mention repeated outages rather than reporting only the most recent one. Ask for the expected charging behaviour for the exact inverter and battery combination, rather than treating a general internet charging time as a pass-or-fail test."
+        ],
+        "checks": [],
+        "sources": [
+          "exideCharging"
+        ]
+      },
+      {
+        "heading": "What changed before the charging problem started?",
+        "paragraphs": [
+          "A recent battery replacement, a long period of non-use, new electrical work or a change in the inverter's settings is worth mentioning. Those details help explain the sequence of events. Do not assume that a new battery must be correct simply because its Ah number matches the old one.",
+          "If somebody changed a battery-type or charging setting, record what you know and ask the installer to review it against the equipment instructions. Do not keep trying settings one after another. The charger and battery should be assessed as a combination, with the exact product information available to the person doing the work."
+        ],
+        "checks": [
+          "When was useful backup last available?",
+          "Was the battery or inverter recently changed?",
+          "Have there been repeated power cuts or a long shutdown?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "What you should avoid doing at home",
+        "paragraphs": [
+          "Do not remove battery leads, short the terminals, open the inverter or connect an unrelated charger to see whether charging starts. Do not add acid, additives or drinking water because someone said it will revive a weak battery. If the battery is hot, swollen or leaking, do not handle it to continue troubleshooting.",
+          "Exide's battery precautions warn against sparks, open flames and metallic contact across terminals. Keep the area clear and ask for professional assessment when the physical condition is abnormal. Checking a front-panel message is very different from working on exposed battery connections."
+        ],
+        "checks": [],
+        "sources": [
+          "exideWarranty"
+        ]
+      },
+      {
+        "heading": "Does this mean the battery needs replacement?",
+        "paragraphs": [
+          "It may, but the quotation should explain why. Ask whether the battery has been assessed and whether the charging system is functioning appropriately. A replacement order should identify the required battery type, voltage, capacity and quantity, along with its compatibility with the inverter.",
+          "Keep the old invoice and warranty information if available. Ask what assessment or claim process applies before allowing equipment to be changed. If a replacement is recommended, compare the complete installed cost and warranty terms rather than judging the decision only by the lowest battery price."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "A simple message you can send on WhatsApp",
+        "paragraphs": [
+          "You can write: hi, my inverter shows charging but the battery gives almost no backup. Electricity has been available since yesterday evening. Can you help me understand what should be checked? Add your locality and any label or display photo you can take without moving the equipment.",
+          "That is enough to begin a useful conversation. Gelsons Power Solutions in Ahmedabad can discuss the battery replacement and product enquiry. Confirm whether the relevant charging-system or inverter inspection can be arranged, what it includes, and any visit or testing charges before making a booking."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I replace the battery if the charging light stays on?",
+        "a": "Not on that observation alone. Explain the charging duration, recent outages and actual backup time. Ask for the battery and charging behaviour to be assessed together before ordering a replacement."
+      },
+      {
+        "q": "Will adding battery water solve a charging problem?",
+        "a": "It is not a general charging fix. Only batteries designed for water maintenance should be treated that way, following their own instructions. Sealed batteries must not be opened, and abnormal heating or leakage needs professional attention."
+      }
+    ],
+    "action": {
+      "title": "Ask about battery replacement after the cause is checked",
+      "text": "Share the inverter model, battery label and charging symptom if you have them. The team can discuss the relevant replacement options and confirm the service scope.",
+      "href": "/services/#battery-replacement",
+      "label": "See battery replacement support"
+    },
+    "product": {
+      "href": "/catalogue/inverter-batteries/",
+      "label": "Browse inverter batteries"
+    },
+    "related": [
+      "inverter-battery-backup-low",
+      "inverter-battery-hot-or-smelling",
+      "inverter-battery-water"
+    ],
+    "seoTitle": "Inverter Battery Not Charging? Causes & Next Steps"
+  },
+  {
+    "slug": "inverter-keeps-beeping",
+    "title": "Why does my inverter keep beeping?",
+    "description": "Inverter making a continuous sound or repeated beeps? Use the display, timing and appliance list to describe the problem without guessing a fault code.",
+    "topic": "inverter",
+    "answer": "An inverter beep is a signal, not a diagnosis. It may accompany battery operation, low battery, overload or another warning, depending on the model. Read the message beside the sound and note when it starts. Do not assume that every continuous beep means the same thing, and do not silence an unexplained warning instead of investigating it.",
+    "intro": [
+      "A beeping inverter can be irritating, especially at night. It is tempting to search for a way to stop the noise first. A better starting point is to understand what the inverter is trying to tell you and whether your backup is still available.",
+      "This article is about describing the alarm in everyday words. You do not need to recognise an electrical fault from the sound. You only need to notice whether it is one long tone or repeated beeps, what the display says, and what changed just before it began."
+    ],
+    "sections": [
+      {
+        "heading": "Read the display before searching for a beep code",
+        "paragraphs": [
+          "Inverter manuals use model-specific combinations of lights, messages and sounds. Luminous Solarverter documentation, for example, lists charging indications and different protective alarms. A pattern described for that equipment should not be treated as a universal code for every home inverter.",
+          "Look for a readable message such as low battery or overload and write it down exactly. If there is only a symbol, take a clear photo with the surrounding labels visible. Tell the person you call if the model has no display at all. That prevents a conversation based on the wrong alarm table."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousManual"
+        ]
+      },
+      {
+        "heading": "Does the sound begin when the power goes off?",
+        "paragraphs": [
+          "Note whether the alarm begins at the same moment as a power cut, after some minutes of backup, or while normal electricity still appears available. Those are different patterns. You might also notice whether the fans and lights continue working normally or stop soon after the beeping starts.",
+          "An example is more helpful than the word continuous: it beeps as soon as the electricity goes off, and the lights keep working for about ten minutes. You do not need to create another outage to confirm the timing. Describe what happened during the last natural power cut."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Did an appliance trigger the alarm?",
+        "paragraphs": [
+          "If the sound started after a particular appliance was switched on, mention it. A new refrigerator, pump, iron or extra room on backup changes the story compared with an alarm that starts with no recent change. List what was operating and report any overload message shown on the panel.",
+          "Where it is safe, use normal appliance switches to turn off nonessential equipment. Do not keep adding and removing appliances to make the alarm repeat. If the warning persists or equipment shuts down, stop experimenting and ask whether the connected load and inverter need assessment."
+        ],
+        "checks": [
+          "What was switched on just before the sound?",
+          "Does the panel show a warning or code?",
+          "Do all backup appliances continue working?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "What if the battery backup has also become shorter?",
+        "paragraphs": [
+          "Treat the shorter backup as a second useful observation. Say how the present experience compares with the same essential appliances in the past. Note whether the battery had an ordinary charging period before the cut. Avoid concluding that the battery has failed solely because the inverter has become noisier.",
+          "A suitable assessment should consider the inverter and battery combination, the alarm message and the equipment being supported. If battery replacement is proposed, ask which checks support that recommendation and which compatible battery has been quoted. A sound alone is not a complete reason to purchase a larger battery."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "When you should stop trying to quiet the inverter",
+        "paragraphs": [
+          "Smoke, a burning smell, leakage, damaged wires or a swollen battery change the priority. Keep people away and seek professional assistance. Do not put a cloth or box over the inverter to reduce the sound, and do not open it to unplug an alarm speaker.",
+          "A model may have a manufacturer-approved mute feature, but muting does not explain why the warning occurred or restore missing backup. Before using that feature, understand the displayed condition and what the manual says. An unexplained recurring alarm deserves attention even if it can temporarily be silenced."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to explain a beeping problem without technical words",
+        "paragraphs": [
+          "A useful call begins: my inverter makes one long sound when the power goes off, the overload light is on, and we were running two fans and a television. Another useful description is: it beeps after a few minutes and then the lights stop. These details are easier to act on than a guessed fault name.",
+          "You can send a short recording from a safe distance and a panel photo on WhatsApp. Add the brand and your locality if known. Gelsons can discuss the relevant inverter or battery options; ask which inspection or service is available before assuming that a specific repair, part or visit has already been arranged."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a continuous beep always mean overload?",
+        "a": "No. Beep meanings vary by equipment and operating condition. Read the accompanying light or message and use the exact model's manual. Report the sound and the display together when asking for help."
+      },
+      {
+        "q": "Can I keep using an inverter after muting the sound?",
+        "a": "Muting only affects the sound. It does not resolve a low-battery condition, overload or fault. Understand the warning first, and seek help if it recurs or is accompanied by shutdown, damage, smoke or an unusual smell."
+      }
+    ],
+    "action": {
+      "title": "Start with the sound, display and appliance list",
+      "text": "Tell us what happens when the beep starts. We can discuss the relevant equipment or battery enquiry and confirm the available service scope.",
+      "href": "/products/inverters/",
+      "label": "Explore inverter solutions"
+    },
+    "product": {
+      "href": "/products/ups-inverter-batteries/",
+      "label": "View inverter battery options"
+    },
+    "related": [
+      "inverter-overload-light",
+      "inverter-battery-backup-low",
+      "ups-beeping-continuously"
+    ],
+    "seoTitle": "Inverter Keeps Beeping? What the Warning May Mean"
+  },
+  {
+    "slug": "inverter-battery-backup-low",
+    "title": "My inverter battery used to last longer. Why is backup low now?",
+    "description": "Inverter backup falling from hours to minutes? Compare appliance use, charging history and battery condition before choosing a replacement battery.",
+    "topic": "battery",
+    "answer": "Shorter inverter backup can reflect a changed load, incomplete charging, battery condition or another system problem. Compare similar use before concluding that the battery is finished. Tell the technician what ran during the outage, how long backup lasted and whether mains electricity had been available for charging. The display's charge indication is not a guaranteed runtime measurement.",
+    "intro": [
+      "Your inverter used to keep the fans running through a long power cut. Now the lights go off much sooner. It is reasonable to ask whether the battery has become weak, but it is useful to compare what the battery is being asked to do today with what it did before.",
+      "A backup complaint becomes clearer when you describe the change in ordinary terms. One fan and two lights used to last through the evening; now they stop before dinner is over. That is a better starting point than assuming that every battery of a particular age must be replaced."
+    ],
+    "sections": [
+      {
+        "heading": "Compare the same appliances, not just the same house",
+        "paragraphs": [
+          "Think about whether the backup load has grown. A second fan, a larger television, more computers or a recently added circuit changes the requirement. List the appliances you expect to use together during a power cut, rather than every appliance you own.",
+          "Write down the old and present experience side by side if possible. For example, the earlier backup supported one room, while the current arrangement supports two. Do not run a heavy appliance just to test the battery. Use observations from normal operation and ask for the load to be assessed properly when necessary."
+        ],
+        "checks": [
+          "Which appliances ran during the last outage?",
+          "Has anything been added since the backup was better?",
+          "Is the comparison based on a similar charging period?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Was there enough opportunity to recharge?",
+        "paragraphs": [
+          "Several power cuts close together can make today's backup a poor comparison with a day when the system had a long uninterrupted charging period. Tell the person assessing the equipment about the whole sequence of outages, including overnight interruptions you may not initially consider important.",
+          "Charging time is equipment-specific. Exide's inverter FAQ explains that battery capacity, charger current and depth of discharge affect how long recharging takes. Ask what charging behaviour is expected for your actual inverter and battery; do not rely on one fixed number of hours copied from a general article."
+        ],
+        "checks": [],
+        "sources": [
+          "exideCharging"
+        ]
+      },
+      {
+        "heading": "What battery changes deserve an assessment?",
+        "paragraphs": [
+          "A noticeable fall in backup, a change in charging behaviour or visible physical damage is worth reporting. Luminous recommends inspection when a battery develops reduced backup, unusual charging, leakage, swelling or significant corrosion. That supports asking for a check rather than continuing to rely on a changed system without explanation.",
+          "Observe from a safe position. Do not touch terminals, remove covers or move a damaged battery to inspect it more closely. If there is a strong unusual smell, smoke or leakage, stop routine troubleshooting and keep people away. Record when the change began and whether it was gradual or sudden."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousCare"
+        ]
+      },
+      {
+        "heading": "Will a bigger Ah battery automatically solve low backup?",
+        "paragraphs": [
+          "A larger number on a battery is not a complete system design. Before ordering, ask whether the proposed battery suits the inverter's voltage, charging arrangement, supported battery type and installation. Ask the supplier to explain what backup is expected for the appliances you actually plan to run.",
+          "Also ask whether the original complaint has been assessed. If a charging or installation problem remains unresolved, changing the battery alone may leave you with the same practical difficulty. Compare a compatible, installed solution rather than choosing a battery only because its advertised capacity is bigger."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What to ask in a battery replacement quotation",
+        "paragraphs": [
+          "Request the exact model, battery technology, voltage, capacity and quantity. Ask whether installation, handling of the old battery and any applicable exchange adjustment are included. Read the warranty terms and keep the invoice rather than relying on a verbal promise about how many years the battery will last.",
+          "For a bank with more than one battery, tell the supplier what is already installed. Do not decide to mix a new battery into an old bank without an assessment of the complete arrangement. Ask how the proposed change addresses your required backup, available space and maintenance needs."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "You can start the enquiry with one simple sentence",
+        "paragraphs": [
+          "Try: hi, my inverter backup has become much shorter even with the same fan and lights. Can you help me understand whether the battery needs checking? Add the approximate battery age, recent charging history and your area if you know them. A label photo is useful, but it is not a condition for making contact.",
+          "Gelsons Power Solutions in Kathwada, Ahmedabad can discuss battery replacement and the listed inverter battery range. Ask which assessment is appropriate and confirm service availability and charges. You do not need to choose a new model yourself before speaking to the team."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does short backup always mean an old battery?",
+        "a": "No. Compare the connected appliances and charging history as well as the battery's condition. A service assessment is more useful than replacing it solely because backup was poor during one unusual outage."
+      },
+      {
+        "q": "Can a supplier promise exactly how many hours a battery will last?",
+        "a": "A useful runtime estimate needs the equipment load and the proposed battery-and-inverter combination. Ask what the estimate is based on and which conditions apply. A battery capacity number alone is not an hours-of-backup promise."
+      }
+    ],
+    "action": {
+      "title": "Ask whether your battery needs checking or replacing",
+      "text": "Describe how backup has changed and the appliances you use. The team can discuss compatible battery options and confirm the available replacement scope.",
+      "href": "/services/#battery-replacement",
+      "label": "Explore battery replacement support"
+    },
+    "product": {
+      "href": "/catalogue/inverter-batteries/",
+      "label": "Browse inverter batteries"
+    },
+    "related": [
+      "inverter-battery-not-charging",
+      "inverter-battery-water",
+      "how-much-ups-backup-do-i-need"
+    ],
+    "seoTitle": "Inverter Battery Backup Is Low? What to Check"
+  },
+  {
+    "slug": "inverter-overload-light",
+    "title": "Why does my inverter show overload with only a few appliances?",
+    "description": "Inverter overload light on, beeping or switching off? Understand why an appliance count is not enough and what to share before changing the inverter.",
+    "topic": "inverter",
+    "answer": "The number of appliances alone does not tell you how much power an inverter must supply. Different appliances have different demands, and the exact warning must be interpreted for your model. Note what was switched on, when the overload appeared and whether the problem repeats. Do not bypass the protection or keep forcing the inverter to restart.",
+    "intro": [
+      "There are only three things connected, so how can the inverter be overloaded? That question makes sense if you are counting plugs. But the equipment behind those plugs matters. A light, a computer and a motor are not interchangeable loads just because each is one appliance.",
+      "An overload message is worth investigating rather than dismissing. It may mean that the present backup requirement needs review, or that the equipment or installation requires an assessment. You do not need to decide which explanation is correct before making a call. Start with the appliances and the exact message."
+    ],
+    "sections": [
+      {
+        "heading": "A few appliances can still be a demanding combination",
+        "paragraphs": [
+          "Write down the actual equipment, not just how many items are plugged in. A useful list says two fans, one television and one water pump. An unhelpful list says four appliances. Include anything connected through an extension board or a circuit that was added after the inverter was installed.",
+          "If ratings are easily visible, take photographs without moving live connections or reaching into equipment. Ask the supplier to assess the combination rather than adding nameplate numbers and treating your calculation as a final design. The aim is to make the requirement clear enough for a suitable recommendation."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Does overload appear at one particular moment?",
+        "paragraphs": [
+          "Notice whether the message appears when the power goes off, when several appliances start together, or after a particular device is switched on. Manufacturer guidance for some UPS equipment describes a short start-up power demand called inrush. That explains why timing can matter, although the limits and response must be checked for your inverter.",
+          "Do not use that possibility as permission to ignore the warning. Tell the technician the pattern: it works with the lights, but the warning appears when the pump starts. Avoid repeatedly recreating that event. A practical equipment assessment should account for how the appliances operate, not only their usual running condition."
+        ],
+        "checks": [],
+        "sources": [
+          "apcLights"
+        ]
+      },
+      {
+        "heading": "What can you do without opening anything?",
+        "paragraphs": [
+          "Use normal appliance controls to turn off nonessential equipment where it is safe. Record the front-panel message and the operating situation. Consult the exact user manual for the response to an overload indication. A reset sequence copied from another model is not a substitute for those instructions.",
+          "If the warning remains with the ordinary load reduced, ask for assessment instead of assuming that buying a much larger inverter is the only answer. Do not change fuses, bypass a breaker, join wires or alter protection settings. Those actions remove information or safeguards without establishing the cause."
+        ],
+        "checks": [
+          "What was running when the warning appeared?",
+          "Did the problem begin after an appliance or circuit was added?",
+          "Does the panel show overload alone, or another error as well?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Could the installation or equipment need checking?",
+        "paragraphs": [
+          "A recurring warning deserves a closer look even if the equipment list seems small. Explain any recent wiring work, extension-board changes, unusual appliance behaviour or breaker trips. The person assessing the system may need to distinguish the inverter requirement from a fault elsewhere in the installation.",
+          "If there is heat damage, a burning smell, sparking or a damaged cable, stop routine troubleshooting and keep people away. Do not move the load to another socket as an improvised cure. An electrician or qualified service technician should determine what can be used and what needs attention."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "If you need an upgrade, define the essential load first",
+        "paragraphs": [
+          "Decide what must keep running during a cut and what can wait. A backup plan for lights, fans and a router is different from a plan that includes a pump or other demanding equipment. Share the intended simultaneous use and the backup duration you want, rather than asking for the biggest inverter in the catalogue.",
+          "Request a proposal that identifies the inverter, compatible battery arrangement and installation scope. Ask how the proposed configuration addresses the reported overload and what has been assumed about the appliances. Also confirm the warranty and any electrical work needed before replacing the existing setup."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "An easy way to begin the conversation",
+        "paragraphs": [
+          "You can say: hi, the inverter shows overload when we switch on a particular appliance, although the other lights were working. Can you help us understand the right equipment requirement? Add the brand, visible rating label and your area if known. A simple equipment list is more valuable than a guessed electrical calculation.",
+          "Gelsons Power Solutions can discuss the listed inverter and power backup options in Ahmedabad. Ask whether an inspection or service can be arranged for the existing setup, and confirm scope and charges. You can start that conversation before deciding whether the inverter needs repair, a different load arrangement or replacement."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a bigger battery remove an inverter overload warning?",
+        "a": "A battery change is not a general fix for an overload indication. The equipment demand and inverter capability need review. Ask for the cause to be explained before purchasing either a battery or an inverter."
+      },
+      {
+        "q": "Can I increase the inverter's overload limit?",
+        "a": "Do not change protective settings or bypass protection to keep appliances running. Use the exact model's instructions and ask a qualified person to assess the load, equipment and installation."
+      }
+    ],
+    "action": {
+      "title": "Choose an inverter around the appliances you actually need",
+      "text": "Share the equipment list and the moment the overload appears. Ask for the existing issue to be assessed before choosing an upgrade.",
+      "href": "/products/inverters/",
+      "label": "Explore inverter options"
+    },
+    "product": {
+      "href": "/products/online-ups/",
+      "label": "Compare UPS solutions"
+    },
+    "related": [
+      "inverter-keeps-beeping",
+      "inverter-on-but-no-power",
+      "how-much-ups-backup-do-i-need"
+    ],
+    "seoTitle": "Inverter Overload with Few Appliances? What to Check"
+  },
+  {
+    "slug": "inverter-battery-hot-or-smelling",
+    "title": "My inverter battery is hot or smells unusual. What should I do?",
+    "description": "A hot, swollen, leaking or unusually smelling inverter battery needs attention. Learn what to avoid and how to describe the problem when requesting help.",
+    "topic": "battery",
+    "answer": "Unusual heat, swelling, leakage, smoke or a strong unfamiliar smell is a reason to stop routine battery troubleshooting and keep people away. Do not open the battery, disconnect terminals or try additives. Arrange qualified assistance. If there is smoke or an active fire, leave the immediate area and contact emergency services rather than trying to investigate the equipment.",
+    "intro": [
+      "A battery should not become something you keep checking by touch because you are worried it is getting hotter. If its behaviour has changed noticeably, the useful next step is to describe the change from a safe distance and arrange an assessment, not to prove which component is responsible yourself.",
+      "People may search for inverter battery smell, battery boiling or inverter battery too hot. Those words describe concerns, not confirmed diagnoses. This article helps you decide what information to give the technician and what actions to avoid while help is being arranged."
+    ],
+    "sections": [
+      {
+        "heading": "Treat a change in physical condition seriously",
+        "paragraphs": [
+          "A visibly swollen casing, escaping liquid, smoke, a damaged lead or a strong unexpected smell deserves attention even if the inverter still shows a normal light. Do not rely on the fact that a fan or lamp is still running as proof that the battery is safe to keep using.",
+          "Luminous's battery care guidance identifies swelling, leakage, cracks and unusual charging as reasons for inspection. You do not need to establish the internal cause before reporting one of these changes. Tell the person you contact what you observed and when it began, without approaching the battery for a closer look."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousCare"
+        ]
+      },
+      {
+        "heading": "Keep people away instead of handling the battery",
+        "paragraphs": [
+          "Keep children, visitors and unnecessary activity away from the affected equipment. Do not lean over the battery to smell it, place your hand on terminals, remove vent caps or try to carry a damaged battery outside. Handling can introduce a new risk while you are still unsure what is happening.",
+          "If you already know a normal shutdown or isolation control and can operate it without approaching the affected equipment, follow your site's established procedure. Otherwise, ask a qualified person to manage isolation. Do not improvise by pulling battery cables or working inside a live electrical board."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Do not use water, additives or an improvised repair",
+        "paragraphs": [
+          "This is not the time to top up an unfamiliar battery or add something intended to restore its performance. Do not pour water onto the equipment, add acid or connect another charger. A maintenance procedure for a healthy refillable battery is not a remedy for an overheating or damaged one.",
+          "Exide's battery precautions specifically warn against sparks, flames and metallic contact across terminals. Avoid smoking or creating ignition sources near the installation. A battery that appears damaged should be handled and assessed by people equipped for that work, including the decision about how it should be removed."
+        ],
+        "checks": [],
+        "sources": [
+          "exideWarranty"
+        ]
+      },
+      {
+        "heading": "What information can you share safely?",
+        "paragraphs": [
+          "Describe the symptom in plain words: there is a strong smell near the battery, the casing looks different, or liquid is visible on the floor. Explain whether it appeared while charging, during a power cut or after a recent battery change. Do not approach the equipment just to improve a photograph.",
+          "Existing invoices, old label photos and the inverter model may provide enough identification for the first conversation. Mention any nearby damaged wiring or water exposure. Tell the service provider if the battery is in a confined room, office cabinet or shared access area so that site conditions can be considered."
+        ],
+        "checks": [
+          "What changed: smell, shape, leakage, smoke or charging behaviour?",
+          "When was the change first noticed?",
+          "Was equipment recently replaced or electrical work carried out?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "A replacement battery should not be the whole discussion",
+        "paragraphs": [
+          "If replacement is recommended, ask what else needs checking before a new battery is installed. Request an assessment of the complete battery-and-inverter arrangement, the installation and the conditions associated with the original problem. A quotation should explain the proposed equipment rather than simply offer a higher-capacity battery.",
+          "Ask who will handle removal and the old battery's appropriate recycling or return route. Keep your invoice and warranty details. Do not send a damaged battery with an unprepared courier or put it into ordinary household waste while waiting for a replacement decision."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to request help without delaying the important details",
+        "paragraphs": [
+          "Lead with the physical concern when you call: my inverter battery has an unusual smell and looks swollen. Give the location and explain whether anyone is near it. Do not begin by asking only for the price of a battery, because that leaves out the condition the service provider needs to understand first.",
+          "For a non-emergency enquiry in Ahmedabad, Gelsons can discuss battery replacement and confirm the available assessment and handling scope. If there is active smoke or fire, emergency assistance takes priority over a product enquiry. A normal sales or WhatsApp conversation is not a substitute for an emergency response."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I touch the battery to find out how hot it is?",
+        "a": "Do not use touch to investigate a battery you suspect is overheating or damaged. Describe the change you have already noticed, keep people away and seek qualified assessment."
+      },
+      {
+        "q": "Can I add battery water if the battery smells or looks swollen?",
+        "a": "Do not treat swelling, an unusual smell or leakage as an ordinary water top-up task. Avoid opening or handling the battery and ask for professional assistance with the complete installation."
+      }
+    ],
+    "action": {
+      "title": "Explain the battery's condition before discussing a replacement",
+      "text": "For a non-emergency enquiry, describe the visible concern and location. Confirm assessment, safe handling and the replacement scope directly.",
+      "href": "/services/#battery-replacement",
+      "label": "View battery replacement support"
+    },
+    "product": {
+      "href": "/products/ups-inverter-batteries/",
+      "label": "Explore battery types"
+    },
+    "related": [
+      "inverter-battery-not-charging",
+      "inverter-battery-water",
+      "ups-battery-replacement-signs"
+    ],
+    "seoTitle": "Inverter Battery Hot or Smelling? What to Do"
+  },
+  {
+    "slug": "ups-beeping-continuously",
+    "title": "Why is my UPS beeping continuously?",
+    "description": "UPS making a continuous sound, chirping or beeping during a power cut? Learn how to describe the alarm and when to ask about repair or battery replacement.",
+    "topic": "ups",
+    "answer": "UPS beeps can indicate battery operation, low battery, overload, a failed battery check or a fault. The meaning depends on the exact model and accompanying message. Save work if the UPS is warning that backup is running out, record the display and contact support for an unexplained recurring alarm. Muting a sound does not resolve its cause.",
+    "intro": [
+      "A UPS under the desk suddenly starts making a sound and everyone asks whether it is about to stop. The noise might be a normal operating indication or a warning that needs attention. Listening to the sound without looking at the panel does not tell you enough to decide.",
+      "Start with three observations: is normal electricity available, what does the UPS display say, and are the connected devices still running? You can describe those things in ordinary language. There is no need to identify a failed electronic component before calling for UPS service."
+    ],
+    "sections": [
+      {
+        "heading": "A beep during a power cut may have a different meaning",
+        "paragraphs": [
+          "Schneider Electric lists several alarm conditions for APC Back-UPS equipment, including running on battery, low battery, overload and a failed self-test. This is why an alarm sound should be interpreted together with its indicator and model. The same sound pattern should not be assumed to mean the same thing on another UPS.",
+          "If the display says low battery, prioritise saving work and an orderly shutdown of the supported equipment according to your normal process. Do not spend the remaining backup time searching for a mute button. Record the exact message if you can do so without delaying that shutdown."
+        ],
+        "checks": [],
+        "sources": [
+          "apcAlarms"
+        ]
+      },
+      {
+        "heading": "Write down the message and the timing",
+        "paragraphs": [
+          "Describe whether the sound is one flat tone, repeated short beeps or an occasional chirp. Note whether it began at the start of an outage, after some minutes on battery or while normal power appeared available. If the UPS has a screen, photograph the whole front panel with the fault text visible.",
+          "Keep the model number and any previous service record if they are readily available. Do not reach behind a live rack or move electrical connections just to find a label. An existing inventory record is useful, and the first call can begin even if all you know is the brand and the displayed warning."
+        ],
+        "checks": [
+          "What exact message or indicator appears?",
+          "Is mains power available, or is the UPS on battery?",
+          "Did the equipment shut down or remain on?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Tell the technician what is connected to the UPS",
+        "paragraphs": [
+          "An alarm that began after adding a computer, printer or other device needs that context. List the essential equipment connected to the UPS and identify anything added recently. A statement such as it started after we connected a second workstation is more useful than saying it has always supported office equipment.",
+          "Do not deliberately reproduce an overload or pull the UPS input plug while people are working. Ask whether a controlled test is needed and how it should be scheduled. In a server room or shared office, even a short interruption may affect more people than the person standing next to the UPS realises."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Why silencing the alarm is not the same as fixing it",
+        "paragraphs": [
+          "A supported mute feature may make the room quieter, but the original warning still needs an explanation. Write down the event before changing a user setting. Tell the technician whether the unit was muted previously, especially if the same warning has returned several times.",
+          "Avoid disconnecting speakers, opening the casing or following a reset procedure intended for a different UPS. If a fault remains or the system repeatedly loses its load, arrange an assessment. If smoke, a burning smell or visible battery damage is present, stop ordinary troubleshooting and keep people away from the affected equipment."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Should you ask for a battery or a UPS repair?",
+        "paragraphs": [
+          "Describe the symptom first and ask which checks are needed. A battery replacement warning, an overload indication and an internal fault are different starting points. A service quotation should explain the assessment and proposed work, rather than assume every beep requires a replacement battery.",
+          "If a battery is recommended, ask for its compatibility with the exact UPS model and for the replacement scope. If a repair is proposed, confirm parts, labour, expected interruption and warranty for the work. Ask how the system will be checked afterwards with an agreed load and a suitable maintenance window."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "A short message is enough to get started",
+        "paragraphs": [
+          "For example: hi, our UPS has a continuous alarm while mains is on. The display shows a fault message and the computers are still running. Can you advise the right service enquiry? Include the exact message, model if known and your Ahmedabad location.",
+          "Gelsons Power Solutions accepts enquiries for UPS servicing, repairs, AMC and replacement batteries. The team can confirm the appropriate service scope and availability from your equipment details. You do not need to choose a repair part yourself or understand the alarm electronics before making contact."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does beeping mean my UPS has stopped working?",
+        "a": "Not necessarily. It may still be supplying power while signalling its current state or a warning. Read the display, check what the connected equipment is doing and follow the exact model's instructions."
+      },
+      {
+        "q": "Should I unplug the UPS to check whether the beep stops?",
+        "a": "Do not improvise an outage while equipment is in use. Record the message and ask whether testing is needed during a planned maintenance window. An unexplained alarm should be assessed, not just made quiet."
+      }
+    ],
+    "action": {
+      "title": "Ask about the alarm before ordering a part",
+      "text": "Share the UPS message and connected equipment. The repair or battery scope can then be discussed for your actual system.",
+      "href": "/catalogue/repairing-service/",
+      "label": "Explore UPS repair enquiries"
+    },
+    "product": {
+      "href": "/catalogue/ups-battery/",
+      "label": "Browse UPS batteries"
+    },
+    "related": [
+      "online-ups-fault-light",
+      "computer-shuts-down-even-with-ups",
+      "ups-battery-replacement-signs"
+    ],
+    "seoTitle": "UPS Beeping Continuously? What to Check"
+  },
+  {
+    "slug": "computer-shuts-down-even-with-ups",
+    "title": "Why does my computer switch off during a power cut even with a UPS?",
+    "description": "Computer or server turns off as soon as the power fails? Understand battery-backed sockets, UPS load and battery assessment before replacing the unit.",
+    "topic": "ups",
+    "answer": "A computer can lose power despite a UPS if its connection is not battery-backed, the UPS cannot support the connected load, the battery cannot deliver useful backup, or another fault is present. Note whether every connected device stops or only one. Do not pull the UPS plug to recreate the problem while important work or services are running.",
+    "intro": [
+      "The UPS is switched on, but the desktop still goes black when electricity fails. It is frustrating because avoiding that sudden shutdown was the reason for buying the UPS. Before ordering a new one, establish what actually lost power and how the computer is connected.",
+      "A monitor going off, a whole computer shutting down and an internet connection disappearing can feel like the same event at the desk. They may involve different devices. Make a short list of what continued working, what stopped, and what the UPS displayed during the outage."
+    ],
+    "sections": [
+      {
+        "heading": "Is the computer connected to a battery-backed outlet?",
+        "paragraphs": [
+          "Some UPS models have both battery-backed outlets and surge-only outlets. Eaton explains that surge-only outlets do not provide battery power during an outage. On an applicable model, that distinction can explain why some connected devices remain on while others stop.",
+          "Read the outlet labels and the exact user manual when the setup can be reviewed safely. Do not reach into a crowded live rack or move hardwired connections yourself. Ask your IT or electrical support person to confirm which connection supplies the computer and which devices require backup."
+        ],
+        "checks": [],
+        "sources": [
+          "eatonTroubleshooting"
+        ]
+      },
+      {
+        "heading": "Did the whole computer stop, or just the screen or network?",
+        "paragraphs": [
+          "Note whether the computer's power light and fans also stopped. If the monitor alone went black, include how the monitor receives power. If the screen stayed on but a shared application stopped, mention whether the router, switch or server was backed up as well.",
+          "This avoids replacing a UPS to solve a problem elsewhere in the equipment chain. A useful report might say the desktop stays on but the monitor and router stop, or all the devices on one UPS go off together. Do not treat an internet outage as proof that the computer itself lost power."
+        ],
+        "checks": [
+          "Which devices remained on during the cut?",
+          "Are the computer, monitor and network equipment backed up?",
+          "Did the UPS show an alarm before the shutdown?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Has the load grown since the UPS was selected?",
+        "paragraphs": [
+          "Tell the technician if you added a second computer, a different workstation, more monitors or another device. The original purchase may have been made for a smaller equipment list. Include what needs to run at the same time rather than only the number of sockets in use.",
+          "Schneider Electric's UPS selector separates required load from required runtime. Both matter when assessing an existing UPS or a replacement. Ask for a recommendation based on your equipment and shutdown plan rather than assuming that the next larger VA number will solve every interruption."
+        ],
+        "checks": [],
+        "sources": [
+          "apcSelector"
+        ]
+      },
+      {
+        "heading": "A battery assessment may be needed, but do not guess",
+        "paragraphs": [
+          "Tell the service provider about shorter backup, battery warnings, recent battery changes or long periods when the UPS was not used. Those observations help frame the assessment. Keep the exact UPS model and previous replacement information if available, especially when the system uses a specified battery cartridge.",
+          "Ask what evidence supports any battery replacement recommendation and whether the rest of the UPS remains suitable for the present load. Do not open a battery pack or install an unrelated battery because its voltage looks similar. Confirm the compatible part and any manufacturer warranty requirements before work begins."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Plan testing around your work, not in the middle of it",
+        "paragraphs": [
+          "Do not repeatedly unplug the UPS input to demonstrate the failure while a computer has unsaved files or a server is supporting users. Explain the last real event and ask the technician how a controlled check should be arranged. Agree which systems can be interrupted and who will be present.",
+          "For a business, include the person responsible for applications, backups and network services. Ask what will be checked before the equipment is returned to normal use. The goal is not only to hear that the UPS turns on, but to understand whether the agreed equipment can be supported under the intended conditions."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What to tell Gelsons when you enquire",
+        "paragraphs": [
+          "Try: our computer switches off immediately in a power cut although the UPS is on; the monitor also stops and the UPS shows this message. Add a safe photo, the device list and your location. If only one device stops, make that clear at the start.",
+          "Gelsons Power Solutions can discuss UPS repair, servicing and battery replacement enquiries in Ahmedabad. If the present UPS no longer suits the requirement, ask about a replacement configuration and the installation scope. Confirm availability and commercial terms before arranging a visit or purchase."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are all outlets on every UPS backed by the battery?",
+        "a": "No. Some models include surge-only outlets as well as battery-backed outlets. Check the actual labels and manual, and have the connection reviewed safely before assuming the UPS or battery has failed."
+      },
+      {
+        "q": "Should I buy an online UPS because my desktop switches off?",
+        "a": "First establish the cause of the shutdown and define the equipment requirement. The right choice depends on load, runtime, power conditions and the application. A different UPS type is not a substitute for checking an incorrect connection or fault."
+      }
+    ],
+    "action": {
+      "title": "Discuss the shutdown pattern and the equipment it affects",
+      "text": "A UPS service enquiry can help identify which assessment is needed before choosing a battery or replacement unit.",
+      "href": "/catalogue/repairing-service/",
+      "label": "View UPS repair enquiries"
+    },
+    "product": {
+      "href": "/products/online-ups/",
+      "label": "Explore UPS configurations"
+    },
+    "related": [
+      "ups-beeping-continuously",
+      "ups-battery-replacement-signs",
+      "how-much-ups-backup-do-i-need"
+    ],
+    "seoTitle": "Computer Turns Off with a UPS? Possible Causes"
+  },
+  {
+    "slug": "ups-battery-replacement-signs",
+    "title": "How do I know when my UPS battery needs replacing?",
+    "description": "Short backup, a replace-battery warning or failed battery checks? Learn what to ask before ordering a compatible replacement for your UPS.",
+    "topic": "battery",
+    "answer": "Reduced backup, a replace-battery message or an assessment showing a weak battery are reasons to discuss replacement. Battery age alone is not a complete diagnosis, and a new battery must suit the exact UPS. Report the warning, current load and recent service history. Physical damage, swelling or leakage requires professional attention rather than another test.",
+    "intro": [
+      "Most people do not notice a UPS battery getting older while electricity is working normally. The problem becomes obvious during an outage: the backup is shorter, the UPS sounds an alarm, or the computer switches off earlier than expected. That change deserves a clear explanation.",
+      "Replacing the battery may be the right next step, but the enquiry should cover compatibility, the reason for replacement and the work involved. You should not have to identify a battery cartridge yourself from an unclear photograph or guess whether a different capacity will fit."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the warning and the real backup experience",
+        "paragraphs": [
+          "Read the exact message rather than reporting only a red light. Schneider Electric's indicator guide shows that replace-battery indications and other warning patterns have specific meanings on the equipment it describes. Use your own model's instructions to interpret its display, and record the message before any reset or service work.",
+          "Tell the technician whether the battery warning appeared after a long outage, a self-test, a replacement or a period of non-use. Add what happened to the connected devices. A unit that still supports its load briefly is a different situation from one that drops everything immediately when normal power fails."
+        ],
+        "checks": [],
+        "sources": [
+          "apcLights"
+        ]
+      },
+      {
+        "heading": "There is no one replacement age for every battery",
+        "paragraphs": [
+          "Manufacturer battery lifetime guidance depends on the battery technology and operating conditions. Schneider Electric's replacement selector distinguishes lead-acid and lithium-ion UPS battery lifecycles, rather than assigning one number to every product. Treat age as useful history, not proof that a particular battery is still healthy or definitely finished.",
+          "Share the installation date, replacement invoice or approximate age if you know it. If you do not, say so. Ask whether inspection or testing is appropriate and what the result means for your actual load. Avoid waiting for a calendar anniversary if the battery has already developed warnings or a major performance change."
+        ],
+        "checks": [],
+        "sources": [
+          "apcBattery"
+        ]
+      },
+      {
+        "heading": "Use the exact UPS model to identify the replacement",
+        "paragraphs": [
+          "A front-panel brand name is not enough to identify every compatible replacement. Schneider Electric's battery selector asks for the UPS model, with the label location varying by unit. Keep an inventory record or a safe label photo when available rather than ordering by appearance alone.",
+          "Ask the supplier to state the exact battery or cartridge in writing and explain its suitability for the UPS. For a larger battery bank, include the number and type of existing batteries and any previous partial replacements. Do not make a mixed-bank decision from a simple capacity comparison without an assessment of the whole arrangement."
+        ],
+        "checks": [],
+        "sources": [
+          "apcBattery"
+        ]
+      },
+      {
+        "heading": "What should the replacement quotation explain?",
+        "paragraphs": [
+          "Ask whether the price includes the battery, labour, delivery, site work and handling of the old battery. Confirm whether shutdown is required, how it will be scheduled and who is responsible for the connected equipment. Do not assume a procedure is safe without interruption just because another UPS supports hot-swappable parts.",
+          "Request the battery warranty and the applicable terms for the work. If the UPS itself is under manufacturer warranty, check the approved replacement route before changing it. Keep the invoice, model information and installation date so that the next service enquiry has a useful history."
+        ],
+        "checks": [
+          "Exact compatible battery or cartridge",
+          "Quantity, installation scope and planned interruption",
+          "Warranty documents and old-battery handling",
+          "Agreed checks after the replacement"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Ask how performance will be checked afterwards",
+        "paragraphs": [
+          "A replacement should be followed by the appropriate checks for that system, with a maintenance window if the supported load could be interrupted. Agree the process with the technician and your IT or facilities contact. Do not perform repeated full discharges yourself as an improvised proof of battery health.",
+          "Also explain whether the load has grown since the UPS was selected. A fresh battery does not automatically make an underspecified UPS suitable for more equipment or a longer runtime target. Separate the aim of restoring expected performance from the aim of upgrading the whole backup requirement."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to start a UPS battery enquiry in Ahmedabad",
+        "paragraphs": [
+          "You can say: our UPS shows replace battery and backup has become shorter; can you help identify the correct replacement? Add the full UPS model if you have it, a description of the equipment supported and your location. The team can ask for any remaining information.",
+          "Gelsons Power Solutions can discuss UPS battery and replacement enquiries. Confirm compatibility, service availability, quantity and the installed quotation directly. If the UPS has other faults, ask whether those should be assessed before the battery is replaced so that the purchase addresses the real problem."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I use any battery with the same voltage in my UPS?",
+        "a": "Voltage alone does not establish compatibility. The exact UPS, battery construction, arrangement, connections and manufacturer requirements matter. Ask for a specified compatible replacement rather than ordering by voltage alone."
+      },
+      {
+        "q": "Will a new battery give longer backup than the UPS originally provided?",
+        "a": "Do not assume that. A replacement may aim to restore expected performance, while a longer backup requirement may need a different configuration. Discuss the actual equipment load and required duration before ordering."
+      }
+    ],
+    "action": {
+      "title": "Find the right replacement for your UPS",
+      "text": "Share the model and warning if available. Ask for compatibility, installation scope and the assessment needed before replacement.",
+      "href": "/services/#battery-replacement",
+      "label": "View battery replacement support"
+    },
+    "product": {
+      "href": "/catalogue/ups-battery/",
+      "label": "Browse UPS battery listings"
+    },
+    "related": [
+      "computer-shuts-down-even-with-ups",
+      "ups-repair-or-replacement",
+      "ups-servicing-what-is-checked"
+    ],
+    "seoTitle": "UPS Battery Replacement: Signs & Questions to Ask"
+  },
+  {
+    "slug": "online-ups-fault-light",
+    "title": "My online UPS shows a red light or fault message. What does it mean?",
+    "description": "Online UPS fault light, bypass message or alarm? Learn what information to record and why a reset or bypass should not be your first guess.",
+    "topic": "ups",
+    "answer": "A red light or fault message must be interpreted for the exact online UPS model. Record the complete message, operating mode and whether the load is still running. Do not assume that a bypass indication means full battery protection, and do not operate bypass switches or repeatedly reset a critical system without the authorised service procedure.",
+    "intro": [
+      "An online UPS can keep the office running while displaying a warning, which makes the decision feel unclear. Should you leave it alone, restart it or call someone? The first useful step is to preserve the information on the display and establish what equipment depends on the system.",
+      "A red light describes what you see, not the part that needs replacing. Different UPS models use different indicator layouts and messages. Even within one manufacturer's range, a code should be read against the correct manual rather than interpreted from a general list of UPS errors."
+    ],
+    "sections": [
+      {
+        "heading": "Read the complete message, not just the colour",
+        "paragraphs": [
+          "Record the exact alarm text, error number and indicator labels. The Smart-UPS VT operating guide, for example, distinguishes load, battery, bypass and fault indications. That is an example of why the surrounding label and operating mode matter; it is not a code table for a different online UPS.",
+          "A clear photograph of the normal front display is useful if you can take it safely. Include the date and approximate time of the event in your message. If there are several alarms in sequence, preserve the sequence rather than reporting only the last message that remains on screen."
+        ],
+        "checks": [],
+        "sources": [
+          "apcOnline"
+        ]
+      },
+      {
+        "heading": "Is the supported equipment still running?",
+        "paragraphs": [
+          "Tell the technician whether the load is on, off or intermittently restarting. Identify the business equipment affected: computers, network switches, servers, instruments or another application. A fault on a UPS serving one workstation is a different operational situation from an alarm on a system supporting a whole room.",
+          "Include your IT or facilities contact if the system supports shared services. Avoid making an unplanned restart decision alone. Ask what immediate operating limitations apply and how the next step should be coordinated with the people responsible for the connected equipment."
+        ],
+        "checks": [
+          "Exact alarm text and time",
+          "Current operating mode shown on the display",
+          "Whether the load is still supplied",
+          "Which people or processes depend on the UPS"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Why bypass needs a careful explanation",
+        "paragraphs": [
+          "On the UPS example described in Schneider Electric's operating guide, a bypass indication means that the load is supplied through a bypass path. That is different information from a normal load indication or battery operation. Your service provider should explain the implications for the exact system and its present condition.",
+          "Do not treat bypass as a universal fault fix. Operating a maintenance bypass or moving switches in a critical installation requires the correct procedure and authorised personnel. Tell the technician what the display already shows; do not change the operating state just to see whether the fault light goes away."
+        ],
+        "checks": [],
+        "sources": [
+          "apcOnline"
+        ]
+      },
+      {
+        "heading": "What happened just before the fault appeared?",
+        "paragraphs": [
+          "Mention a power interruption, generator changeover, new load, recent maintenance, battery replacement or change in the room. These details provide context without proving that any one of them caused the fault. Keep an event log or photograph if the system offers it through its normal user interface.",
+          "Also say whether this is the first occurrence or a recurring event. A warning that returns after earlier work should be reported with the earlier service date and job details where available. Avoid clearing logs or restoring settings before the person assessing the system has the relevant information."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Do not turn an alarm enquiry into an unsafe test",
+        "paragraphs": [
+          "Do not open panels, remove battery connections, pull the input supply or operate unfamiliar controls while the system supports live work. Ask whether the required tests need a planned interruption and who should approve that window. The technician should know what must remain available before proposing a procedure.",
+          "If there is smoke, a burning smell, visible damage or water exposure, keep people away and follow the site's emergency process. An active safety concern takes priority over collecting a perfect set of photographs or waiting for a routine sales conversation."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to request online UPS repair or servicing",
+        "paragraphs": [
+          "A clear enquiry is: our online UPS shows this fault, the load is still running, and the display says bypass. We are in this area and need to understand the next service step. Add the manufacturer, model and rating if they are already available from the asset register.",
+          "Gelsons Power Solutions can discuss online UPS repair, servicing and maintenance enquiries in Ahmedabad. Confirm inspection scope, availability, possible interruption and quotation terms directly. If you also need temporary backup while work is carried out, mention that early and ask whether a suitable rental arrangement is available."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I restart an online UPS to clear a red light?",
+        "a": "Do not make a restart your first step on a system supporting important equipment. Record the message and operating state, consult the exact manual and ask the authorised service person how to proceed."
+      },
+      {
+        "q": "Does bypass mean the problem has been solved?",
+        "a": "No. Bypass is an operating state whose meaning and limitations depend on the system. Ask the technician to explain what protection remains available and what work is needed before returning to the intended operating condition."
+      }
+    ],
+    "action": {
+      "title": "Discuss the exact online UPS message",
+      "text": "Send the alarm and current operating mode with your service enquiry. The appropriate repair or inspection scope can then be confirmed.",
+      "href": "/product/online-ups-repairing-services/",
+      "label": "View online UPS service enquiries"
+    },
+    "product": {
+      "href": "/catalogue/online-ups/",
+      "label": "Explore online UPS systems"
+    },
+    "related": [
+      "ups-beeping-continuously",
+      "ups-servicing-what-is-checked",
+      "ups-rental-for-office-or-event"
+    ],
+    "seoTitle": "Online UPS Red Light or Fault? What to Do Next"
+  },
+  {
+    "slug": "ups-overheating-or-noisy-fan",
+    "title": "Why is my UPS fan noisy, or why does the UPS feel too hot?",
+    "description": "UPS fan running all the time, suddenly louder or showing temperature warnings? Learn what to observe before asking about servicing or repair.",
+    "topic": "ups",
+    "answer": "Some UPS fans run continuously or change speed with operating conditions, so fan noise alone does not prove a fault. A new grinding sound, temperature warning, shutdown, blocked ventilation or unusual smell deserves attention. Check the model's expected behaviour and report what changed. Never block the vents or disconnect a fan to make a UPS quieter.",
+    "intro": [
+      "The UPS used to blend into the office background. Now its fan is noticeable, or someone is worried that the cupboard around it feels warm. The right question is not simply whether a UPS is allowed to make noise. It is whether this model is behaving as expected in its actual environment.",
+      "You can help by describing the difference: always noisy since installation, suddenly louder this week, a rattling sound, or a fan that changes after a power cut. Those are clearer service observations than assuming every noisy fan needs replacement or every warm surface is an internal fault."
+    ],
+    "sections": [
+      {
+        "heading": "Some fan operation is part of the design",
+        "paragraphs": [
+          "Schneider Electric's Smart-UPS guidance explains that fan behaviour differs across models. Some run continuously, while others change with temperature, mode or load. That means a fan that never seems to stop is not automatically faulty. Use the correct model information before comparing it with a smaller or different UPS.",
+          "Tell the person receiving your enquiry whether the sound is new. If the unit was recently installed in a quiet room, the question may concern suitability for that location as well as equipment condition. If a previously quiet system has changed, include the approximate date and any simultaneous warning messages."
+        ],
+        "checks": [],
+        "sources": [
+          "apcFans"
+        ]
+      },
+      {
+        "heading": "Look at the space around the equipment",
+        "paragraphs": [
+          "From a safe position, note whether boxes, furniture or other equipment have been placed close to ventilation openings. Mention a move into a cabinet, a room cooling problem or a change in the surrounding environment. Do not cover the UPS with cloth or foam to reduce its noise.",
+          "Ask the installer to review placement and the manufacturer's clearance requirements. Do not invent a universal gap from a photograph of another installation. For a rack or larger system, let the facilities or service team assess the whole airflow arrangement rather than moving heavy live equipment yourself."
+        ],
+        "checks": [
+          "Has the room or cabinet arrangement changed?",
+          "Are any normal vents visibly obstructed?",
+          "Does the panel show a temperature or fan warning?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "A new mechanical noise or warning needs a closer look",
+        "paragraphs": [
+          "A rattle, scrape or repeated change in sound is worth describing precisely. A short recording made from a safe distance may help explain the complaint. Do not insert anything through the vents or remove a panel to see whether the fan is touching another part.",
+          "Also report shutdowns or temperature messages. Eaton identifies airflow and cooling-related components as part of UPS maintenance, including blocked filters that can contribute to overheating. Ask which inspection is appropriate for your system instead of assuming that a small external cleaning will resolve every cooling complaint."
+        ],
+        "checks": [],
+        "sources": [
+          "eatonMaintenance"
+        ]
+      },
+      {
+        "heading": "Cleaning and fan changes are not the same as dusting furniture",
+        "paragraphs": [
+          "Cleaning around an installation is different from opening it or cleaning internal electrical parts. Do not blow liquids into the unit, remove a running fan or try a replacement fan selected only because it is quieter. Ask who is authorised to carry out the required work and whether a shutdown is necessary.",
+          "A service proposal should explain what will be inspected and what any replacement part is intended to solve. If the system supports computers or shared services, coordinate the maintenance window. A quieter result is not sufficient if the equipment's intended cooling and protection have been compromised."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What to mention in the service enquiry",
+        "paragraphs": [
+          "Give the UPS model if known and describe whether the sound appears on mains, while charging, during battery operation or under a changed load. Explain whether the room's use or cooling has changed. Include any displayed temperature reading or alarm as an observation, without deciding that a particular component has failed.",
+          "Keep previous service information where available. If the fan was replaced recently, mention the date and what work was done. Ask for the new noise or temperature concern to be assessed in context. Do not make firmware or configuration changes on a working business system without a supported plan."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Getting the right support in Ahmedabad",
+        "paragraphs": [
+          "You can start with: our UPS fan has become much louder than usual and there is a temperature message on the panel. Can we discuss a service assessment? Add your site area and the equipment supported so that any interruption can be considered when the scope is discussed.",
+          "Gelsons Power Solutions can discuss UPS servicing and repair enquiries, including maintenance requirements for existing systems. Confirm availability, visit arrangements, parts and charges directly. If there is smoke, a burning smell or visible damage, keep people away and seek appropriate immediate assistance rather than treating it as an ordinary noise complaint."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a UPS fan that runs continuously always faulty?",
+        "a": "No. Continuous or variable fan operation is normal on some models. Check the expected behaviour for the exact UPS and report a new change, mechanical noise, alarm or shutdown."
+      },
+      {
+        "q": "Can I put the UPS in a closed box to reduce the noise?",
+        "a": "Do not obstruct its ventilation to make it quieter. Ask about appropriate placement and the manufacturer's environmental requirements. A location problem should be resolved without interfering with the UPS cooling system."
+      }
+    ],
+    "action": {
+      "title": "Ask about the change in noise or temperature",
+      "text": "Explain the operating conditions and any warning. A service assessment can establish which maintenance or repair scope is relevant.",
+      "href": "/services/#ups-service",
+      "label": "Explore UPS servicing"
+    },
+    "product": {
+      "href": "/products/online-ups/",
+      "label": "Browse UPS solutions"
+    },
+    "related": [
+      "online-ups-fault-light",
+      "ups-servicing-what-is-checked",
+      "ups-amc-what-is-included"
+    ],
+    "seoTitle": "Noisy UPS Fan or Heat Warning? What to Check"
+  },
+  {
+    "slug": "ups-servicing-what-is-checked",
+    "title": "What happens during UPS servicing, and when should I ask for it?",
+    "description": "UPS service explained simply: inspection, battery checks, alarms, cooling, planned testing and the questions to ask before booking a maintenance visit.",
+    "topic": "services",
+    "answer": "UPS servicing is an equipment-specific inspection and maintenance task, not just wiping the outside of the unit. The proposed scope may include battery condition, alarms, cooling, connections and agreed checks. Ask what is included, whether the load must be shut down and what report you will receive. Parts and battery replacement should be confirmed separately rather than assumed.",
+    "intro": [
+      "The UPS appears to be working, so is there anything to service? That is a common question in an office where the system is noticed only during a power cut. Another common situation is the opposite: the system has started beeping and someone asks for servicing without knowing whether a repair is already needed.",
+      "The useful distinction is between a planned inspection, maintenance work and a response to a specific fault. They may overlap, but they are not automatically the same job. A clear service enquiry should explain the equipment, what has changed and what the proposed visit is expected to achieve."
+    ],
+    "sections": [
+      {
+        "heading": "What can a UPS service inspection cover?",
+        "paragraphs": [
+          "Eaton identifies several UPS components that need attention over their working life, including batteries, capacitors, air filters and connections. That supports looking beyond the front-panel power light when planning maintenance. The checks appropriate to a small plug-in UPS are not necessarily the same as those for a large online system.",
+          "Ask the service provider to describe the scope for your equipment. You should know whether the visit includes inspection only, maintenance tasks, battery assessment or additional testing. Do not assume every item mentioned in a general manufacturer article is included in a particular quotation."
+        ],
+        "checks": [],
+        "sources": [
+          "eatonMaintenance"
+        ]
+      },
+      {
+        "heading": "Tell the technician about changes before the visit",
+        "paragraphs": [
+          "Report a new alarm, shorter backup, unusual noise, a room change or equipment added to the load. Include the UPS make, model and rating from an asset record if available. Previous job sheets and battery replacement dates can help the service conversation start from actual history rather than a fresh guess.",
+          "Say whether the UPS is currently working and which systems it supports. If it serves a network, office process or shared application, involve the person responsible for that equipment. A visit is easier to plan when the technician understands both the hardware and the consequences of interrupting it."
+        ],
+        "checks": [
+          "Equipment model and location",
+          "Current alarms or changes in performance",
+          "Battery and service history if known",
+          "Connected load and acceptable interruption window"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Will the UPS need to be switched off?",
+        "paragraphs": [
+          "Ask before booking. Some observations can be made during operation, while other work or testing may require a supported shutdown procedure. The answer depends on the equipment, installation and proposed task. Do not promise colleagues that no interruption will occur until the service provider has confirmed the arrangement.",
+          "Agree who will shut down connected systems, who can authorise the window and what should happen if the work takes longer than expected. If temporary backup is needed, raise that requirement early. A maintenance visit should not begin with an improvised decision about which server or appliance can lose power."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What should a useful service report tell you?",
+        "paragraphs": [
+          "Ask for a record of the equipment checked, observations, work performed and recommendations. If something needs replacement, the report or quotation should identify the proposed part and the reason for the recommendation. A statement that service is complete is less useful than knowing what condition the system was left in.",
+          "Keep the report with the asset information and invoices. That record makes a later enquiry clearer: the battery was changed on this date, this warning appeared afterwards, and this work was previously recommended. It also helps separate an unresolved fault from a new issue that appeared months later."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How often does a UPS need servicing?",
+        "paragraphs": [
+          "Use the manufacturer's guidance and the requirements of your actual installation rather than a universal internet interval. Explain the environment, use, business dependence and existing service history when discussing a schedule. Ask whether the recommended frequency changes for the battery bank or other parts of the setup.",
+          "Do not wait for the next routine visit if the system develops a warning or major performance change. A planned maintenance schedule and a fault response are different arrangements. If ongoing cover is important, ask about an annual maintenance contract and the exact equipment, visits and response terms it would include."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Booking a clear service enquiry with Gelsons",
+        "paragraphs": [
+          "You can say: we have this UPS at our Ahmedabad office and would like to understand the servicing scope. It supports these devices and we can arrange a maintenance window on these days. Mention any current alarm first rather than leaving it for the visit.",
+          "Gelsons Power Solutions accepts enquiries for UPS servicing across makes and capacities, subject to confirmation of scope and availability. Ask about visit charges, testing, parts, report, warranty for any work and the arrangements for returning the system to service. You do not need a complete technical specification to start the call."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a servicing price automatically include a new UPS battery?",
+        "a": "Do not assume that it does. Ask whether the quotation covers inspection, maintenance, battery assessment, parts and replacement labour. A battery purchase should identify the compatible part and its own terms."
+      },
+      {
+        "q": "Can servicing guarantee that a UPS will never fail?",
+        "a": "No service visit can promise that. A useful scope identifies current condition, maintenance work and recommendations. For a business, discuss the wider backup and response plan as well as the visit itself."
+      }
+    ],
+    "action": {
+      "title": "Choose a service scope you can understand",
+      "text": "Tell us the UPS, current condition and site needs. Confirm the planned checks, interruption requirements and quotation before booking.",
+      "href": "/services/#ups-service",
+      "label": "View UPS servicing enquiries"
+    },
+    "product": {
+      "href": "/catalogue/ups/",
+      "label": "Browse UPS equipment"
+    },
+    "related": [
+      "ups-amc-what-is-included",
+      "ups-overheating-or-noisy-fan",
+      "ups-battery-replacement-signs"
+    ],
+    "seoTitle": "What Does UPS Servicing Include? A Simple Guide"
+  },
+  {
+    "slug": "ups-amc-what-is-included",
+    "title": "What does a UPS AMC include? Simple questions to ask before paying",
+    "description": "UPS annual maintenance contracts explained: visits, battery cover, parts, response time, exclusions and the details to request in a written quotation.",
+    "topic": "services",
+    "answer": "AMC means annual maintenance contract, but the name does not tell you everything it covers. Ask which UPS and batteries are included, how many planned visits are offered, what fault support means, and whether parts, labour and replacement batteries are covered. Rely on the written scope, exclusions and agreed response terms rather than assuming all contracts are the same.",
+    "intro": [
+      "Someone recommends a UPS AMC, and the first question is usually how much it costs per year. That matters, but it is difficult to compare prices until you know what you are buying. One proposal might cover inspection visits while another includes a different combination of support and parts.",
+      "You do not need contract jargon to ask sensible questions. Start with what you want the arrangement to achieve: planned attention, a clear fault contact, predictable responsibilities or support for important equipment. Then check whether the proposed written scope actually provides those things."
+    ],
+    "sections": [
+      {
+        "heading": "First, identify exactly which equipment is covered",
+        "paragraphs": [
+          "The proposal should identify the UPS units, models, locations and relevant battery arrangement. If there are several systems in different rooms, make sure none is assumed to be included just because the same business owns it. Ask how equipment added during the year will be treated.",
+          "Also explain the current condition before agreeing a contract. Existing alarms, overdue recommendations or a known battery problem should be discussed openly. Ask whether an initial assessment is needed and whether work required before the contract starts would be quoted separately."
+        ],
+        "checks": [
+          "Named UPS units and locations",
+          "Battery-bank inclusion or exclusion",
+          "Contract start and end dates",
+          "Treatment of existing faults and added equipment"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Ask what happens during a planned visit",
+        "paragraphs": [
+          "Request the proposed number of visits, the work they cover and how scheduling is arranged. Ask whether the battery condition, alarms, cooling and other agreed checks are included for your equipment. A visit description should be specific enough to distinguish inspection from corrective repair or replacement work.",
+          "Ask what report you will receive and how recommendations are approved. You should know whether the engineer can complete a quoted task during the visit or whether a separate approval and maintenance window will be needed. The plan should fit the way your site operates rather than rely on an informal understanding."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Are batteries, parts and labour included?",
+        "paragraphs": [
+          "Eaton's service brochure illustrates that preventive maintenance and proactive replacement of components can be separate service items. That is a useful reminder to ask about coverage explicitly. It does not establish what Gelsons or another provider includes; only the proposal for your equipment can do that.",
+          "Ask about replacement batteries, electronic parts, fans, consumables, labour and travel. If parts are included, ask which conditions and exclusions apply. Do not rely on the words comprehensive or non-comprehensive without a plain description of what you would pay if a specific component needed attention."
+        ],
+        "checks": [],
+        "sources": [
+          "eatonAgreements"
+        ]
+      },
+      {
+        "heading": "What does response time actually mean?",
+        "paragraphs": [
+          "Ask whether a response means a returned phone call, remote discussion, a site visit or completed repair. Those are different events. Confirm working hours, holidays, the contact route and how the response period starts. Do not assume the phrase support available means a fixed restoration time.",
+          "If your business cannot tolerate a long interruption, explain that before selecting a contract. Ask what contingency arrangements are available and whether temporary equipment would require a separate agreement. A written response commitment should be clear about its limits and any site conditions that affect the work."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Compare the complete scope, not just the annual price",
+        "paragraphs": [
+          "Put the proposals beside the same equipment list. Compare visits, agreed checks, parts and battery cover, contact arrangements, response definitions and exclusions. Include taxes, travel and any initial corrective work when comparing the practical cost. A lower price is only meaningful if you understand what is left outside it.",
+          "Ask how renewal, cancellation, added systems and changes of location are handled. Keep the signed scope, service reports and invoices together. If a future fault occurs, these records help both sides identify the covered equipment and agreed arrangements without reconstructing the conversation from memory."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to ask Gelsons about a UPS AMC",
+        "paragraphs": [
+          "A simple enquiry is: we have these UPS systems in Ahmedabad and want a maintenance plan with a clear visit and fault-support scope. Can you explain the options and what is excluded? Mention current alarms, business hours and any restrictions on shutdown or site access.",
+          "Gelsons Power Solutions lists AMC enquiries for UPS systems. Contract availability, visits, parts, battery coverage, response arrangements and prices must be confirmed directly for your equipment. Ask for a written proposal you can compare before agreeing to the arrangement; the general guidance in this article is not a contract offer."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does every UPS AMC cover battery replacement?",
+        "a": "No standard inclusion should be assumed. Ask whether batteries, labour and handling are covered, and under which conditions. Make sure the answer appears in the written proposal for the named equipment."
+      },
+      {
+        "q": "Is response time the same as repair completion time?",
+        "a": "Not necessarily. Ask what the quoted response refers to: acknowledgement, remote help, a site visit or restoration. Parts availability, fault diagnosis and site access may be separate considerations that need clear terms."
+      }
+    ],
+    "action": {
+      "title": "Ask for an AMC scope you can compare",
+      "text": "Share the equipment list and the support your site needs. Confirm visits, coverage, exclusions and response arrangements in the written quotation.",
+      "href": "/catalogue/amc-service/",
+      "label": "Explore UPS AMC enquiries"
+    },
+    "product": {
+      "href": "/products/online-ups/",
+      "label": "View UPS product options"
+    },
+    "related": [
+      "ups-servicing-what-is-checked",
+      "ups-repair-or-replacement",
+      "ups-rental-for-office-or-event"
+    ],
+    "seoTitle": "UPS AMC: Coverage, Visits, Parts & Questions to Ask"
+  },
+  {
+    "slug": "ups-repair-or-replacement",
+    "title": "Should I repair my UPS or buy a new one?",
+    "description": "Compare UPS repair, battery replacement and a new system using fault findings, present load, parts, downtime and the complete quotation.",
+    "topic": "services",
+    "answer": "The sensible choice depends on the fault, the UPS condition, the present equipment load, available parts and the complete repair or replacement scope. A battery problem is not automatically a reason to replace the whole UPS. Equally, a repair is not automatically useful if the system no longer meets your requirement. Ask for an assessment before comparing proposals.",
+    "intro": [
+      "A UPS fails at an inconvenient moment and someone asks whether it is worth fixing. The quickest answer may seem to be whichever option has the lower price. But a useful comparison needs to cover what that price actually solves and how the office will operate while work is carried out.",
+      "This is a decision guide rather than a fixed repair-cost rule. There is no universal percentage, age or fault light that can decide every case. A small desktop UPS, a larger online system and a battery bank serving a changed load need their own assessment."
+    ],
+    "sections": [
+      {
+        "heading": "Find out what the repair proposal is based on",
+        "paragraphs": [
+          "Ask what fault has been identified, which checks were performed and which work is proposed. A clear repair quotation should name the intended parts or tasks and explain how the equipment will be checked afterwards. Be cautious about comparing a detailed diagnosis with another quote that simply says UPS repair.",
+          "Give the technician the actual symptom, model and recent history. Include previous repairs, recurring alarms and the last battery change if known. You do not need to diagnose the electronics yourself, but you should understand what the proposed expenditure is meant to address."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Separate battery replacement from the rest of the system",
+        "paragraphs": [
+          "A UPS battery is a service item on equipment designed for replacement. Schneider Electric provides a selector based on the exact UPS model to identify compatible replacements. That is a different purchase from replacing the complete UPS, and it should be considered in the context of the unit's condition.",
+          "Ask whether the assessment indicates a battery issue, another fault or both. If replacement batteries are proposed, request the exact compatible part or bank configuration. If the UPS itself also needs work, compare the complete scope rather than treating a battery-only price as the full cost of restoring the system."
+        ],
+        "checks": [],
+        "sources": [
+          "apcBattery"
+        ]
+      },
+      {
+        "heading": "Does the existing UPS still match today's requirement?",
+        "paragraphs": [
+          "List the equipment currently supported and the backup duration the business needs. Explain anything added since the original purchase. A repair can restore a unit's operation without changing its ability to support a larger or different requirement. That makes the load discussion part of the decision, not an optional extra.",
+          "Schneider Electric's selection guidance considers both load and runtime when choosing a UPS. Ask the supplier to explain how the repaired unit and proposed replacement compare against the same requirement. Avoid choosing only by a larger VA number or a familiar brand name without that comparison."
+        ],
+        "checks": [],
+        "sources": [
+          "apcSelector"
+        ]
+      },
+      {
+        "heading": "Compare the full cost and the practical interruption",
+        "paragraphs": [
+          "A repair comparison should include diagnosis charges, parts, labour, transport, taxes and warranty for the work. A replacement comparison should include the proposed UPS, batteries, installation, delivery and any required electrical changes. Ask what each quotation excludes before deciding that one is cheaper.",
+          "Also ask how long the equipment may be unavailable and what happens if additional work is found. For a business that depends on backup, discuss temporary arrangements early. Rental availability, compatible equipment and installation terms need confirmation rather than an assumption that a spare unit can be supplied immediately."
+        ],
+        "checks": [
+          "Complete repair scope and warranty",
+          "Complete replacement configuration and installation",
+          "Expected interruption and approvals",
+          "Parts availability and any temporary backup requirement"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Look at the service history without using age as a shortcut",
+        "paragraphs": [
+          "A record of recurring failures, previous recommendations and changed operating conditions can be more useful than the purchase year alone. Ask whether the current fault is related to earlier work and whether any other condition remains unresolved. Keep the answer with the quotation so the decision has a clear basis.",
+          "If a replacement is selected, ask how the old equipment and batteries will be handled appropriately. Keep the new asset and warranty records from the start. If repair is selected, keep the job sheet and agreed test results so that future maintenance begins with a useful history."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Ask for a comparison in plain language",
+        "paragraphs": [
+          "You can say: can you explain what repairing our UPS would solve, whether it still suits our present load, and what a replacement would include? That question invites a useful comparison without requiring you to know the internal parts. Add your location and any downtime restrictions.",
+          "Gelsons Power Solutions can discuss UPS repair, battery replacement and product enquiries in Ahmedabad. Ask for confirmed scope and availability for each option. If ongoing maintenance is a concern, discuss AMC terms separately rather than assuming that either a repair bill or a new purchase includes continuing service cover."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a UPS too old to repair after a fixed number of years?",
+        "a": "There is no universal age rule for every UPS. Condition, fault findings, parts, service history and the present requirement should inform the decision. Ask for the reasons behind the recommendation."
+      },
+      {
+        "q": "Should I replace the whole UPS when the battery is weak?",
+        "a": "Not automatically. Ask whether a compatible battery replacement is appropriate and whether the rest of the UPS remains suitable. Compare the complete battery-and-service scope with a complete replacement proposal."
+      }
+    ],
+    "action": {
+      "title": "Understand the fault before choosing repair or replacement",
+      "text": "Describe the system and present requirement. Ask for the repair scope and product alternatives to be compared on the same basis.",
+      "href": "/catalogue/repairing-service/",
+      "label": "Explore UPS repair enquiries"
+    },
+    "product": {
+      "href": "/products/online-ups/",
+      "label": "Compare replacement UPS solutions"
+    },
+    "related": [
+      "ups-battery-replacement-signs",
+      "ups-amc-what-is-included",
+      "ups-rental-for-office-or-event"
+    ],
+    "seoTitle": "Repair or Replace Your UPS? How to Compare Options"
+  },
+  {
+    "slug": "ups-rental-for-office-or-event",
+    "title": "Can I rent a UPS for my office, event or temporary requirement?",
+    "description": "Planning a UPS rental? Explain your equipment, dates, backup duration and site needs before asking about availability, installation and the complete price.",
+    "topic": "services",
+    "answer": "A UPS rental enquiry should explain what must stay running, for how long, on which dates and at which location. Ask about a suitable configuration, batteries, installation, testing and return arrangements. Rental availability and terms must be confirmed for the actual requirement; a listed category is not a promise that a particular unit is ready for immediate hire.",
+    "intro": [
+      "You may need backup for a short project, a temporary office or while an existing UPS is being repaired. Buying a permanent system may not be the first option you want to explore. The natural question is whether you can rent the right UPS for the time you need it.",
+      "A useful rental conversation begins with the job the equipment has to do, not just a request for a daily price. The unit, batteries, installation and site conditions need to be considered together. This guide helps you explain that requirement without having to select a technical configuration yourself."
+    ],
+    "sections": [
+      {
+        "heading": "Describe why the backup is temporary",
+        "paragraphs": [
+          "Explain whether the need is a planned event, a short-term workplace, maintenance cover or an unexpected equipment problem. Include the start date, required end date and whether an extension may be needed. A system needed tomorrow for one room is a different enquiry from a planned installation for several months.",
+          "If the rental is intended to cover a repair, explain the existing UPS and the supported equipment. Do not assume the old unit can simply be swapped with any available replacement. Ask how the temporary setup would be assessed and who is responsible for the electrical and operational changeover."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "List the equipment that actually needs backup",
+        "paragraphs": [
+          "Describe the essential computers, network devices, instruments or other equipment that must operate together. Separate the duration of the rental from the battery backup time needed during an outage. Hiring equipment for three days does not mean asking it to run from batteries continuously for three days.",
+          "Schneider Electric's UPS selection guidance treats the supported load and required runtime as separate selection inputs. That same distinction makes a temporary backup enquiry clearer. Ask the supplier to recommend and explain a configuration for the stated equipment rather than choosing solely by the name of a UPS model."
+        ],
+        "checks": [],
+        "sources": [
+          "apcSelector"
+        ]
+      },
+      {
+        "heading": "Explain the site before discussing delivery",
+        "paragraphs": [
+          "Give the location, access restrictions, intended equipment area and the person coordinating the work. Mention whether the installation is upstairs, in a rack room, at a temporary venue or alongside an existing UPS. Do not arrange delivery on the assumption that every site has a suitable connection and space.",
+          "Ask what site information or assessment is needed. For an event, identify the organiser's electrical contact and which equipment is actually included in the request. A UPS enquiry for essential control or IT equipment should not be confused with a promise to power the entire venue or all event appliances."
+        ],
+        "checks": [
+          "Equipment list and simultaneous use",
+          "Rental dates and required outage backup time",
+          "Site location, access and responsible contact",
+          "Installation, testing and return responsibilities"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "What should the rental quotation include?",
+        "paragraphs": [
+          "Ask for the proposed UPS and battery configuration, rental period, delivery, installation, commissioning or agreed checks, and collection. Confirm any deposit, extension charge, tax, transport or additional site work. A headline daily price is difficult to compare if one proposal excludes the batteries or installation you need.",
+          "Ask what happens if equipment develops a fault during the rental, which contact route applies and what support is agreed. Keep those terms in writing. Also agree who can authorise changes and how extra days are charged if a project or repair takes longer than expected."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Plan installation and handover before the important day",
+        "paragraphs": [
+          "Allow for the time needed to confirm suitability, deliver equipment and carry out the agreed checks. Do not make a first power test while customers are arriving or a business application is already under pressure. Arrange the work with the people responsible for the load and the site.",
+          "Ask for a clear handover: what has been installed, what it is intended to support, which normal user indications to understand and whom to contact if a warning occurs. At the end of the rental, removal and restoration of the normal arrangement should also be planned rather than left to an improvised disconnection."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to make a rental enquiry with Gelsons",
+        "paragraphs": [
+          "You can say: we need temporary backup for these devices at our Ahmedabad office from this date to this date, with this much outage cover. Is a suitable arrangement available, and what would installation include? If the requirement is urgent, state the actual date and site access constraints rather than assuming same-day supply.",
+          "Gelsons Power Solutions lists UPS rental and used-UPS enquiries. Its catalogue category also contains a used UPS listing, so ask specifically whether you are discussing rental, purchase of used equipment or another arrangement. Availability, battery configuration, condition, period, service scope and price must be confirmed directly before any commitment."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does a rental enquiry mean equipment is definitely available?",
+        "a": "No. Availability depends on the required configuration, dates, site and agreed terms. Ask for confirmation before planning operations around a particular unit or delivery time."
+      },
+      {
+        "q": "Is a used UPS listing the same as a rental offer?",
+        "a": "Not automatically. Confirm whether the proposed arrangement is hire or purchase, which batteries and services are included, and what condition, warranty or support terms apply. The category name alone does not establish the agreement."
+      }
+    ],
+    "action": {
+      "title": "Tell us the dates, equipment and backup time",
+      "text": "Ask specifically about rental availability and the full temporary arrangement. Equipment and terms are confirmed for each enquiry.",
+      "href": "/catalogue/ups-rental-service/",
+      "label": "Explore UPS rental enquiries"
+    },
+    "product": {
+      "href": "/catalogue/online-ups/",
+      "label": "Compare UPS equipment options"
+    },
+    "related": [
+      "how-much-ups-backup-do-i-need",
+      "ups-repair-or-replacement",
+      "ups-servicing-what-is-checked"
+    ],
+    "seoTitle": "UPS Rental for Offices & Events: What to Ask"
+  },
+  {
+    "slug": "how-much-ups-backup-do-i-need",
+    "title": "How much UPS backup do I need for my computers or office?",
+    "description": "UPS backup time explained in simple words. Start with your equipment and shutdown plan, then ask for a configuration with a realistic runtime estimate.",
+    "topic": "selection",
+    "answer": "Start with what must stay running and what you want to achieve during a power cut. Time to save work and shut down is a different requirement from keeping an office operating. A UPS capacity label alone does not promise a fixed number of backup minutes. Ask for a configuration and runtime estimate based on your actual equipment load.",
+    "intro": [
+      "People often ask for a UPS that gives good backup without first deciding what good backup means for their work. For one person it means enough time to save a document. For another it means keeping the router, computers and a business application available through a longer interruption.",
+      "You do not need to calculate a battery bank before contacting a supplier. A useful enquiry starts with the equipment list, the intended use and an honest description of how long it needs support. The supplier should then explain the proposed configuration and the basis for its runtime estimate."
+    ],
+    "sections": [
+      {
+        "heading": "Decide what you need to finish during a power cut",
+        "paragraphs": [
+          "Write the practical objective first. It might be saving work and shutting down safely, keeping a network available until another supply is ready, or continuing a limited set of office tasks. The target should reflect the business process rather than an attractive number in a product title.",
+          "For example, a small office might decide that two computers and the network need short-term support while other equipment can stop. This is an illustrative planning example, not a claim that a particular UPS will run that combination. Describe your own equipment and the acceptable interruption to the person preparing the recommendation."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Make an essential equipment list",
+        "paragraphs": [
+          "Include the devices needed for the task to continue, not just the most visible computer. A screen, network switch, router, storage device or shared server may be part of the same dependency. Ask the responsible IT person which equipment should be supported together.",
+          "Separate essential equipment from optional loads. Include new devices you are reasonably planning to add, and explain whether they run at the same time. If you do not know the actual power demand, ask what measurements or nameplate information the supplier needs rather than inventing a wattage from a general online table."
+        ],
+        "checks": [
+          "Equipment that must remain on together",
+          "The task that needs to continue or finish",
+          "Required backup time and any changeover plan",
+          "Likely equipment additions and installation conditions"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "UPS size and backup minutes are different questions",
+        "paragraphs": [
+          "Schneider Electric's UPS selector uses both equipment load and required runtime to recommend systems. In simple terms, a capacity rating tells only part of the story; it does not by itself state how many minutes your equipment will run. The battery configuration and the supported load also belong in the proposal.",
+          "Ask for those details together. A quotation should identify the UPS and battery arrangement used for the estimate. If two offers have the same headline UPS rating, do not assume they provide the same runtime or include the same equipment, installation and support scope."
+        ],
+        "checks": [],
+        "sources": [
+          "apcSelector"
+        ]
+      },
+      {
+        "heading": "Treat runtime figures as estimates with conditions",
+        "paragraphs": [
+          "Schneider Electric explains that runtime graphs are estimates affected by factors including the load, battery age, charging and operating conditions. Ask which conditions apply to the figure you are being shown. A graph or brochure value is not an unconditional promise for every installation over the battery's whole life.",
+          "Request an estimate for the expected operating load and the proposed configuration. Ask how charging, battery maintenance and future changes to the equipment may affect the plan. Keep the assumptions with the quotation so that a later backup complaint can be compared against the same original requirement."
+        ],
+        "checks": [],
+        "sources": [
+          "apcRuntime"
+        ]
+      },
+      {
+        "heading": "Plan the equipment and the shutdown process together",
+        "paragraphs": [
+          "If the goal is an orderly shutdown, decide who will save work, stop applications and turn off the supported equipment. If the system needs software or coordination with other equipment, ask whether that is included and who will configure it. Do not assume that buying a UPS automatically creates a complete business continuity process.",
+          "If the goal is longer operation, explain the duration and any alternative supply arrangement. Ask about installation space, battery requirements, maintenance and the complete cost. For a temporary requirement, discuss rental availability separately rather than purchasing equipment before considering the intended period of use."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "You can ask for a recommendation without knowing the model",
+        "paragraphs": [
+          "A simple enquiry is: we want these computers and our network to keep running long enough to finish this task during a power cut. Can you recommend a UPS and explain the expected backup? Add your location, existing equipment and any future additions you already know about.",
+          "Gelsons Power Solutions in Ahmedabad can discuss online UPS and other power backup listings for the requirement. Ask for the exact configuration, runtime assumptions, warranty, installation and service scope in the quotation. You do not need to arrive with a product code or a battery calculation already completed."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many minutes will a 1 kVA UPS give?",
+        "a": "There is no single answer from the kVA figure alone. The actual load and battery configuration matter. Ask for a runtime estimate for the proposed model and the equipment you need to support."
+      },
+      {
+        "q": "Can I choose a UPS just by counting my computers?",
+        "a": "A computer count is a starting point, not a complete requirement. Include monitors, network devices, simultaneous use and the backup objective. Ask what load information is needed for an appropriate configuration."
+      }
+    ],
+    "action": {
+      "title": "Start with your equipment and the time you need",
+      "text": "We can discuss the listed UPS options and the information needed for a configuration and quotation.",
+      "href": "/products/online-ups/",
+      "label": "Explore UPS solutions"
+    },
+    "product": {
+      "href": "/catalogue/online-ups/",
+      "label": "Browse online UPS listings"
+    },
+    "related": [
+      "computer-shuts-down-even-with-ups",
+      "ups-rental-for-office-or-event",
+      "stabilizer-or-ups-for-power-cuts"
+    ],
+    "seoTitle": "How Much UPS Backup Do You Need? A Simple Guide"
+  },
+  {
+    "slug": "stabilizer-or-ups-for-power-cuts",
+    "title": "Do I need a stabilizer or a UPS when the power keeps going off?",
+    "description": "Power cuts and fluctuating voltage are different problems. Understand what to ask about a UPS, inverter or voltage stabilizer before buying equipment.",
+    "topic": "selection",
+    "answer": "A power cut and fluctuating voltage are different problems. A stabilizer regulates voltage within its specified conditions; a stabilizer alone does not provide battery backup when the supply disappears. A suitable UPS or inverter-and-battery arrangement addresses a backup requirement. Describe what happens to your equipment before choosing a product, because some sites need a broader assessment.",
+    "intro": [
+      "The lights flicker, the computer restarts or an appliance stops, and someone suggests buying a stabilizer. Someone else says you need a UPS. Before comparing prices, identify whether the problem is loss of supply, voltage variation or a fault that has not yet been checked.",
+      "You do not need to measure live electricity yourself to start the conversation. Explain what you see, which equipment is affected and when it happens. The right product discussion begins with that problem, not with a decision that every interruption needs the same piece of equipment."
+    ],
+    "sections": [
+      {
+        "heading": "Describe the event before naming the equipment you want",
+        "paragraphs": [
+          "A complete outage across the building is different from one appliance disconnecting while other lights remain on. Record whether the problem affects one room, one device or the whole premises. Mention whether it occurs during a power cut, when supply returns or while normal power appears available.",
+          "If there is a breaker trip, damaged wiring, a burning smell or one appliance behaving unusually, ask for the appropriate electrical assessment. Do not treat a new UPS or stabilizer as a way to avoid establishing a possible fault. A product purchase should address an understood requirement."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What does a voltage stabilizer do?",
+        "paragraphs": [
+          "A stabilizer is selected for a voltage-regulation requirement, with an input operating range, load suitability and model-specific protections. V-Guard's published product example includes high/low voltage cut-off and time delay. Those features illustrate why a stabilizer may disconnect or wait under certain conditions rather than continue supplying every appliance at all times.",
+          "That does not make it a battery backup system. Ask about the exact model's intended application and limits. Do not assume a stabilizer selected for one appliance is suitable for a computer installation, a whole house or industrial equipment simply because the same product name is used in conversation."
+        ],
+        "checks": [],
+        "sources": [
+          "vguard"
+        ]
+      },
+      {
+        "heading": "What is the UPS or inverter requirement?",
+        "paragraphs": [
+          "If you need equipment to remain powered when normal supply is lost, explain the backup requirement. Identify what must run and for how long. Computer shutdown time, household essentials and business-critical equipment can lead to different discussions about the suitable system and battery arrangement.",
+          "Do not choose a UPS or inverter only because another person uses one with a similar name. Ask whether the proposed equipment suits your actual application, installation and supply conditions. If the requirement includes several power concerns, ask for the complete arrangement to be assessed rather than adding devices one after another without a plan."
+        ],
+        "checks": [
+          "What must keep running during an outage?",
+          "How long does it need support?",
+          "Is the main concern loss of power, voltage variation or a specific fault?",
+          "What equipment and protection are already installed?"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Do not infer voltage problems from every flicker",
+        "paragraphs": [
+          "A visible symptom can have more than one explanation. Tell an electrician or service professional what happened rather than declaring that the voltage must be low. If measurements are needed, arrange for them to be taken appropriately. Do not insert test leads into live boards or alter the supply to investigate.",
+          "A useful record includes the time, affected equipment, any display message and whether neighbours or other rooms noticed the same interruption. It can help the assessment without pretending to establish the electrical cause. A display reading on one device should also be interpreted for the equipment and situation in which it appears."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Compare proposals against the problem they solve",
+        "paragraphs": [
+          "Ask each supplier to explain what the proposed system is intended to address and what remains outside its scope. A backup proposal should identify the supported equipment, configuration and runtime assumptions. A voltage-regulation proposal should identify the application and relevant electrical ratings or operating range.",
+          "Include installation, batteries where applicable, warranty and maintenance arrangements in the comparison. If one offer appears much cheaper, check whether it is solving a different problem. Avoid choosing on the basis of an equipment label when you actually need an explanation of the complete installation."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "How to explain your requirement to Gelsons",
+        "paragraphs": [
+          "You can say: our computers stop during power cuts and we need time to save work, or our equipment disconnects while other lights stay on and we need the supply conditions assessed. Those are clear starting points. Add the location and equipment list if known.",
+          "Gelsons Power Solutions lists UPS systems, inverters, batteries and voltage-protection equipment in Ahmedabad. Ask which category fits the understood requirement and what assessment is needed before selection. If existing equipment is faulty, discuss service separately rather than assuming that buying another protective device is the only next step."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will a voltage stabilizer keep my computer running during a power cut?",
+        "a": "A stabilizer alone does not supply stored battery energy during an outage. If the requirement is continuity or time to shut down a computer, discuss a suitable UPS and its battery configuration."
+      },
+      {
+        "q": "Does every UPS remove the need for any other electrical assessment?",
+        "a": "No. Selection depends on the application, supply conditions and existing installation. A UPS is not a replacement for diagnosing damaged wiring, repeated trips or other electrical faults."
+      }
+    ],
+    "action": {
+      "title": "Match the equipment to the problem you actually have",
+      "text": "Explore the product and service families, then describe the interruption, equipment and backup objective to the team.",
+      "href": "/products/",
+      "label": "Compare power products and services"
+    },
+    "product": {
+      "href": "/products/servo-voltage-stabilizers/",
+      "label": "Explore voltage stabilizers"
+    },
+    "related": [
+      "stabilizer-not-working",
+      "how-much-ups-backup-do-i-need",
+      "inverter-on-but-no-power"
+    ],
+    "seoTitle": "UPS or Voltage Stabilizer? Which Do You Need?"
+  },
+  {
+    "slug": "stabilizer-not-working",
+    "title": "Why is my stabilizer not giving output or repeatedly cutting off?",
+    "description": "Stabilizer display on but no output, delay or repeated cut-off? Learn what to record and what to ask about supply checks, repair and replacement.",
+    "topic": "selection",
+    "answer": "A stabilizer may withhold output because of a model-specific voltage protection or delay, but a missing output can also require equipment or installation assessment. Record the display, affected appliance and timing. Do not bypass the stabilizer, change protection limits or repeatedly restart it to force output. The exact model and supply conditions must be considered together.",
+    "intro": [
+      "The stabilizer display is on, but the connected appliance will not start. Or it starts, stops and starts again while the rest of the room appears normal. It is reasonable to wonder whether the stabilizer has failed, but the behaviour needs to be read against the equipment's intended operation.",
+      "A useful service enquiry separates three things: what the stabilizer displays, what the connected appliance does, and when the supply interruption happens. You do not need to determine the incoming voltage yourself before asking for help. Do not remove protection as a quick way to make the appliance run."
+    ],
+    "sections": [
+      {
+        "heading": "Read the display and the actual model information",
+        "paragraphs": [
+          "Look for a low-voltage, high-voltage, delay, overload or fault indication if the model provides one. Write the message exactly and take a safe photo showing the labels. A lit screen means the display has power; it does not by itself explain whether output is being intentionally withheld or whether a fault is present.",
+          "Use the correct manual or manufacturer guidance for that model. Do not borrow cut-off numbers or reset instructions from another stabilizer. Equipment for different applications can have different operating ranges and protections, so a general internet threshold is not a diagnosis of your installation."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "A protection cut-off or delay can be part of normal operation",
+        "paragraphs": [
+          "V-Guard's stabilizer example describes high/low voltage cut-off and a time-delay feature. This shows why some models may wait or disconnect under defined conditions. It does not prove that a particular interruption on your stabilizer is normal, nor does it establish the limits for another model.",
+          "Tell the technician whether the behaviour occurs when supply returns, at particular times of day or during another appliance's operation. Ask whether the observed display fits the intended protection behaviour and whether supply measurements or equipment checks are needed. Avoid changing delay or protection settings just to make output appear sooner."
+        ],
+        "checks": [],
+        "sources": [
+          "vguard"
+        ]
+      },
+      {
+        "heading": "Does the stabilizer still match the connected equipment?",
+        "paragraphs": [
+          "Mention if the protected appliance or equipment has changed. A stabilizer originally selected for one use should not automatically be assumed suitable for a larger load, another application or a different supply arrangement. Keep the appliance and stabilizer rating information if it is safely available.",
+          "For an industrial or servo installation, involve the site's electrical contact. Ask for the input/output, phase, load and operating conditions to be reviewed by the appropriate person. Do not ask an untrained operator to adjust internal settings or bypass equipment because the production process is waiting."
+        ],
+        "checks": [
+          "Stabilizer model and intended application",
+          "Connected appliance or load and any recent changes",
+          "Exact display message or readings already visible",
+          "Time and pattern of the output interruption"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "When an electrician or service technician should assess it",
+        "paragraphs": [
+          "Repeated cut-offs, unusual noise, an unfamiliar smell, visible damage or an unexplained loss of output deserve professional attention. Report any breaker trips or recent wiring work. A supply issue, connected equipment fault and stabilizer fault should not be treated as the same thing without assessment.",
+          "Do not open the stabilizer, touch internal terminals, test live wiring or connect the appliance directly as an improvised workaround. If there is smoke, sparking or signs of heat damage, keep people away from the affected equipment and seek appropriate assistance. The priority is a safe assessment, not a forced restart."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "What should a repair or replacement recommendation explain?",
+        "paragraphs": [
+          "Ask what was assessed and what the proposed work is meant to solve. A repair quotation should identify the intended tasks, parts where relevant, labour and warranty for the work. A replacement quotation should explain suitability for the actual application rather than merely offer a higher-capacity label.",
+          "Include installation, delivery and any required electrical changes in the comparison. If the real need is backup during complete outages, discuss that separately: replacing a stabilizer with another stabilizer does not create a battery backup system. Keep the problem and the proposed solution connected throughout the enquiry."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "A clear stabilizer enquiry in everyday words",
+        "paragraphs": [
+          "You can say: our stabilizer display is on, it shows this message, and the connected equipment keeps switching off at these times. Can you explain the appropriate service or supply check? Add the models, location and any recent changes without guessing the failed component.",
+          "Gelsons Power Solutions lists stabilizer equipment and a stabilizer repairing service enquiry in its catalogue. Confirm the relevant make, capacity, inspection scope and availability directly. If you need a new servo stabilizer, ask for a configuration matched to the electrical requirement after the cause of the present problem is understood."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a delay after power returns always a fault?",
+        "a": "Not necessarily. Some stabilizers have an intentional delay feature. Check the exact model's instructions and report behaviour that does not fit them or is accompanied by warnings, repeated cut-offs or damage."
+      },
+      {
+        "q": "Can I bypass the stabilizer until someone checks it?",
+        "a": "Do not improvise a bypass. The installation and connected equipment need an appropriate assessment, especially when the interruption may relate to unsafe supply conditions or another electrical fault."
+      }
+    ],
+    "action": {
+      "title": "Describe the cut-off before deciding on replacement",
+      "text": "Share the stabilizer message, application and timing. Confirm the applicable inspection or repair scope for your equipment.",
+      "href": "/product/stabilizer-repairing-services/",
+      "label": "View stabilizer repair enquiries"
+    },
+    "product": {
+      "href": "/products/servo-voltage-stabilizers/",
+      "label": "Browse servo voltage stabilizers"
+    },
+    "related": [
+      "stabilizer-or-ups-for-power-cuts",
+      "ups-repair-or-replacement",
+      "online-ups-fault-light"
+    ],
+    "seoTitle": "Stabilizer Not Giving Output? What to Check"
+  },
+  {
+    "slug": "inverter-battery-water",
+    "title": "Does my inverter battery need water, and what if the level is low?",
+    "description": "Battery water explained simply: which inverter batteries need maintenance, why sealed batteries are different, and when to ask for professional help.",
+    "topic": "battery",
+    "answer": "Only a battery designed for water maintenance should be topped up, following its own instructions. Sealed and maintenance-free batteries must not be opened as though they were refillable tubular batteries. For a suitable refillable battery, manufacturer guidance specifies distilled water and the marked level. If the type is unclear, or there is swelling, heat or leakage, ask for qualified help instead.",
+    "intro": [
+      "Someone tells you that the inverter battery needs water, and the next questions are obvious: does every battery need it, can ordinary drinking water be used, and will adding water fix short backup? The answers depend first on what kind of battery is actually installed.",
+      "This guide explains the distinction so that you can make a sensible maintenance enquiry. It is not a reason to open an unfamiliar battery or handle exposed connections. If the label is unclear, an existing invoice or safe photograph can help identify the battery before any maintenance is attempted."
+    ],
+    "sections": [
+      {
+        "heading": "First find out whether the battery is refillable",
+        "paragraphs": [
+          "Luminous distinguishes batteries designed for water top-ups from sealed or maintenance-free batteries. That is the most important starting point. The fact that two products are both sold as inverter or UPS batteries does not mean that the same water-maintenance procedure applies to both.",
+          "Read the product label and manual, or ask the supplier to identify the exact model. Do not remove a cover to find out whether it can be refilled. If you inherited the system in a rented home or office, ask for the installation records rather than copying a procedure used on a different battery elsewhere."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousWater"
+        ]
+      },
+      {
+        "heading": "Why drinking water or an additive is not a substitute",
+        "paragraphs": [
+          "For batteries that require topping up, Luminous's guidance specifies distilled water and the recommended level, not tap or packaged drinking water. Do not add acid or a product claiming to revive performance because a general video recommends it. The appropriate procedure comes from the battery manufacturer.",
+          "Knowing the correct water type does not make every top-up a suitable task for every owner. If access is difficult, the equipment is unfamiliar or the condition is abnormal, ask a qualified service person to handle the assessment and maintenance. Do not lean over live battery connections or move heavy equipment to reach an indicator."
+        ],
+        "checks": [],
+        "sources": [
+          "luminousWater"
+        ]
+      },
+      {
+        "heading": "A low indicator is a maintenance observation, not a complete diagnosis",
+        "paragraphs": [
+          "If a refillable battery's external level indication appears low, report the observation and follow the exact product instructions through a competent person. Do not assume that adding water will solve every charging complaint, restore any amount of lost capacity or fix a damaged battery.",
+          "Describe the wider behaviour as well. Has backup become shorter, has charging changed, or has maintenance been missed for an unknown period? That context helps the person assessing the system decide what should be checked. A product should not be returned to use on the basis of a water level alone if other concerns remain unresolved."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "Do not treat a damaged or hot battery as a routine top-up job",
+        "paragraphs": [
+          "Swelling, leakage, smoke, a strong unusual smell or signs of heat damage need professional attention. Keep people away and avoid opening or handling the battery. A concern about its physical condition changes the task from ordinary maintenance to an assessment of whether the installation can be used safely.",
+          "Explain the condition first when requesting help. Do not begin by ordering a bottle of battery water if the real concern is a swollen casing or damaged cable. If there is active smoke or fire, leave the immediate area and seek emergency assistance rather than waiting for routine maintenance advice."
+        ],
+        "checks": [
+          "Exact battery type and model, if already known",
+          "External level indication on a suitable refillable model",
+          "Changes in charging or backup",
+          "Any unusual physical condition that needs immediate assessment"
+        ],
+        "sources": []
+      },
+      {
+        "heading": "Ask about a maintenance routine for your own setup",
+        "paragraphs": [
+          "Do not assume that a fixed calendar interval suits every battery and installation. Ask for the manufacturer's routine for the exact model and who should carry it out. Keep a record of maintenance, any observations and the installation date so that a future enquiry has useful history.",
+          "If several people share responsibility for an office or building, nominate a contact rather than leaving the task to whoever happens to notice the inverter. A simple record can say when the system was checked, what was reported and which recommendation remains outstanding. This is more useful than an informal assumption that someone added water recently."
+        ],
+        "checks": [],
+        "sources": []
+      },
+      {
+        "heading": "When replacement or a different battery type is being considered",
+        "paragraphs": [
+          "Ask whether replacement is needed and why. If you want less routine maintenance, discuss suitable battery technologies and their compatibility with the inverter rather than substituting a different type yourself. Request the exact model, capacity, quantity, warranty and installation scope in the quotation.",
+          "Gelsons Power Solutions in Kathwada, Ahmedabad can discuss inverter batteries, UPS batteries and replacement enquiries. A simple message is: I do not know whether my battery needs water; can you help identify it and explain the right next step? A safe existing label photo helps, but you can start with a call."
+        ],
+        "checks": [],
+        "sources": []
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I add water to an SMF or sealed UPS battery?",
+        "a": "Do not open a sealed or maintenance-free battery as if it were a refillable battery. Identify the exact product and follow the manufacturer's instructions. Ask for professional help if the type or condition is unclear."
+      },
+      {
+        "q": "Will topping up water make an old battery like new?",
+        "a": "Do not expect that. Correct maintenance on an appropriate battery is different from restoring a damaged or worn battery. Explain any charging or backup complaint and ask whether assessment or replacement is needed."
+      }
+    ],
+    "action": {
+      "title": "Identify the battery before deciding on maintenance or replacement",
+      "text": "Share the model or a safe existing label photo if available. Ask about the appropriate service scope and compatible replacement options.",
+      "href": "/services/#battery-replacement",
+      "label": "Explore battery replacement support"
+    },
+    "product": {
+      "href": "/products/ups-inverter-batteries/",
+      "label": "Compare battery categories"
+    },
+    "related": [
+      "inverter-battery-not-charging",
+      "inverter-battery-backup-low",
+      "inverter-battery-hot-or-smelling"
+    ],
+    "seoTitle": "Inverter Battery Water: Does Your Battery Need It?"
+  }
+]

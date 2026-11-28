@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { PageIntro, ProductGrid, CTA } from "@/components/site";
 import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
 import { ServiceGrid } from "@/components/service-grid";
+import { BlogLinks } from "@/components/blog-links";
 export const metadata: Metadata = {
   title: "Power Products, UPS Repair & Maintenance in Ahmedabad",
   description:
@@ -55,6 +56,9 @@ export default function Products() {
           </p>
         </div>
       </section>
+      <BlogLinks title="Not sure what to choose? Start with your question." slugs={[
+        "how-much-ups-backup-do-i-need", "stabilizer-or-ups-for-power-cuts", "inverter-battery-backup-low",
+      ]} />
       <CTA />
     </>
   );

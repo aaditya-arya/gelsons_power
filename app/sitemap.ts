@@ -3,6 +3,7 @@ export const dynamic = "force-static";
 import { SITE_URL, categories, guides } from "@/lib/content";
 import { catalogueCategories, catalogueProducts } from "@/lib/catalogue";
 import { clients } from "@/lib/clients";
+import { blogPosts, blogDate } from "@/lib/blog";
 import {
   CATALOGUE_PAGE_SIZE,
   cataloguePageHref,
@@ -17,10 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "our-clients/",
     "contact/",
     "resources/",
+    "blog/",
     "privacy/",
     "site-map/",
     ...categories.map((c) => `products/${c.slug}/`),
     ...guides.map((g) => `resources/${g.slug}/`),
+    ...blogPosts.map((p) => `blog/${p.slug}/`),
     ...catalogueCategories.map((c) => `catalogue/${c.slug}/`),
     ...catalogueProducts.map((p) => `product/${p.slug}/`),
   ];
@@ -39,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       : undefined;
     return {
       url: `${SITE_URL}/${path}`,
+      ...(path.startsWith("blog/") ? { lastModified: blogDate } : {}),
       ...(path === "our-clients/" ? { images: clients.map((client) => SITE_URL + client.src) } : {}),
       ...(product
         ? { images: product.images.map((i) => SITE_URL + i.src) }
