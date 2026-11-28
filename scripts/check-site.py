@@ -74,7 +74,13 @@ def check_page(path):
   assert article.get('citation') and all(url.startswith('https://') for url in article['citation']),(path,'Manufacturer references missing')
  if path=='/':
   assert 'client-motion-toggle' not in html,'Client pause control remains'
-  assert 'client-sector-tag' in html,'Moving client logos need visible sector labels'
+  showcase=html.split('class="client-showcase"',1)[1].split('</section>',1)[0]
+  assert 'client-sector-tag' not in showcase and 'client-sector-filters' not in showcase,'Homepage client strip should show logos without sector controls or badges'
+  assert 'View the complete client portfolio' not in showcase,'Client portfolio link should be concise'
+  assert 'class="hero-equipment"' in html and 'alt="Online UPS power backup unit"' in html and 'alt="Microtek inverter for power backup"' in html,'Mobile hero needs recognisable equipment imagery'
+  assert 'Say hi on WhatsApp' not in html and 'Start with a hi on WhatsApp' not in html,'Repeated homepage WhatsApp prompts remain'
+  assert 'class="cta-actions"' in html and 'Message on WhatsApp' in html,'Help choosing section needs a clear WhatsApp action'
+  assert '<span>Call us</span>' in html,'Mobile call label should be Call us'
   for phrase in ['Since 2021.','Good power needs','Good questions.','Clearer decisions.']:
    assert phrase not in html,('Old homepage copy remains',phrase)
   assert 'Hi%20Gelsons%20Power' in html,'Friendly WhatsApp greeting missing'

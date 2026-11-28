@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { BriefcaseBusiness, Landmark, Building2, Pill, HeartPulse, GraduationCap, LayoutGrid } from "lucide-react";
 import { clients, clientSectors, clientName, type Client } from "@/lib/clients";
 const sectorIcons = [BriefcaseBusiness, Landmark, Building2, Pill, HeartPulse, GraduationCap];
@@ -20,7 +20,6 @@ function ClientLogo({
       role={duplicate ? undefined : "listitem"}
       aria-hidden={duplicate || undefined}
     >
-      {compact && <span className="client-sector-tag">{clientSectors.find((s) => s.id === client.sector)?.name}</span>}
       <div className="client-logo-image">
         <img
           src={client.src}
@@ -31,12 +30,10 @@ function ClientLogo({
           decoding="async"
         />
       </div>
-      <figcaption>
+      {!compact && <figcaption>
         {clientName(client)}
-        {!compact && (
-          <span>{clientSectors.find((s) => s.id === client.sector)?.name}</span>
-        )}
-      </figcaption>
+        <span>{clientSectors.find((s) => s.id === client.sector)?.name}</span>
+      </figcaption>}
     </figure>
   );
 }
@@ -76,19 +73,7 @@ function SectorFilters({
   );
 }
 export function ClientShowcase() {
-  const [sector, setSector] = useState("all");
-  const filtered = useMemo(
-    () => clients.filter((c) => sector === "all" || c.sector === sector),
-    [sector],
-  );
-  const rows =
-    sector === "all"
-      ? [
-          filtered.filter((_, i) => i % 2 === 0),
-          filtered.filter((_, i) => i % 2 === 1),
-        ]
-      : [filtered];
-  const selected = clientSectors.find((s) => s.id === sector);
+  const rows = [clients.filter((_, i) => i % 2 === 0), clients.filter((_, i) => i % 2 === 1)];
   return (
     <section
       className="client-showcase"
@@ -98,29 +83,16 @@ export function ClientShowcase() {
         <div>
           <p className="eyebrow">OUR CLIENT PORTFOLIO</p>
           <h2 id="client-showcase-title">
-            Powering businesses across
-            <br />
-            six sectors.
+            Powering businesses across six sectors.
           </h2>
         </div>
         <div>
           <p>
-            From banks and government organisations to pharma, hospitals,
-            education and corporate workplaces. Find your sector below.
+            Corporate, banking, government, pharma, hospitals and education.
           </p>
-          <Link prefetch={false} href="/our-clients/">
-            View the complete client portfolio
-          </Link>
         </div>
       </div>
-      <div className="wrap client-showcase-controls">
-        <SectorFilters selected={sector} onChange={setSector} />
-      </div>
-      <p className="wrap client-sector-description" aria-live="polite">
-        {selected?.description ||
-          "Explore the portfolio by sector, or browse all client organisations."}
-      </p>
-      <div className="client-marquee" key={sector}>
+      <div className="client-marquee">
         {rows.map((originalRow, index) => {
           const row = Array.from(
             { length: Math.max(1, Math.ceil(24 / originalRow.length)) },
@@ -135,7 +107,7 @@ export function ClientShowcase() {
                 <div
                   className="client-marquee-group"
                   role="list"
-                  aria-label={`${selected?.name || "Client"} logos, row ${index + 1}`}
+                  aria-label={`Client logos, row ${index + 1}`}
                 >
                   {row.map((client, i) => (
                     <ClientLogo
@@ -161,6 +133,7 @@ export function ClientShowcase() {
           );
         })}
       </div>
+      <div className="wrap client-showcase-footer"><Link prefetch={false} href="/our-clients/">Our clients</Link></div>
     </section>
   );
 }

@@ -11,7 +11,6 @@ import {
 import { SectionLabel, ProductGrid, Faq, CTA } from "@/components/site";
 import { homeFaqs, services, phone } from "@/lib/content";
 import { ClientShowcase } from "@/components/client-portfolio";
-import { WhatsAppLink } from "@/components/whatsapp-link";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
@@ -35,6 +34,16 @@ export default function Home() {
               <br />
               <span>Business on.</span>
             </h1>
+            <nav className="hero-equipment" aria-label="Explore our power equipment">
+              <Link prefetch={false} href="/catalogue/online-ups/">
+                <img src="/images/catalogue/5aa612c2e517bce4.webp" alt="Online UPS power backup unit" width="429" height="500" />
+                <span>Online UPS</span>
+              </Link>
+              <Link prefetch={false} href="/products/inverters/">
+                <img src="/images/catalogue/6165a31dda82acb9.webp" alt="Microtek inverter for power backup" width="500" height="287" />
+                <span>Inverters</span>
+              </Link>
+            </nav>
             <p>
               UPS, batteries, inverters and repairs in Ahmedabad. Tell us what
               you need to keep running. We’ll help you find the right next step.
@@ -43,7 +52,6 @@ export default function Home() {
               <a href={phone.href} className="button">
                 <Phone size={17} /> Call {phone.display}
               </a>
-              <WhatsAppLink label="Say hi on WhatsApp" greeting />
             </div>
             <p className="hero-reassurance">No technical brief needed. Just tell us what you need.</p>
             <Link prefetch={false} href="/products/" className="text-link hero-explore">Explore our solutions</Link>
@@ -135,7 +143,7 @@ export default function Home() {
               <p>
                 Not sure which service you need?
                 <br />
-                <strong>Start with a call or a hi on WhatsApp.</strong>
+                <strong>Tell us what has stopped working.</strong>
               </p>
             </div>
           </div>
@@ -240,7 +248,6 @@ export default function Home() {
               location to get started. The team will confirm service scope,
               availability and pricing for your requirement.
             </p>
-            <WhatsAppLink label="Start with a hi on WhatsApp" greeting />
           </div>
         </div>
       </section>

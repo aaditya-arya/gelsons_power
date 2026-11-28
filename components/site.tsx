@@ -220,9 +220,7 @@ export function ProductGrid() {
           Tell us what needs to keep running. Let’s work out the right next
           step.
         </p>
-        <Link prefetch={false} className="button dark" href="/contact/">
-          Let’s talk
-        </Link>
+        <WhatsAppLink label="WhatsApp us" message="Hi Gelsons Power, I need help choosing a UPS, inverter or battery." />
       </div>
     </div>
   );
@@ -258,10 +256,12 @@ export function CTA() {
             Tell us what you need to keep running, or what has stopped working.
             You can start with a call or a simple hi on WhatsApp.
           </p>
-          <a href={phone.href} className="button white">
-            <Phone size={18} /> Call {phone.display}
-          </a>
-          <WhatsAppLink label="Say hi on WhatsApp" greeting />
+          <div className="cta-actions">
+            <a href={phone.href} className="button white">
+              <Phone size={18} /> Call us
+            </a>
+            <WhatsAppLink label="Message on WhatsApp" message="Hi Gelsons Power, I need help choosing a UPS, inverter or battery." />
+          </div>
         </div>
       </div>
     </section>
