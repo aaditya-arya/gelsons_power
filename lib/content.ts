@@ -153,6 +153,7 @@ export const categories = [
 export const services = [
   {
     id: "ups-service",
+    href: "/product/online-ups-repairing-services/",
     title: "UPS servicing",
     text: "Keep your UPS in working order with servicing for existing equipment, across makes and capacities.",
     detail:
@@ -160,6 +161,7 @@ export const services = [
   },
   {
     id: "ups-repair",
+    href: "/catalogue/repairing-service/",
     title: "UPS repairs",
     text: "Discuss faults, alarms, shutdowns or reduced performance. Share the make, model and symptoms to help identify the next step.",
     detail:
@@ -167,6 +169,7 @@ export const services = [
   },
   {
     id: "amc",
+    href: "/catalogue/amc-service/",
     title: "Annual maintenance contracts",
     text: "Plan ongoing attention for your UPS system. Discuss maintenance scope, equipment condition and service requirements.",
     detail:
@@ -174,6 +177,7 @@ export const services = [
   },
   {
     id: "battery-replacement",
+    href: "/catalogue/ups-battery/",
     title: "Battery replacement",
     text: "Restore your backup plan with batteries matched to the system. Start with the existing battery rating and UPS model.",
     detail:
@@ -181,6 +185,7 @@ export const services = [
   },
   {
     id: "ups-rental",
+    href: "/catalogue/ups-rental-service/",
     title: "UPS rental & used UPS enquiries",
     text: "Discuss temporary backup requirements and used UPS equipment. Share your connected load, installation location and the period you need cover for.",
     detail:

@@ -14,6 +14,7 @@ import "./globals.css";
 import "./catalogue/catalogue.css";
 import "./refinements.css";
 import "./official-updates.css";
+import "./experience-polish.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,

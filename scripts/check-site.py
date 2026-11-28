@@ -48,8 +48,24 @@ def check_page(path):
  assert any(s.get('@type')=='LocalBusiness' and s.get('telephone')=='+918511127348' and s.get('email')=='gelsonspower.ahm@gmail.com' for s in p.schemas),(path,'Business contacts missing or stale')
  assert 'tel:+918511127348' in html and 'https://wa.me/918511127347' in html,(path,'Call/WhatsApp links missing')
  assert 'tel:+917942794168' not in html and '079 4279 4168' not in html,(path,'Legacy phone remains')
+ header=html.split('</header>',1)[0].split('<header',1)[-1]
+ assert '/our-clients/' not in header,(path,'Client link remains in header')
+ footer=html.split('<footer',1)[-1].split('</footer>',1)[0]
+ assert '/our-clients/' in footer,(path,'Client portfolio missing from footer')
+ assert 'View all products' in header,(path,'Catalogue shortcut missing from menu')
+ if path=='/':
+  assert 'client-motion-toggle' not in html,'Client pause control remains'
+  assert 'client-sector-tag' in html,'Moving client logos need visible sector labels'
+  for phrase in ['Since 2021.','Good power needs','Good questions.','Clearer decisions.']:
+   assert phrase not in html,('Old homepage copy remains',phrase)
+  assert 'Hi%20Gelsons%20Power' in html,'Friendly WhatsApp greeting missing'
+ if path=='/products/':
+  assert 'id="power-services"' in html and html.count('class="service-offer service-offer-link"')==5,'Products overview must include services'
  if path=='/services/':
-  assert html.count('class="service-offer"')==5,'Expected five distinct services'
+  assert html.count('class="service-offer service-offer-link"')==5,'Expected five linked service cards'
+  for target in ['/product/online-ups-repairing-services/','/catalogue/repairing-service/','/catalogue/amc-service/','/catalogue/ups-battery/','/catalogue/ups-rental-service/']:
+   assert target in p.links,('Service card destination missing',target)
+  assert 'What to discuss' not in html,'Service disclosures remain'
   assert 'Keep your power plan working.' not in html,'Old service introduction remains'
  if path=='/contact/':
   assert 'https://www.google.com/maps/embed?pb=' in html,'Official map missing'
@@ -103,7 +119,7 @@ except urllib.error.HTTPError as e:assert e.code==404,e.code
 REDIRECTS=json.loads((Path(__file__).resolve().parents[1]/'lib/legacy-redirects.json').read_text(encoding='utf-8'))
 for rule in REDIRECTS:
  with urllib.request.urlopen(BASE+rule['source'],timeout=60) as r:assert urlparse(r.url).path==rule['destination'],(rule,r.url)
-report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','confirmed call, WhatsApp and email contacts','five-service overview','official map','54 client logos and portfolio schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
+report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','confirmed call, WhatsApp and email contacts','linked service cards and combined solutions overview','header/footer navigation','sector labels and friendly WhatsApp links','official map','54 client logos and portfolio schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
 report_path=Path(__file__).resolve().parents[1]/'.sites-runtime/catalogue-verification.json'
 report_path.parent.mkdir(exist_ok=True)
 report_path.write_text(json.dumps(report,indent=2))

@@ -323,21 +323,6 @@ footer .whatsapp-link {
   border-color: #fff;
   color: #163a60;
 }
-.client-motion-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  min-height: 44px;
-  padding: 8px 12px;
-  color: #fff;
-  border: 1px solid #ffffff50;
-  border-radius: 24px;
-  font: 500 0.875rem var(--body);
-  background: transparent;
-  cursor: pointer;
-  flex-shrink: 0;
-}
 .client-sector-description {
   color: #c4d5e6;
   font-size: 0.875rem;
@@ -373,15 +358,6 @@ footer .whatsapp-link {
   gap: 13px;
   padding-right: 13px;
   flex-shrink: 0;
-}
-.client-showcase[data-paused="true"] .client-marquee-track,
-.client-showcase:has(:focus-visible) .client-marquee-track {
-  animation-play-state: paused;
-}
-@media (hover: hover) {
-  .client-showcase:hover .client-marquee-track {
-    animation-play-state: paused;
-  }
 }
 .client-logo-card {
   margin: 0;
@@ -798,9 +774,6 @@ footer .whatsapp-link {
     overflow-x: auto;
     mask-image: none;
     padding: 0 16px;
-  }
-  .client-motion-toggle {
-    display: none;
   }
   .service-offer,
   .client-logo-card,

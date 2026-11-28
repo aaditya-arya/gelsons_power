@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { Pause, Play } from "lucide-react";
+import { BriefcaseBusiness, Landmark, Building2, Pill, HeartPulse, GraduationCap, LayoutGrid } from "lucide-react";
 import { clients, clientSectors, clientName, type Client } from "@/lib/clients";
+const sectorIcons = [BriefcaseBusiness, Landmark, Building2, Pill, HeartPulse, GraduationCap];
 
 function ClientLogo({
   client,
@@ -19,6 +20,7 @@ function ClientLogo({
       role={duplicate ? undefined : "listitem"}
       aria-hidden={duplicate || undefined}
     >
+      {compact && <span className="client-sector-tag">{clientSectors.find((s) => s.id === client.sector)?.name}</span>}
       <div className="client-logo-image">
         <img
           src={client.src}
@@ -51,13 +53,16 @@ function SectorFilters({
       role="group"
       aria-label="Filter clients by sector"
     >
-      {[{ id: "all", name: "All sectors" }, ...clientSectors].map((sector) => (
+      {[{ id: "all", name: "All sectors" }, ...clientSectors].map((sector, i) => {
+        const Icon = i === 0 ? LayoutGrid : sectorIcons[i - 1];
+        return (
         <button
           type="button"
           key={sector.id}
           aria-pressed={selected === sector.id}
           onClick={() => onChange(sector.id)}
         >
+          <Icon size={21} strokeWidth={1.6} aria-hidden="true" />
           {sector.name}
           <span>
             {sector.id === "all"
@@ -65,13 +70,13 @@ function SectorFilters({
               : clients.filter((c) => c.sector === sector.id).length}
           </span>
         </button>
-      ))}
+        );
+      })}
     </div>
   );
 }
 export function ClientShowcase() {
   const [sector, setSector] = useState("all");
-  const [paused, setPaused] = useState(false);
   const filtered = useMemo(
     () => clients.filter((c) => sector === "all" || c.sector === sector),
     [sector],
@@ -88,21 +93,20 @@ export function ClientShowcase() {
     <section
       className="client-showcase"
       aria-labelledby="client-showcase-title"
-      data-paused={paused}
     >
       <div className="wrap client-showcase-heading">
         <div>
           <p className="eyebrow">OUR CLIENT PORTFOLIO</p>
           <h2 id="client-showcase-title">
-            Different industries.
+            Powering businesses across
             <br />
-            One need for dependable power.
+            six sectors.
           </h2>
         </div>
         <div>
           <p>
-            Corporate, banking, government, pharma, hospitals and education.
-            Explore the organisations in Gelsons Power's client portfolio.
+            From banks and government organisations to pharma, hospitals,
+            education and corporate workplaces. Find your sector below.
           </p>
           <Link prefetch={false} href="/our-clients/">
             View the complete client portfolio
@@ -111,20 +115,6 @@ export function ClientShowcase() {
       </div>
       <div className="wrap client-showcase-controls">
         <SectorFilters selected={sector} onChange={setSector} />
-        <button
-          className="client-motion-toggle"
-          type="button"
-          onClick={() => setPaused(!paused)}
-          aria-label={
-            paused
-              ? "Play client logo scrolling"
-              : "Pause client logo scrolling"
-          }
-          aria-pressed={paused}
-        >
-          {paused ? <Play size={15} /> : <Pause size={15} />}
-          <span>{paused ? "Play" : "Pause"}</span>
-        </button>
       </div>
       <p className="wrap client-sector-description" aria-live="polite">
         {selected?.description ||

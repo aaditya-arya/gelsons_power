@@ -32,15 +32,20 @@ export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
         <div className="mega-menu-head">
           <div>
             <span className="eyebrow">THE COMPLETE RANGE</span>
-            <h2>Find what powers your next step.</h2>
+            <h2>Find your power solution.</h2>
           </div>
           <SearchTrigger
             className="mega-search-btn"
             label="Search products"
+            rotating
             onAfterClick={() => {
               if (ref.current) ref.current.open = false;
             }}
           />
+          <Link prefetch={false} href="/catalogue/" className="button mega-view-all"
+            onClick={() => { if (ref.current) ref.current.open = false; }}>
+            View all products
+          </Link>
         </div>
         <div className="mega-groups">
           {groups.map((g) => (
@@ -63,8 +68,8 @@ export function ProductMenu({ groups }: { groups: MenuGroup[] }) {
           ))}
         </div>
         <div className="mega-menu-foot">
-          <Link prefetch={false} href="/products/">
-            Compare solution families
+          <Link prefetch={false} href="/products/" onClick={() => { if (ref.current) ref.current.open = false; }}>
+            Explore products & services
           </Link>
           <span>Equipment, batteries, power protection & service</span>
         </div>

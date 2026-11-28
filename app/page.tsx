@@ -11,6 +11,7 @@ import {
 import { SectionLabel, ProductGrid, Faq, CTA } from "@/components/site";
 import { homeFaqs, services, phone } from "@/lib/content";
 import { ClientShowcase } from "@/components/client-portfolio";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
@@ -35,29 +36,18 @@ export default function Home() {
               <span>Business on.</span>
             </h1>
             <p>
-              Power cuts shouldn’t call the shots.
-              <br />
-              Find the right UPS, batteries and power protection to keep your
-              essentials moving.
+              Need a UPS, a replacement battery or help with a power problem?
+              Talk to Gelsons Power in Ahmedabad. We’ll help you find the right
+              equipment or service for your home or business.
             </p>
             <div className="hero-actions">
-              <Link prefetch={false} href="/products/" className="button">
-                Explore our solutions
-              </Link>
-              <a href={phone.href} className="text-link">
-                <Phone size={17} /> Talk to our team
+              <a href={phone.href} className="button">
+                <Phone size={17} /> Call {phone.display}
               </a>
+              <WhatsAppLink label="Say hi on WhatsApp" greeting />
             </div>
-            <div className="hero-note">
-              <span className="note-icon">
-                <ShieldCheck size={21} />
-              </span>
-              <span>
-                From the right equipment
-                <br />
-                <strong>to the support that follows.</strong>
-              </span>
-            </div>
+            <p className="hero-reassurance">No technical brief needed. Just tell us what you need.</p>
+            <Link prefetch={false} href="/products/" className="text-link hero-explore">Explore our solutions</Link>
           </div>
           <div className="hero-visual">
             <div className="photo-label">
@@ -134,14 +124,10 @@ export default function Home() {
         <div className="wrap service-layout">
           <div>
             <SectionLabel>BEYOND THE EQUIPMENT</SectionLabel>
-            <h2>
-              Good power needs
-              <br />
-              good support.
-            </h2>
+            <h2>UPS repairs, maintenance & battery replacement.</h2>
             <p className="section-copy">
-              A system is only part of the story. Keep maintenance, repairs and
-              battery replacement in the plan.
+              UPS not working as expected? Battery backup getting shorter?
+              Tell us what’s happening. We’ll help you discuss the next step.
             </p>
             <Link prefetch={false} href="/services/" className="text-link">
               Explore our services
@@ -149,15 +135,15 @@ export default function Home() {
             <div className="service-mini">
               <Settings2 size={30} />
               <p>
-                Buying new or keeping it running.
+                Not sure which service you need?
                 <br />
-                <strong>Let’s talk through your next step.</strong>
+                <strong>Start with a call or a hi on WhatsApp.</strong>
               </p>
             </div>
           </div>
           <div className="service-rows">
             {services.map((s, i) => (
-              <Link prefetch={false} href={`/services/#${s.id}`} key={s.id}>
+              <Link prefetch={false} href={s.href} key={s.id}>
                 <span className="mono">0{i + 1}</span>
                 <div>
                   <h3>{s.title}</h3>
@@ -178,10 +164,6 @@ export default function Home() {
               height="700"
               loading="lazy"
             />
-            <div className="photo-corner">
-              <span>ROOTED IN AHMEDABAD</span>
-              <strong>Since 2021.</strong>
-            </div>
           </div>
           <div className="about-copy">
             <SectionLabel>MEET GELSONS</SectionLabel>
@@ -196,9 +178,9 @@ export default function Home() {
               Ahmedabad.
             </p>
             <p>
-              A useful conversation starts with your requirement. What needs to
-              stay running? For how long? What’s already installed? Those
-              details help shape the right enquiry.
+              Whether you’re choosing your first UPS or replacing an existing
+              system, you can talk to us in plain language. Tell us about your
+              equipment and we’ll work through the options with you.
             </p>
             <div className="about-points">
               <span>
@@ -234,13 +216,12 @@ export default function Home() {
               servo voltage stabilizers, inverters and isolation transformers,
               with individual pages for listed models and configurations.
             </p>
-            <h3>A better starting point for your requirement.</h3>
+            <h3>Not sure what size or type you need?</h3>
             <p>
-              For a new UPS, share the connected equipment, supply phase and the
-              backup time you need. For a replacement battery, keep the existing
-              model, voltage, capacity and quantity ready. If voltage
-              fluctuations are the concern, explain the supply conditions and
-              equipment rating so the requirement can be discussed in context.
+              Start with the equipment you want to keep running and how long
+              you need backup for. If you have a model number or a photo of your
+              existing battery, you can share it on WhatsApp. Don’t have those
+              details? Call us anyway and we’ll explain what would help.
             </p>
             <p>
               Compare the published specifications, then confirm the exact
@@ -257,14 +238,11 @@ export default function Home() {
               <Link prefetch={false} href="/services/">
                 UPS repair, maintenance and battery replacement enquiries
               </Link>
-              , or discuss a rental requirement. Keep the equipment make, model,
-              alarm details and site location ready. The team will confirm the
-              service scope, availability and commercial terms for your
-              requirement.
+              , or discuss a rental requirement. Tell us the problem and your
+              location to get started. The team will confirm service scope,
+              availability and pricing for your requirement.
             </p>
-            <Link prefetch={false} href="/contact/" className="button dark">
-              Discuss your power requirement
-            </Link>
+            <WhatsAppLink label="Start with a hi on WhatsApp" greeting />
           </div>
         </div>
       </section>
@@ -272,13 +250,9 @@ export default function Home() {
         <div className="wrap faq-layout">
           <div>
             <SectionLabel>A LITTLE CLARITY</SectionLabel>
-            <h2>
-              Good questions.
-              <br />
-              Clearer decisions.
-            </h2>
+            <h2>Questions before you call?</h2>
             <p className="section-copy">
-              Start here, or talk to us about your specific requirement.
+              These answers may help. You’re also welcome to call and ask us directly.
             </p>
             <Link prefetch={false} className="text-link" href="/resources/">
               Read our buying guides

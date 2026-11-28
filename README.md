@@ -53,11 +53,14 @@ Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this r
 - `app/page.tsx`: homepage.
 - `app/globals.css`: responsive styles and self-hosted fonts.
 - `app/refinements.css`: larger typography, responsive catalogue/sidebar, loading and motion.
+- `app/experience-polish.css`: transparent-to-white header, rotating search hints, sector tiles, linked service cards and white footer, including mobile layouts and reduced-motion support.
 - `components/catalogue-sidebar.tsx`: category navigation on desktop and phones.
 - `lib/catalogue-pagination.ts`: 12 listings per page and crawlable page URLs.
 - `app/site-map/page.tsx` and `app/sitemap.ts`: visitor directory and XML/image sitemap.
 - `lib/selection-advice.ts`: buying and service guidance for each solution group.
 - `components/site.tsx`: shared navigation, footer and sections.
+- `components/service-grid.tsx`: shared clickable service cards for the services and products/solutions pages; destinations are in `lib/content.ts`.
+- `components/scroll-header.tsx`: changes the header background after scrolling 30% of the viewport height; open navigation menus always use a white surface.
 - `components/requirement-builder.tsx`: local call brief tool. It does not submit an enquiry.
 - `public/images/`: existing company photos; provenance in `asset-sources.json`.
 - `next.config.ts`: static export configuration.

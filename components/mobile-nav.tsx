@@ -21,7 +21,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
       }
     }
     function resize() {
-      if (window.innerWidth > 800) setOpen(false);
+      if (window.innerWidth > 1150) setOpen(false);
     }
     document.addEventListener("pointerdown", close);
     document.addEventListener("keydown", escape);
@@ -65,6 +65,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
             <SearchTrigger
               className="mobile-drawer-search"
               label="Search products & catalogue"
+              rotating
               onAfterClick={() => setOpen(false)}
             />
             <details className="mobile-products">
@@ -75,6 +76,9 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
                 </span>
               </summary>
               <div className="mobile-products-body">
+                <Link prefetch={false} href="/catalogue/" className="mobile-view-all" onClick={() => setOpen(false)}>
+                  View all products
+                </Link>
                 {groups.map((g) => (
                   <details key={g.id}>
                     <summary>
@@ -104,14 +108,13 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
                   className="mobile-compare-link"
                   onClick={() => setOpen(false)}
                 >
-                  Compare solution families
+                  Explore products & services
                 </Link>
               </div>
             </details>
             {[
               ["Services", "/services/"],
               ["About us", "/about/"],
-              ["Our clients", "/our-clients/"],
               ["Resources", "/resources/"],
               ["Contact", "/contact/"],
             ].map(([label, url]) => (

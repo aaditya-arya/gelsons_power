@@ -2,10 +2,11 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { PageIntro, ProductGrid, CTA } from "@/components/site";
 import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
+import { ServiceGrid } from "@/components/service-grid";
 export const metadata: Metadata = {
-  title: "UPS, Batteries, Stabilizers & Inverters in Ahmedabad",
+  title: "Power Products, UPS Repair & Maintenance in Ahmedabad",
   description:
-    "Explore online UPS systems, SMF and tubular batteries, servo voltage stabilizers, inverters and isolation transformers from Gelsons Power Solutions.",
+    "Explore UPS systems, batteries, stabilizers and inverters, alongside UPS servicing, repairs, AMC, battery replacement and rental enquiries in Ahmedabad.",
   alternates: { canonical: "/products/" },
 };
 export default function Products() {
@@ -13,12 +14,23 @@ export default function Products() {
     <>
       <PageIntro
         label="Products"
-        title="UPS, batteries & power protection."
-        description="Explore backup power and protection by category. Start with your equipment, connected load and the problem you need to solve."
+        title="Power products & UPS services."
+        description="Find equipment for a new installation or support for the system you already use. Explore products, servicing, repairs, AMC, battery replacement and rentals."
       />
       <section className="section compact-top">
         <div className="wrap">
+          <nav className="solutions-shortcuts" aria-label="Explore solutions">
+            <a href="#power-products">Browse power products</a>
+            <a href="#power-services">Browse UPS services</a>
+            <Link prefetch={false} href="/catalogue/">View the complete catalogue</Link>
+          </nav>
+          <h2 id="power-products" className="solutions-subheading">UPS, batteries & power protection</h2>
           <ProductGrid />
+          <div className="solutions-services" id="power-services">
+            <h2 className="solutions-subheading">Service for the system you depend on</h2>
+            <p className="solutions-service-intro">Choose a service to see the details, or call us to talk through the problem.</p>
+            <ServiceGrid headingLevel={3} />
+          </div>
           <div className="catalogue-teaser">
             <div>
               <span className="eyebrow">THE FULL PICTURE</span>

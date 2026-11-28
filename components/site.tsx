@@ -5,6 +5,7 @@ import { WhatsAppLink } from "./whatsapp-link";
 import { MobileNav } from "./mobile-nav";
 import { ProductMenu } from "./product-menu";
 import { SearchTrigger } from "./search-trigger";
+import { ScrollHeader } from "./scroll-header";
 import { menuGroups } from "@/lib/catalogue";
 function BrandLogo({ footer = false }: { footer?: boolean }) {
   return (
@@ -29,7 +30,7 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
 }
 export function Header() {
   return (
-    <header className="header">
+    <ScrollHeader>
       <div className="wrap nav">
         <BrandLogo />
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -40,9 +41,6 @@ export function Header() {
           <Link prefetch={false} href="/about/">
             About us
           </Link>
-          <Link prefetch={false} href="/our-clients/">
-            Our clients
-          </Link>
           <Link prefetch={false} href="/resources/">
             Resources
           </Link>
@@ -51,14 +49,14 @@ export function Header() {
           </Link>
         </nav>
         <div className="header-actions">
-          <SearchTrigger className="header-search-btn" label="Search" />
+          <SearchTrigger className="header-search-btn" label="Search products" rotating />
           <a href={phone.href} className="button small nav-cta">
             <Phone size={16} /> {phone.display}
           </a>
         </div>
         <MobileNav groups={menuGroups} />
       </div>
-    </header>
+    </ScrollHeader>
   );
 }
 export function Footer() {
@@ -68,9 +66,9 @@ export function Footer() {
         <div className="footer-top">
           <BrandLogo footer />
           <p>
-            The right power solution starts
+            Need a UPS, a battery or a repair?
             <br />
-            with the right conversation.
+            Call us. We’re happy to help.
           </p>
           <a className="footer-phone" href={phone.href}>
             {phone.display}
@@ -249,22 +247,18 @@ export function CTA() {
     <section className="cta">
       <div className="wrap cta-inner">
         <div>
-          <SectionLabel>LET’S GET YOU POWERED</SectionLabel>
-          <h2>
-            Your next power solution
-            <br />
-            starts here.
-          </h2>
+          <SectionLabel>TALK TO GELSONS POWER</SectionLabel>
+          <h2>Need help choosing?<br />Just give us a call.</h2>
         </div>
         <div>
           <p>
-            A new system, a replacement battery or a service enquiry.
-            <br className="desktop-only" /> Tell us what you need. We’ll take it
-            from there.
+            Tell us what you need to keep running, or what has stopped working.
+            You can start with a call or a simple hi on WhatsApp.
           </p>
           <a href={phone.href} className="button white">
             <Phone size={18} /> Call {phone.display}
           </a>
+          <WhatsAppLink label="Say hi on WhatsApp" greeting />
         </div>
       </div>
     </section>
