@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { phone } from "@/lib/content";
 import { PageIntro } from "@/components/site";
 export const metadata: Metadata = {
   title: "Website Privacy",
@@ -11,7 +12,7 @@ export default function Privacy() {
     <>
       <PageIntro
         label="Privacy"
-        title="A straightforward browsing experience."
+        title="Privacy & external services."
         description="How this website handles your information."
       />
       <article className="article-body">
@@ -24,11 +25,13 @@ export default function Privacy() {
           </p>
         </section>
         <section>
-          <h2>Calls and maps</h2>
+          <h2>Calls, email, WhatsApp and maps</h2>
           <p>
-            Call links open your device’s dialler. Google Maps links open
-            Google’s service, which has its own privacy terms. Details you share
-            during a call are handled directly by the business.
+            Call links open your device’s dialler. WhatsApp links open WhatsApp,
+            and email links open your mail app. The embedded Google Map loads
+            Google's service. Google Maps links open Google’s service, which has
+            its own privacy terms. Details you share during a call are handled
+            directly by the business.
           </p>
         </section>
         <section>
@@ -43,7 +46,7 @@ export default function Privacy() {
           <h2>Questions</h2>
           <p>
             For questions about information shared with Gelsons Power Solutions,
-            call 079 4279 4168.
+            call <a href={phone.href}>{phone.display}</a>.
           </p>
         </section>
       </article>

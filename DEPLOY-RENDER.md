@@ -2,7 +2,7 @@
 
 Repository: https://github.com/aaditya-arya/gelsons_power
 
-This is a **Static Site**, with 190 pre-rendered HTML pages. It needs no database, running backend, or start command. Product updates require a Git push and rebuild.
+This is a **Static Site**, with 191 pre-rendered HTML pages. It needs no database, running backend, or start command. Product updates require a Git push and rebuild.
 
 ## 1. Deploy a new, separate website
 
@@ -19,7 +19,7 @@ Alternatively, use the Blueprint:
 5. Review the service: `runtime: static`, build command `npm ci --include=dev && npm run build`, publish directory `out`. No database should appear.
 6. Choose **Deploy Blueprint**. Wait for the static site's deploy status to become **Live**, then open the actual `onrender.com` URL shown by Render. Its hostname depends on availability; do not assume it in advance.
 
-Use a Blueprint so the 67 redirect rules are imported. **New > Static Site** also works, but its manual setup does not automatically import this repository's Blueprint routes.
+Use a Blueprint so the 73 redirect rules are imported. **New > Static Site** also works, but its manual setup does not automatically import this repository's Blueprint routes.
 
 | Setting | Value |
 | --- | --- |
@@ -43,7 +43,7 @@ The review site is publicly accessible but asks search engines not to index it. 
 - If deploying with the Blueprint, check `/profile.html` redirects to `/about/` and `/online-ups.html` to `/catalogue/online-ups/`. These aliases are not needed to browse the new website's own URLs.
 - Open `/sitemap.xml` and `/robots.txt`. Review robots must contain `Disallow: /`; rendered pages must contain `noindex`.
 - A made-up product URL must return HTTP 404. Do not add a catch-all `/* -> /index.html` rewrite: this site has a separate HTML file per page.
-- Confirm the business-owned phone number before launch. The current number, `079 4279 4168`, came from the previous IndiaMART-powered website and may be a routing number. Also confirm the address and flagged product specifications.
+- Calls use +91 85111 27348; WhatsApp uses +91 85111 27347, confirmed by the client on 28 November 2026. Email and the map come from the official .com contact page. Confirm flagged product specifications before launch.
 
 ## 3. Optionally connect a new custom domain later
 

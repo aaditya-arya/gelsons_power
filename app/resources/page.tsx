@@ -13,7 +13,7 @@ export default function Resources() {
     <>
       <PageIntro
         label="Resources"
-        title="A little knowledge. A better decision."
+        title="UPS & battery buying guides."
         description="Practical starting points for understanding your power requirements, preparing an enquiry and asking useful questions."
       />
       <section className="section compact-top">

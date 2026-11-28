@@ -222,3 +222,21 @@ services:
       - type: redirect
         source: /catalogue/three-phase-online-ups-systems/page/1/
         destination: /catalogue/three-phase-online-ups-systems/
+      - type: redirect
+        source: /about-us
+        destination: /about/
+      - type: redirect
+        source: /about-us/
+        destination: /about/
+      - type: redirect
+        source: /about-us.html
+        destination: /about/
+      - type: redirect
+        source: /services.html
+        destination: /services/
+      - type: redirect
+        source: /our-clients.html
+        destination: /our-clients/
+      - type: redirect
+        source: /contact.html
+        destination: /contact/

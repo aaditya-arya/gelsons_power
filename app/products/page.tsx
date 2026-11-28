@@ -13,7 +13,7 @@ export default function Products() {
     <>
       <PageIntro
         label="Products"
-        title="The right power. For your purpose."
+        title="UPS, batteries & power protection."
         description="Explore backup power and protection by category. Start with your equipment, connected load and the problem you need to solve."
       />
       <section className="section compact-top">

@@ -266,5 +266,29 @@
   {
     "source": "/catalogue/three-phase-online-ups-systems/page/1/",
     "destination": "/catalogue/three-phase-online-ups-systems/"
+  },
+  {
+    "source": "/about-us",
+    "destination": "/about/"
+  },
+  {
+    "source": "/about-us/",
+    "destination": "/about/"
+  },
+  {
+    "source": "/about-us.html",
+    "destination": "/about/"
+  },
+  {
+    "source": "/services.html",
+    "destination": "/services/"
+  },
+  {
+    "source": "/our-clients.html",
+    "destination": "/our-clients/"
+  },
+  {
+    "source": "/contact.html",
+    "destination": "/contact/"
   }
 ]

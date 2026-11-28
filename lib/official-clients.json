@@ -1,0 +1,576 @@
+{
+  "sectors": [
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "description": "Businesses, technology companies, industry and commercial facilities."
+    },
+    {
+      "id": "banking",
+      "name": "Banking",
+      "description": "Banks and financial institutions from the published client portfolio."
+    },
+    {
+      "id": "government",
+      "name": "Government",
+      "description": "Public-sector organisations, utilities, research and infrastructure."
+    },
+    {
+      "id": "pharma",
+      "name": "Pharma",
+      "description": "Pharmaceutical companies and healthcare manufacturing."
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "description": "Hospitals and healthcare organisations."
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Universities and educational institutions."
+    }
+  ],
+  "clients": [
+    {
+      "id": "1",
+      "name": "Future Group",
+      "sector": "corporate",
+      "src": "/images/clients/future-group.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-1.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-1.jpg",
+      "width": 225,
+      "height": 225
+    },
+    {
+      "id": "2",
+      "name": "HCL",
+      "sector": "corporate",
+      "src": "/images/clients/hcl.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-2.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-2.jpg",
+      "width": 290,
+      "height": 174
+    },
+    {
+      "id": "3",
+      "name": "HP",
+      "sector": "corporate",
+      "src": "/images/clients/hp.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-3.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-3.jpg",
+      "width": 282,
+      "height": 178
+    },
+    {
+      "id": "4",
+      "name": "Ingram Micro",
+      "sector": "corporate",
+      "src": "/images/clients/ingram-micro.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-4.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-4.jpg",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "id": "5",
+      "name": "Jaypee Group",
+      "sector": "corporate",
+      "src": "/images/clients/jaypee-group.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-5.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-5.jpg",
+      "width": 230,
+      "height": 219
+    },
+    {
+      "id": "6",
+      "name": "Kumarji",
+      "sector": "corporate",
+      "src": "/images/clients/kumarji.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-6.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-6.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "7",
+      "name": "Meghmani Industries",
+      "sector": "corporate",
+      "src": "/images/clients/meghmani-industries.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-7.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-7.jpg",
+      "width": 156,
+      "height": 124
+    },
+    {
+      "id": "8",
+      "name": "Nirma",
+      "sector": "corporate",
+      "src": "/images/clients/nirma.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-8.jpg",
+      "assetSource": "https://nirma.co.in/wp-content/uploads/2025/07/Nirma_Logo.png",
+      "width": 250,
+      "height": 132
+    },
+    {
+      "id": "9",
+      "name": "Raajratna",
+      "sector": "corporate",
+      "src": "/images/clients/raajratna.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-9.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-9.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "10",
+      "name": "Metropolis",
+      "sector": "corporate",
+      "src": "/images/clients/metropolis.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-10.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-10.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "11",
+      "name": "Tata Consultancy Services",
+      "sector": "corporate",
+      "src": "/images/clients/tata-consultancy-services.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-11.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-11.jpg",
+      "width": 330,
+      "height": 153
+    },
+    {
+      "id": "12",
+      "name": "Torrent Power",
+      "sector": "corporate",
+      "src": "/images/clients/torrent-power.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-12.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-12.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "13",
+      "name": "Indian Air Force",
+      "sector": "government",
+      "src": "/images/clients/indian-air-force.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-13.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-13.jpg",
+      "width": 245,
+      "height": 206
+    },
+    {
+      "id": "14",
+      "name": "ONGC",
+      "sector": "government",
+      "src": "/images/clients/ongc.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-14.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-14.jpg",
+      "width": 225,
+      "height": 224
+    },
+    {
+      "id": "15",
+      "name": "Bharat Electronics",
+      "sector": "government",
+      "src": "/images/clients/bharat-electronics.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-15.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-15.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "16",
+      "name": "BSNL",
+      "sector": "government",
+      "src": "/images/clients/bsnl.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-16.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-16.jpg",
+      "width": 232,
+      "height": 217
+    },
+    {
+      "id": "17",
+      "name": "Bhabha Atomic Research Centre",
+      "sector": "government",
+      "src": "/images/clients/bhabha-atomic-research-centre.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-17.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-17.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "18",
+      "name": "Gujarat Energy Transmission Corporation",
+      "sector": "government",
+      "src": "/images/clients/gujarat-energy-transmission-corporation.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-18.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-18.png",
+      "width": 318,
+      "height": 300
+    },
+    {
+      "id": "19",
+      "name": "Gujarat Law Society",
+      "sector": "education",
+      "src": "/images/clients/gujarat-law-society.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-19.png",
+      "assetSource": "https://www.gujaratlawsociety.org/assets/images/logo-1.png",
+      "width": 300,
+      "height": 170
+    },
+    {
+      "id": "20",
+      "name": "ISRO",
+      "sector": "government",
+      "src": "/images/clients/isro.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-20.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-20.jpg",
+      "width": 367,
+      "height": 300
+    },
+    {
+      "id": "21",
+      "name": "Pandit Deendayal Petroleum University",
+      "sector": "education",
+      "src": "/images/clients/pandit-deendayal-petroleum-university.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-21.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-21.jpeg",
+      "width": 493,
+      "height": 140
+    },
+    {
+      "id": "22",
+      "name": "Physical Research Laboratory",
+      "sector": "government",
+      "src": "/images/clients/physical-research-laboratory.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-22.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-22.jpg",
+      "width": 383,
+      "height": 109
+    },
+    {
+      "id": "23",
+      "name": "Western Railway",
+      "sector": "government",
+      "src": "/images/clients/western-railway.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-23.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-23.jpg",
+      "width": 200,
+      "height": 221
+    },
+    {
+      "id": "24",
+      "name": "Canara Bank",
+      "sector": "banking",
+      "src": "/images/clients/canara-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-24.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-24.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "25",
+      "name": "Bank of Baroda",
+      "sector": "banking",
+      "src": "/images/clients/bank-of-baroda.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-25.gif",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-25.gif",
+      "width": 400,
+      "height": 127
+    },
+    {
+      "id": "26",
+      "name": "UCO Bank",
+      "sector": "banking",
+      "src": "/images/clients/uco-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-26.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-26.jpg",
+      "width": 500,
+      "height": 138
+    },
+    {
+      "id": "27",
+      "name": "Dena Bank",
+      "sector": "banking",
+      "src": "/images/clients/dena-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-27.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-27.jpg",
+      "width": 200,
+      "height": 120
+    },
+    {
+      "id": "28",
+      "name": "HDFC Bank",
+      "sector": "banking",
+      "src": "/images/clients/hdfc-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-28.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-28.jpg",
+      "width": 184,
+      "height": 184
+    },
+    {
+      "id": "29",
+      "name": "State Bank of India",
+      "sector": "banking",
+      "src": "/images/clients/state-bank-of-india.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-29.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-29.jpg",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "id": "30",
+      "name": "Union Bank of India",
+      "sector": "banking",
+      "src": "/images/clients/union-bank-of-india.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-30.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-30.jpg",
+      "width": 292,
+      "height": 116
+    },
+    {
+      "id": "31",
+      "name": "Andhra Bank",
+      "sector": "banking",
+      "src": "/images/clients/andhra-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-31.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-31.jpg",
+      "width": 500,
+      "height": 236
+    },
+    {
+      "id": "32",
+      "name": "Axis Bank",
+      "sector": "banking",
+      "src": "/images/clients/axis-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-32.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-32.jpg",
+      "width": 482,
+      "height": 300
+    },
+    {
+      "id": "33",
+      "name": "Baroda Gujarat Gramin Bank",
+      "sector": "banking",
+      "src": "/images/clients/baroda-gujarat-gramin-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-33.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-33.png",
+      "width": 233,
+      "height": 236
+    },
+    {
+      "id": "34",
+      "name": "Dena Gujarat Gramin Bank",
+      "sector": "banking",
+      "src": "/images/clients/dena-gujarat-gramin-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-34.gif",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-34.gif",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "id": "35",
+      "name": null,
+      "sector": "banking",
+      "src": "/images/clients/banking-portfolio-35.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-35.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-35.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "36",
+      "name": null,
+      "sector": "banking",
+      "src": "/images/clients/banking-portfolio-36.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-36.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-36.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "37",
+      "name": "The Mehsana Urban Co-operative Bank",
+      "sector": "banking",
+      "src": "/images/clients/the-mehsana-urban-co-operative-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-37.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-37.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "38",
+      "name": "Punjab National Bank",
+      "sector": "banking",
+      "src": "/images/clients/punjab-national-bank.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-38.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-38.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "39",
+      "name": "State Bank of Bikaner & Jaipur",
+      "sector": "banking",
+      "src": "/images/clients/state-bank-of-bikaner-jaipur.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-39.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-39.jpg",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "40",
+      "name": "Cadila Pharmaceuticals",
+      "sector": "pharma",
+      "src": "/images/clients/cadila-pharmaceuticals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-40.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-40.png",
+      "width": 250,
+      "height": 131
+    },
+    {
+      "id": "41",
+      "name": "Intas Pharmaceuticals",
+      "sector": "pharma",
+      "src": "/images/clients/intas-pharmaceuticals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-41.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-41.jpg",
+      "width": 250,
+      "height": 104
+    },
+    {
+      "id": "42",
+      "name": "Torrent Pharmaceuticals",
+      "sector": "pharma",
+      "src": "/images/clients/torrent-pharmaceuticals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-42.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-42.jpg",
+      "width": 270,
+      "height": 190
+    },
+    {
+      "id": "43",
+      "name": "Marck",
+      "sector": "pharma",
+      "src": "/images/clients/marck.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-43.gif",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-43.gif",
+      "width": 169,
+      "height": 100
+    },
+    {
+      "id": "44",
+      "name": "Zydus Cadila",
+      "sector": "pharma",
+      "src": "/images/clients/zydus-cadila.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-44.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-44.png",
+      "width": 240,
+      "height": 160
+    },
+    {
+      "id": "45",
+      "name": "Apollo Hospitals",
+      "sector": "hospitals",
+      "src": "/images/clients/apollo-hospitals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-45.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-45.png",
+      "width": 220,
+      "height": 235
+    },
+    {
+      "id": "46",
+      "name": "Shalby Hospitals",
+      "sector": "hospitals",
+      "src": "/images/clients/shalby-hospitals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-46.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-46.jpg",
+      "width": 204,
+      "height": 204
+    },
+    {
+      "id": "47",
+      "name": "Sterling Hospitals",
+      "sector": "hospitals",
+      "src": "/images/clients/sterling-hospitals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-47.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-47.jpg",
+      "width": 300,
+      "height": 200
+    },
+    {
+      "id": "48",
+      "name": "CIMS Hospital",
+      "sector": "hospitals",
+      "src": "/images/clients/cims-hospital.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-48.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-48.jpg",
+      "width": 250,
+      "height": 125
+    },
+    {
+      "id": "49",
+      "name": "Rajasthan Hospitals",
+      "sector": "hospitals",
+      "src": "/images/clients/rajasthan-hospitals.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-49.gif",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-49.gif",
+      "width": 280,
+      "height": 86
+    },
+    {
+      "id": "50",
+      "name": "Nirma University",
+      "sector": "education",
+      "src": "/images/clients/nirma-university.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-50.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-50.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "51",
+      "name": "Ganpat University",
+      "sector": "education",
+      "src": "/images/clients/ganpat-university.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-51.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-51.jpg",
+      "width": 250,
+      "height": 202
+    },
+    {
+      "id": "52",
+      "name": "Gujarat University",
+      "sector": "education",
+      "src": "/images/clients/gujarat-university.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-52.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-52.jpg",
+      "width": 300,
+      "height": 225
+    },
+    {
+      "id": "53",
+      "name": null,
+      "sector": "education",
+      "src": "/images/clients/education-portfolio-53.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-53.png",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-53.png",
+      "width": 354,
+      "height": 165
+    },
+    {
+      "id": "54",
+      "name": "Saurashtra University",
+      "sector": "education",
+      "src": "/images/clients/saurashtra-university.webp",
+      "source": "https://gelsonspower.com/assets/img/clients/client-54.jpg",
+      "assetSource": "https://gelsonspower.com/assets/img/clients/client-54.jpg",
+      "width": 225,
+      "height": 225
+    }
+  ]
+}

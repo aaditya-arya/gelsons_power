@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 BASE=sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:5173'
-PATHS=['/','/products/','/about/','/services/','/contact/','/resources/','/privacy/','/site-map/']
+PATHS=['/','/products/','/about/','/services/','/contact/','/resources/','/privacy/','/site-map/','/our-clients/']
 PATHS += ['/products/'+x+'/' for x in ['online-ups','ups-inverter-batteries','servo-voltage-stabilizers','inverters','isolation-transformers']]
 PATHS += ['/resources/'+x+'/' for x in ['choosing-a-ups','battery-replacement-checklist','ups-vs-voltage-stabilizer']]
 CATALOGUE=json.loads((Path(__file__).resolve().parents[1]/'lib/catalogue.json').read_text(encoding='utf-8'))
@@ -45,7 +45,18 @@ def check_page(path):
  assert p.title and p.description,(path,'Missing title or description')
  assert urlparse(p.canonical).path==urlparse(path).path and urlparse(p.canonical).query==urlparse(path).query,(path,'Canonical',p.canonical)
  assert ('noindex' not in p.robots if INDEXING_ENABLED else 'noindex' in p.robots),(path,'Unexpected indexing directive',p.robots)
- assert any(s.get('@type')=='LocalBusiness' for s in p.schemas),(path,'Missing business schema')
+ assert any(s.get('@type')=='LocalBusiness' and s.get('telephone')=='+918511127348' and s.get('email')=='gelsonspower.ahm@gmail.com' for s in p.schemas),(path,'Business contacts missing or stale')
+ assert 'tel:+918511127348' in html and 'https://wa.me/918511127347' in html,(path,'Call/WhatsApp links missing')
+ assert 'tel:+917942794168' not in html and '079 4279 4168' not in html,(path,'Legacy phone remains')
+ if path=='/services/':
+  assert html.count('class="service-offer"')==5,'Expected five distinct services'
+  assert 'Keep your power plan working.' not in html,'Old service introduction remains'
+ if path=='/contact/':
+  assert 'https://www.google.com/maps/embed?pb=' in html,'Official map missing'
+  assert 'mailto:gelsonspower.ahm@gmail.com' in html,'Official email missing'
+ if path=='/our-clients/':
+  assert len({a for a in p.assets if a.startswith('/images/clients/')})==54,'Client portfolio image coverage mismatch'
+  assert any(s.get('@type')=='CollectionPage' and s.get('mainEntity',{}).get('numberOfItems')==51 for s in p.schemas),'Client schema mismatch'
  if path.startswith('/product/'):
   item=next(i for i in CATALOGUE['products'] if '/product/'+i['slug']+'/'==path)
   expected='Service' if item['kind']=='service' else 'Product'
@@ -92,7 +103,7 @@ except urllib.error.HTTPError as e:assert e.code==404,e.code
 REDIRECTS=json.loads((Path(__file__).resolve().parents[1]/'lib/legacy-redirects.json').read_text(encoding='utf-8'))
 for rule in REDIRECTS:
  with urllib.request.urlopen(BASE+rule['source'],timeout=60) as r:assert urlparse(r.url).path==rule['destination'],(rule,r.url)
-report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
+report={'pages':len(pages),'images':len(assets),'categories':len(CATALOGUE['categories']),'listings':len(CATALOGUE['products']),'checks':['unique metadata','canonical URLs','one H1','LocalBusiness, Product/Service, CollectionPage and breadcrumb schema','confirmed call, WhatsApp and email contacts','five-service overview','official map','54 client logos and portfolio schema','internal links','images','XML/image and HTML sitemaps','crawlable pagination','production robots' if INDEXING_ENABLED else 'preview robots','404',str(len(REDIRECTS))+' redirects']}
 report_path=Path(__file__).resolve().parents[1]/'.sites-runtime/catalogue-verification.json'
 report_path.parent.mkdir(exist_ok=True)
 report_path.write_text(json.dumps(report,indent=2))

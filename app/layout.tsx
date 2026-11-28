@@ -2,10 +2,18 @@ import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { NavigationFeedback } from "@/components/navigation-feedback";
 import { Header, Footer } from "@/components/site";
-import { SITE_URL, INDEXING_ENABLED } from "@/lib/content";
+import {
+  SITE_URL,
+  INDEXING_ENABLED,
+  phone,
+  email,
+  mapUrl,
+} from "@/lib/content";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 import "./globals.css";
 import "./catalogue/catalogue.css";
 import "./refinements.css";
+import "./official-updates.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -54,7 +62,9 @@ export default function RootLayout({
     "@id": `${SITE_URL}/#business`,
     name: "Gelsons Power Solutions",
     url: SITE_URL,
-    telephone: "+91-7942794168",
+    telephone: phone.e164,
+    email,
+    hasMap: mapUrl,
     foundingDate: "2021",
     image: `${SITE_URL}/images/facility.jpg`,
     logo: {
@@ -90,6 +100,7 @@ export default function RootLayout({
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <WhatsAppLink floating />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

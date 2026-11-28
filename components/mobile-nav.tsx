@@ -69,14 +69,19 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
             />
             <details className="mobile-products">
               <summary>
-                Products <span className="disclosure-plus" aria-hidden="true">+</span>
+                Products{" "}
+                <span className="disclosure-plus" aria-hidden="true">
+                  +
+                </span>
               </summary>
               <div className="mobile-products-body">
                 {groups.map((g) => (
                   <details key={g.id}>
                     <summary>
                       {g.name}
-                      <span className="disclosure-plus" aria-hidden="true">+</span>
+                      <span className="disclosure-plus" aria-hidden="true">
+                        +
+                      </span>
                     </summary>
                     <div className="mobile-sub-links">
                       {g.categories.map((c) => (
@@ -106,6 +111,7 @@ export function MobileNav({ groups }: { groups: MenuGroup[] }) {
             {[
               ["Services", "/services/"],
               ["About us", "/about/"],
+              ["Our clients", "/our-clients/"],
               ["Resources", "/resources/"],
               ["Contact", "/contact/"],
             ].map(([label, url]) => (

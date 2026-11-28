@@ -4,11 +4,22 @@ export const SITE_URL = (
   "https://gelsons-power-solutions-redesign.aksharconsultancy13.chatgpt.site"
 ).replace(/\/$/, "");
 export const INDEXING_ENABLED = process.env.INDEXING_ENABLED === "true";
-export const phone = { display: "079 4279 4168", href: "tel:+917942794168" };
+export const phone = {
+  display: "+91 85111 27348",
+  href: "tel:+918511127348",
+  e164: "+918511127348",
+};
+export const whatsapp = {
+  display: "+91 85111 27347",
+  href: "https://wa.me/918511127347",
+};
+export const email = "gelsonspower.ahm@gmail.com";
 export const address =
   "Shed No. 56, Gopal Charan Industrial Globe, near Kathwada G.I.D.C. Road No. 5, Kathwada, Ahmedabad, Gujarat 382430";
 export const mapUrl =
   "https://www.google.com/maps/search/?api=1&query=Gelsons+Power+Solutions+Gopal+Charan+Industrial+Globe+Kathwada+Ahmedabad";
+export const mapEmbedUrl =
+  "https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d29377.769223994932!2d72.6916875403921!3d23.015650786851452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s56%2C%20Gopal%20charan%20industrial%20Globe%2C%20Road%20no.5%2C%20Kathwada%20GIDC%2C%20Kathwada%2C%20Ahmedabad-382430!5e0!3m2!1sen!2sin!4v1671457131342!5m2!1sen!2sin";
 export const categories = [
   {
     slug: "online-ups",
@@ -141,15 +152,15 @@ export const categories = [
 ];
 export const services = [
   {
-    id: "ups-rental",
-    title: "UPS rental & used UPS enquiries",
-    text: "Discuss temporary backup requirements and used UPS equipment. Share your connected load, installation location and the period you need cover for.",
+    id: "ups-service",
+    title: "UPS servicing",
+    text: "Keep your UPS in working order with servicing for existing equipment, across makes and capacities.",
     detail:
-      "Confirm the available equipment, battery configuration, rental period, installation arrangements and charges by phone. The existing range includes used online UPS listings; availability and terms depend on the requirement.",
+      "Discuss inspection, preventive maintenance and battery condition checks. Share your UPS make, capacity and site location so the team can confirm the suitable service scope.",
   },
   {
     id: "ups-repair",
-    title: "UPS servicing & repairs",
+    title: "UPS repairs",
     text: "Discuss faults, alarms, shutdowns or reduced performance. Share the make, model and symptoms to help identify the next step.",
     detail:
       "Before calling, note the fault code, when the issue occurs, the connected load and any recent changes. Avoid opening live equipment or bypassing protective devices.",
@@ -168,6 +179,13 @@ export const services = [
     detail:
       "A shorter runtime may relate to battery condition, load or charging. Share the battery age, voltage, Ah rating and quantity so replacement options can be discussed.",
   },
+  {
+    id: "ups-rental",
+    title: "UPS rental & used UPS enquiries",
+    text: "Discuss temporary backup requirements and used UPS equipment. Share your connected load, installation location and the period you need cover for.",
+    detail:
+      "Confirm the available equipment, battery configuration, rental period, installation arrangements and charges by phone. The existing range includes used online UPS listings; availability and terms depend on the requirement.",
+  },
 ];
 export const homeFaqs = [
   {
@@ -184,7 +202,7 @@ export const homeFaqs = [
   },
   {
     q: "How do I request a quotation?",
-    a: "Call 079 4279 4168 with the product category, connected load, backup duration and location. If replacing equipment, keep the existing model and rating available. Pricing and availability are confirmed by phone.",
+    a: "Call +91 85111 27348 with the product category, connected load, backup duration and location. If replacing equipment, keep the existing model and rating available. Pricing and availability are confirmed by phone.",
   },
 ];
 export const guides = [

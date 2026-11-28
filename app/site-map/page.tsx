@@ -18,7 +18,7 @@ export default function SiteMap() {
     <>
       <PageIntro
         label="Sitemap"
-        title="Everything, easy to find."
+        title="Website sitemap."
         description="Browse the complete website: power solutions, product specifications, services and practical buying guides. Every product and service listing is linked below."
       />
       <section className="section compact-top">
@@ -31,6 +31,7 @@ export default function SiteMap() {
                 ["Product catalogue", "/catalogue/"],
                 ["Services & maintenance", "/services/"],
                 ["About Gelsons", "/about/"],
+                ["Our clients", "/our-clients/"],
                 ["Contact & enquiries", "/contact/"],
                 ["Resources", "/resources/"],
                 ["Privacy", "/privacy/"],

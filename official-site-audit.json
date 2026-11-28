@@ -1,0 +1,57 @@
+{
+  "checked": "2026-11-28",
+  "officialWebsite": "https://gelsonspower.com/",
+  "catalogueSource": "https://www.gelsonspower.in/",
+  "contacts": {
+    "call": "+918511127348",
+    "whatsapp": "+918511127347",
+    "email": "gelsonspower.ahm@gmail.com",
+    "confirmedByClient": "Use 85111 27348 for calls; 85111 27347 for WhatsApp",
+    "sourceConflict": "Official header and WhatsApp use 27347; official contact box uses 27348. Client explicitly selected separate numbers."
+  },
+  "mapSource": "https://gelsonspower.com/contact",
+  "clientPortfolioSource": "https://gelsonspower.com/our-clients",
+  "sourceSlots": 54,
+  "availableLogos": 54,
+  "missingSourceImages": [],
+  "namesNeedingConfirmation": [
+    {
+      "sourceId": 35,
+      "source": "https://gelsonspower.com/assets/img/clients/client-35.png",
+      "handling": "Logo retained under its sector; no organisation name invented and no named Organization schema emitted."
+    },
+    {
+      "sourceId": 36,
+      "source": "https://gelsonspower.com/assets/img/clients/client-36.png",
+      "handling": "Logo retained under its sector; no organisation name invented and no named Organization schema emitted."
+    },
+    {
+      "sourceId": 53,
+      "source": "https://gelsonspower.com/assets/img/clients/client-53.png",
+      "handling": "Logo retained under its sector; no organisation name invented and no named Organization schema emitted."
+    }
+  ],
+  "sectorCorrections": {
+    "19": "Gujarat Law Society moved from the source government filter into Education.",
+    "41": "Intas moved from the stray filter-web class into Pharma.",
+    "21": "Pandit Deendayal Petroleum University moved from the source government filter into Education."
+  },
+  "improvedAssets": [
+    "Nirma: current logo from nirma.co.in",
+    "Gujarat Law Society: current logo from gujaratlawsociety.org"
+  ],
+  "copyNotImported": [
+    "Unrelated Power Connect Systems text and the conflicting 2013 founding year",
+    "Template labels App, Web and Card",
+    "Duplicate service cards",
+    "The contact enquiry form",
+    "Unsupported response-time and service guarantees"
+  ],
+  "recoveredSourceImages": [
+    {
+      "brokenUrl": "https://gelsonspower.com/assets/img/clients/client-21.jpg",
+      "recoveredUrl": "https://gelsonspower.com/assets/img/clients/client-21.jpeg",
+      "name": "Pandit Deendayal Petroleum University"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ npm run build
 npm run preview
 ```
 
-The build creates `out/` with 190 canonical HTML pages, sitemap.xml, robots.txt, fonts and images. The preview serves those actual files at `http://127.0.0.1:5181/`, including the Render redirects. It does not start a framework server.
+The build creates `out/` with 191 canonical HTML pages, sitemap.xml, robots.txt, fonts and images. The preview serves those actual files at `http://127.0.0.1:5181/`, including the Render redirects. It does not start a framework server.
 
 Run these checks in a second terminal while the preview is running:
 
@@ -61,11 +61,15 @@ Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this r
 - `components/requirement-builder.tsx`: local call brief tool. It does not submit an enquiry.
 - `public/images/`: existing company photos; provenance in `asset-sources.json`.
 - `next.config.ts`: static export configuration.
-- `render.yaml` and `lib/legacy-redirects.json`: Render deployment and 67 matching permanent redirects.
+- `render.yaml` and `lib/legacy-redirects.json`: Render deployment and 73 matching permanent redirects.
 - `scripts/serve-static.mjs`: local verification server for the exported files.
 - `.openai/hosting.json`, `vite.config.ts` and `worker/`: retained configuration from the earlier private Sites preview; the Render build does not use them.
 
-Read [SEO-LAUNCH.md](SEO-LAUNCH.md) before the domain switch. Review builds have indexing disabled by default. No change has been made to the existing website or DNS. No email, WhatsApp integration or callback service is configured.
+Read [SEO-LAUNCH.md](SEO-LAUNCH.md) before the domain switch. Review builds have indexing disabled by default. No change has been made to the existing website or DNS. Direct email, a WhatsApp link and the official location map are included. No contact form submission or callback service is configured.
+
+## Official company information
+
+The official company site is https://gelsonspower.com/; the .in site is the IndiaMART catalogue source. Calls use +91 85111 27348 and WhatsApp uses +91 85111 27347, confirmed by the client on 28 November 2026. The email and original map embed come from the official contact page. Client logo provenance is in asset-sources.json; official-site-audit.json records unreadable names and the recovered source image. The 54-logo portfolio is available at /our-clients/ and on the homepage.
 
 ## Refreshing source data
 

@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Phone, MapPin } from "lucide-react";
-import { PageIntro, SectionLabel } from "@/components/site";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { PageIntro } from "@/components/site";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 import { RequirementBuilder } from "@/components/requirement-builder";
 import { catalogueProducts, catalogueCategories } from "@/lib/catalogue";
-import { phone, address, mapUrl } from "@/lib/content";
+import { phone, email, address, mapUrl, mapEmbedUrl } from "@/lib/content";
+
 export const metadata: Metadata = {
-  title: "Contact Gelsons Power Solutions in Ahmedabad",
+  title: "Contact Gelsons Power Solutions | Kathwada, Ahmedabad",
   description:
-    "Call 079 4279 4168 for UPS, battery, stabilizer and service enquiries. Find Gelsons Power Solutions in Kathwada, Ahmedabad.",
+    "Call +91 85111 27348, WhatsApp +91 85111 27347 or email gelsonspower.ahm@gmail.com. Find Gelsons Power Solutions at Gopal Charan Industrial Globe, Kathwada, Ahmedabad.",
   alternates: { canonical: "/contact/" },
 };
 export default function Contact() {
@@ -15,57 +17,105 @@ export default function Contact() {
     <>
       <PageIntro
         label="Contact"
-        title="Let’s talk power."
-        description="A new system, a replacement battery or equipment that needs attention. Start with a direct conversation."
+        title="Contact Gelsons Power Solutions."
+        description="Talk to us about UPS systems, batteries, power protection or service. Find our team in Kathwada, Ahmedabad."
       />
-      <section className="section compact-top">
-        <div className="wrap contact-layout">
-          <div>
-            <div className="call-panel">
-              <span className="round-icon">
-                <Phone size={24} />
+      <section className="contact-direct-section">
+        <div className="wrap contact-direct-grid">
+          <div className="contact-direct-card">
+            <div className="contact-detail">
+              <span className="contact-detail-icon">
+                <Phone size={22} />
               </span>
-              <SectionLabel>CALL GELSONS</SectionLabel>
-              <h2>
-                Real questions.
-                <br />A direct conversation.
-              </h2>
-              <p>
-                Speak with our team about your product or service requirement.
-              </p>
-              <a className="contact-number" href={phone.href}>
-                {phone.display}
-              </a>
-              <p className="fineprint">
-                Tap to call on your phone, or dial the number above.
-              </p>
+              <div>
+                <h2>Call our team</h2>
+                <a className="contact-primary-number" href={phone.href}>
+                  {phone.display}
+                </a>
+                <p>Product, service and quotation enquiries.</p>
+              </div>
             </div>
-            <div className="address-panel">
-              <MapPin size={24} />
-              <h3>Find us in Ahmedabad.</h3>
-              <p>{address}</p>
-              <a
-                className="text-link"
-                href={mapUrl}
-                target="_blank"
-                rel="noreferrer"
+            <div className="contact-detail">
+              <span
+                className="contact-detail-icon contact-whatsapp-icon"
+                aria-hidden="true"
               >
-                Open in Google Maps
-              </a>
-              <p className="fineprint">Please call to confirm a visit.</p>
+                <Phone size={22} />
+              </span>
+              <div>
+                <h2>Message on WhatsApp</h2>
+                <WhatsAppLink />
+                <p>Share your equipment details or requirement.</p>
+              </div>
+            </div>
+            <div className="contact-detail">
+              <span className="contact-detail-icon">
+                <Mail size={22} />
+              </span>
+              <div>
+                <h2>Email</h2>
+                <a href={`mailto:${email}`}>{email}</a>
+              </div>
+            </div>
+            <div className="contact-detail">
+              <span className="contact-detail-icon">
+                <MapPin size={22} />
+              </span>
+              <div>
+                <h2>Visit us in Kathwada</h2>
+                <address>{address}</address>
+                <a
+                  className="text-link"
+                  href={mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open in Google Maps
+                </a>
+                <p>Please call before visiting.</p>
+              </div>
             </div>
           </div>
-          <RequirementBuilder
-            itemOptions={catalogueProducts.map((p) => ({
-              slug: p.slug,
-              name: p.name,
-              variant: p.variant,
-            }))}
-            categoryOptions={catalogueCategories.map((c) => ({
-              slug: c.slug,
-              name: c.name,
-            }))}
-          />
+          <div className="contact-map">
+            <iframe
+              src={mapEmbedUrl}
+              title="Gelsons Power Solutions location at Gopal Charan Industrial Globe, Kathwada, Ahmedabad"
+              width="640"
+              height="480"
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <div>
+              <span>
+                <MapPin size={17} /> Gopal Charan Industrial Globe, Road No. 5
+              </span>
+              <a href={mapUrl} target="_blank" rel="noopener noreferrer">
+                Get directions
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="optional-planner-section">
+        <div className="wrap">
+          <details className="optional-planner">
+            <summary>
+              Prepare a call brief{" "}
+              <span>Optional tool. Your entries stay in your browser.</span>
+            </summary>
+            <RequirementBuilder
+              itemOptions={catalogueProducts.map((p) => ({
+                slug: p.slug,
+                name: p.name,
+                variant: p.variant,
+              }))}
+              categoryOptions={catalogueCategories.map((c) => ({
+                slug: c.slug,
+                name: c.name,
+              }))}
+            />
+          </details>
         </div>
       </section>
     </>

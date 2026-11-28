@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { SectionLabel, ProductGrid, Faq, CTA } from "@/components/site";
 import { homeFaqs, services, phone } from "@/lib/content";
+import { ClientShowcase } from "@/components/client-portfolio";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
@@ -128,6 +129,7 @@ export default function Home() {
           <ProductGrid />
         </div>
       </section>
+      <ClientShowcase />
       <section className="service-section section">
         <div className="wrap service-layout">
           <div>
@@ -212,36 +214,6 @@ export default function Home() {
             <Link prefetch={false} href="/about/" className="text-link">
               Get to know our company
             </Link>
-          </div>
-        </div>
-      </section>
-      <section className="industries">
-        <div className="wrap">
-          <SectionLabel>WHERE CONTINUITY MATTERS</SectionLabel>
-          <div className="industry-heading">
-            <h2>
-              For the work
-              <br />
-              that can’t wait.
-            </h2>
-            <p>
-              Discuss power requirements for your office, facility or operation.
-            </p>
-          </div>
-          <div className="industry-list">
-            {[
-              "Corporate offices",
-              "Banking",
-              "Manufacturing",
-              "Pharma & laboratories",
-              "Healthcare",
-              "Education",
-            ].map((n, i) => (
-              <span key={n}>
-                <small>0{i + 1}</small>
-                {n}
-              </span>
-            ))}
           </div>
         </div>
       </section>

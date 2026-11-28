@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Phone, Zap } from "lucide-react";
-import { categories, phone, address, mapUrl } from "@/lib/content";
+import { categories, phone, address, mapUrl, email } from "@/lib/content";
+import { WhatsAppLink } from "./whatsapp-link";
 import { MobileNav } from "./mobile-nav";
 import { ProductMenu } from "./product-menu";
 import { SearchTrigger } from "./search-trigger";
@@ -39,6 +40,9 @@ export function Header() {
           <Link prefetch={false} href="/about/">
             About us
           </Link>
+          <Link prefetch={false} href="/our-clients/">
+            Our clients
+          </Link>
           <Link prefetch={false} href="/resources/">
             Resources
           </Link>
@@ -48,13 +52,9 @@ export function Header() {
         </nav>
         <div className="header-actions">
           <SearchTrigger className="header-search-btn" label="Search" />
-          <Link
-            prefetch={false}
-            href="/contact/"
-            className="button small nav-cta"
-          >
-            Discuss your requirement
-          </Link>
+          <a href={phone.href} className="button small nav-cta">
+            <Phone size={16} /> {phone.display}
+          </a>
         </div>
         <MobileNav groups={menuGroups} />
       </div>
@@ -83,6 +83,8 @@ export function Footer() {
             <a href={mapUrl} target="_blank" rel="noreferrer">
               Get directions
             </a>
+            <a href={`mailto:${email}`}>{email}</a>
+            <WhatsAppLink />
           </div>
           <div>
             <span className="eyebrow">SOLUTIONS</span>
@@ -102,6 +104,9 @@ export function Footer() {
             </Link>
             <Link prefetch={false} href="/services/">
               Service & maintenance
+            </Link>
+            <Link prefetch={false} href="/our-clients/">
+              Our clients
             </Link>
             <Link prefetch={false} href="/resources/">
               Buying guides
@@ -275,10 +280,8 @@ export function PageIntro({
   description: string;
 }) {
   return (
-    <section className="page-intro">
+    <section className="page-intro compact-intro" aria-label={label}>
       <div className="wrap">
-        <Breadcrumbs items={[{ name: label }]} />
-        <SectionLabel>{label.toUpperCase()}</SectionLabel>
         <h1>{title}</h1>
         <p className="intro-copy">{description}</p>
       </div>

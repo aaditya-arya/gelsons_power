@@ -11,7 +11,7 @@ export default function About() {
     <>
       <PageIntro
         label="About us"
-        title="Built around the power you need."
+        title="About Gelsons Power Solutions."
         description="We are Gelsons Power Solutions. An Ahmedabad-based business bringing together backup power, voltage protection and support."
       />
       <section className="section compact-top">
