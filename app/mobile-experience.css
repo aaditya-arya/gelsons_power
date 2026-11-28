@@ -11,7 +11,7 @@
 .detail-shortcuts a { font-size: .9375rem; color: #24547b; text-decoration: underline; text-underline-offset: 4px; display: inline-flex; align-items: center; min-height: 44px; }
 #product-specifications, #family-products { scroll-margin-top: calc(var(--header-height) + 16px); }
 .category-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
-.mobile-contact-bar, .mobile-home-shortcuts, .hero-equipment, .pagination-ellipsis,
+.mobile-contact-bar, .mobile-home-shortcuts, .pagination-ellipsis,
 .catalogue-pagination > .pagination-directions { display: none; }
 .help-card .whatsapp-link { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; margin-top: auto; font-size: 1rem; font-weight: 600; color: #09683b; }
 .help-card .whatsapp-link svg { width: 20px; height: 20px; flex-shrink: 0; }
@@ -46,11 +46,6 @@
   .mobile-nav nav { padding-inline: 16px; }
   .hero-grid { display: block; }
   .hero-visual { display: none; }
-  .hero-equipment { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
-  .hero-equipment > a { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 12px; border: 1px solid #dce4eb; border-radius: 12px; background: #fff; min-width: 0; }
-  .hero-equipment img { width: 100%; height: 112px; object-fit: contain; }
-  .hero-equipment span { font-size: .9375rem; font-weight: 650; line-height: 1.4; color: #234a6d; }
-  .hero-equipment > a:active { background: #f2f6fa; }
   .mobile-nav-backdrop { top: var(--header-height); }
   .mobile-contact-bar {
     position: fixed; inset: auto 0 0; z-index: 49;
@@ -215,7 +210,7 @@
   .blog-content > .blog-mobile-contents summary { min-height: 48px; }
 }
 @media (max-width: 600px) {
-  /* Recognisable equipment in the first screen, with compact paths into the range. */
+  /* Compact paths into the range; homepage photography is styled in home-hero.css. */
   main > .hero { padding-top: calc(var(--header-height) + 22px); padding-bottom: 22px; }
   .hero-grid { display: block; }
   .hero-copy { padding: 0; }
@@ -224,8 +219,6 @@
   .hero h1 { font-size: clamp(2.3rem, 10.2vw, 2.9rem); line-height: 1.06; margin-bottom: 15px; }
   .hero-copy > p { font-size: 1rem; line-height: 1.65; max-width: 40ch; }
   .hero-copy > .hero-reassurance { display: none; }
-  .hero-equipment { margin-block: 12px 16px; }
-  .hero-equipment img { height: 96px; }
   .mobile-home-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
   .hero-copy .mobile-home-shortcuts { margin-top: 16px; }
   .mobile-home-shortcuts > a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px; background: #fff; border: 1px solid #cbd8e2; border-radius: 9px; color: #174d79; font-size: .9375rem; font-weight: 650; line-height: 1.4; }

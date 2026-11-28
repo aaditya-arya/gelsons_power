@@ -58,7 +58,8 @@ Follow [DEPLOY-RENDER.md](DEPLOY-RENDER.md). Use **New > Blueprint** with this r
 - `app/globals.css`: responsive styles and self-hosted fonts.
 - `app/refinements.css`: larger typography, responsive catalogue/sidebar, loading and motion.
 - `app/experience-polish.css`: transparent-to-white header, rotating search hints, linked service cards and white footer, including mobile layouts and reduced-motion support.
-- `app/mobile-experience.css`: compact phone layouts, UPS/inverter imagery in the mobile hero, two-column solution tiles, horizontal catalogue cards, smaller product galleries, touch targets and safe-area spacing. The homepage client strip uses compact logos without sector controls or badges; the full client directory retains its filters.
+- `app/mobile-experience.css`: compact phone layouts, two-column solution tiles, horizontal catalogue cards, smaller product galleries, touch targets and safe-area spacing. The homepage client strip uses compact logos without sector controls or badges; the full client directory retains its filters.
+- `app/home-hero.css`: full-width photographic homepage background, text contrast and responsive composition. The locally hosted Pexels photograph has separate 2400px and 960px WebP files; attribution and license are recorded in `asset-sources.json`. It is illustrative stock photography, not a Gelsons facility photo.
 - `components/mobile-contact-bar.tsx`: persistent mobile Call/WhatsApp actions, hidden while the menu or an input is active. Individual product enquiries include the product name in the WhatsApp message.
 - `components/catalogue-sidebar.tsx`: category navigation on desktop and phones.
 - `lib/catalogue-pagination.ts`: 12 listings per page and crawlable page URLs.

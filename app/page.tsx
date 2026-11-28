@@ -22,28 +22,21 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <section className="hero">
+      <section className="hero hero-with-background">
+        <picture className="hero-background" aria-hidden="true">
+          <source media="(max-width: 800px)" srcSet="/images/power-infrastructure-hero-mobile.webp" />
+          <img src="/images/power-infrastructure-hero.webp" alt="" width="2400" height="1597" fetchPriority="high" />
+        </picture>
         <div className="wrap hero-grid">
           <div className="hero-copy">
             <div className="hero-kicker">
-              <span className="status-dot" />
-              AHMEDABAD, GUJARAT <span className="kicker-divider" /> EST. 2021
+              UPS · BATTERIES · INVERTERS
             </div>
             <h1>
               Power on.
               <br />
               <span>Business on.</span>
             </h1>
-            <nav className="hero-equipment" aria-label="Explore our power equipment">
-              <Link prefetch={false} href="/catalogue/online-ups/">
-                <img src="/images/catalogue/5aa612c2e517bce4.webp" alt="Online UPS power backup unit" width="429" height="500" />
-                <span>Online UPS</span>
-              </Link>
-              <Link prefetch={false} href="/products/inverters/">
-                <img src="/images/catalogue/6165a31dda82acb9.webp" alt="Microtek inverter for power backup" width="500" height="287" />
-                <span>Inverters</span>
-              </Link>
-            </nav>
             <p>
               UPS, batteries, inverters and repairs in Ahmedabad. Tell us what
               you need to keep running. We’ll help you find the right next step.
@@ -60,39 +53,6 @@ export default function Home() {
               <Link prefetch={false} href="/services/"><Settings2 size={19} aria-hidden="true" /> UPS services</Link>
             </nav>
           </div>
-          <div className="hero-visual">
-            <div className="photo-label">
-              <span />
-              THE POWER BEHIND YOUR EVERYDAY
-            </div>
-            <img
-              className="hero-photo"
-              src="/images/battery-installation.jpg"
-              alt="UPS equipment and battery rack at Gelsons Power Solutions in Ahmedabad"
-              width="900"
-              height="1100"
-              fetchPriority="high"
-            />
-            <div className="hero-photo-shade" />
-            <span className="visual-index">01 / POWER CONTINUITY</span>
-            <div className="hero-caption">
-              <span className="hero-caption-icon">
-                <Zap size={29} fill="currentColor" />
-              </span>
-              <span>
-                Ready for
-                <br />
-                <strong>what’s next.</strong>
-              </span>
-            </div>
-            <div className="vertical-text">
-              GELSONS POWER SOLUTIONS — AHMEDABAD
-            </div>
-          </div>
-        </div>
-        <div className="wrap hero-bottom">
-          <span>SUPPLY. PROTECT. MAINTAIN.</span>
-          <a href="#solutions">Discover what powers us</a>
         </div>
       </section>
       <div className="capability-strip">

@@ -17,6 +17,7 @@ import "./refinements.css";
 import "./official-updates.css";
 import "./experience-polish.css";
 import "./mobile-experience.css";
+import "./home-hero.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,

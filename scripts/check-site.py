@@ -77,7 +77,8 @@ def check_page(path):
   showcase=html.split('class="client-showcase"',1)[1].split('</section>',1)[0]
   assert 'client-sector-tag' not in showcase and 'client-sector-filters' not in showcase,'Homepage client strip should show logos without sector controls or badges'
   assert 'View the complete client portfolio' not in showcase,'Client portfolio link should be concise'
-  assert 'class="hero-equipment"' in html and 'alt="Online UPS power backup unit"' in html and 'alt="Microtek inverter for power backup"' in html,'Mobile hero needs recognisable equipment imagery'
+  assert 'class="hero hero-with-background"' in html and 'class="hero-background"' in html and '/images/power-infrastructure-hero-mobile.webp' in html,'Homepage needs a responsive photographic hero background'
+  assert 'class="hero-equipment"' not in html,'Small equipment tiles should not replace the hero background'
   assert 'Say hi on WhatsApp' not in html and 'Start with a hi on WhatsApp' not in html,'Repeated homepage WhatsApp prompts remain'
   assert 'class="cta-actions"' in html and 'Message on WhatsApp' in html,'Help choosing section needs a clear WhatsApp action'
   assert '<span>Call us</span>' in html,'Mobile call label should be Call us'

@@ -2032,5 +2032,21 @@
     "file": "clients/pandit-deendayal-petroleum-university.webp",
     "source": "https://gelsonspower.com/assets/img/clients/client-21.jpeg",
     "context": "Client relationship listed at https://gelsonspower.com/our-clients; original logo: https://gelsonspower.com/assets/img/clients/client-21.jpg"
+  },
+  {
+    "file": "power-infrastructure-hero.webp",
+    "source": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&fm=webp&w=2400&q=82",
+    "page": "https://www.pexels.com/photo/server-racks-on-data-center-5480781/",
+    "photographer": "Brett Sayles",
+    "license": "https://www.pexels.com/license/",
+    "context": "Illustrative stock infrastructure photograph for the homepage background; not a photograph of Gelsons premises. Original resolution 6048 x 4024; locally hosted 2400px WebP derivative."
+  },
+  {
+    "file": "power-infrastructure-hero-mobile.webp",
+    "source": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&fm=webp&w=960&q=82",
+    "page": "https://www.pexels.com/photo/server-racks-on-data-center-5480781/",
+    "photographer": "Brett Sayles",
+    "license": "https://www.pexels.com/license/",
+    "context": "960px mobile version of the illustrative homepage background, selected with the picture element."
   }
 ]
