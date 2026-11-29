@@ -18,7 +18,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, #071d324d 0%, #071d3226 43%, #071d3200 100%);
+  background: linear-gradient(180deg, #071d32ed 0, #071d32b8 88px, #071d3200 180px), linear-gradient(90deg, #071d324d 0%, #071d3226 43%, #071d3200 100%);
 }
 .hero-with-background .hero-grid { display: block; }
 .hero-with-background .hero-copy { max-width: 610px; padding: 0; }
