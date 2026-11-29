@@ -41,6 +41,7 @@ export function CatalogueBrowser({
   const [sort, setSort] = useState("original");
   const [searchHighlighted, setSearchHighlighted] = useState(false);
   const [isUpdating, setIsUpdating] = useState(false);
+  const [searchFocused, setSearchFocused] = useState(false);
 
   const searchBoxRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
@@ -49,15 +50,37 @@ export function CatalogueBrowser({
   const updateTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const highlightTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  const alignSearchToTop = useCallback((smooth = false) => {
+    const target = searchInputRef.current?.closest("label");
+    if (!target) return;
+    const headerHeight = document.querySelector("header")?.getBoundingClientRect().height || 0;
+    const viewportOffset = window.visualViewport?.offsetTop || 0;
+    const top = Math.max(0, window.scrollY + target.getBoundingClientRect().top - headerHeight - viewportOffset - 8);
+    if (Math.abs(top - window.scrollY) < 3) return;
+    window.scrollTo({ top, behavior: smooth && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "instant" });
+  }, []);
+
+  useEffect(() => {
+    const realign = () => {
+      if (document.activeElement === searchInputRef.current) alignSearchToTop();
+    };
+    window.visualViewport?.addEventListener("resize", realign);
+    window.addEventListener("resize", realign);
+    return () => {
+      window.visualViewport?.removeEventListener("resize", realign);
+      window.removeEventListener("resize", realign);
+    };
+  }, [alignSearchToTop]);
+
   const scrollToSearch = useCallback(() => {
     const target = searchBoxRef.current;
     if (!target) return;
     searchInputRef.current?.focus({ preventScroll: true });
-    target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
+    alignSearchToTop(true);
     setSearchHighlighted(true);
     if (highlightTimer.current) clearTimeout(highlightTimer.current);
     highlightTimer.current = setTimeout(() => setSearchHighlighted(false), 1400);
-  }, []);
+  }, [alignSearchToTop]);
 
   useEffect(() => {
     if (window.location.hash === "#catalogue-search") {
@@ -150,7 +173,7 @@ export function CatalogueBrowser({
   }
 
   return (
-    <div className="catalogue-browser" id="catalogue-results">
+    <div className="catalogue-browser" id="catalogue-results" data-search-focused={searchFocused}>
       <div className="catalogue-toolbar">
         <div>
           <span className="eyebrow">PRODUCT & SERVICE CATALOGUE</span>
@@ -189,7 +212,17 @@ export function CatalogueBrowser({
             spellCheck={false}
             enterKeyHint="search"
             value={query}
-            onChange={(e) => changeFilter(() => setQuery(e.target.value))}
+            onFocus={() => {
+              setSearchFocused(true);
+              if (filterRef.current) filterRef.current.open = false;
+              if (categoryRef.current) categoryRef.current.open = false;
+              requestAnimationFrame(() => alignSearchToTop(true));
+            }}
+            onBlur={() => setSearchFocused(false)}
+            onChange={(e) => {
+              changeFilter(() => setQuery(e.target.value));
+              requestAnimationFrame(() => alignSearchToTop());
+            }}
             placeholder="Search UPS, batteries, brands…"
             onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
           />

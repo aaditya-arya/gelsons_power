@@ -1,4 +1,4 @@
-/* Full-bleed photography, with responsive image files and readable foreground copy. */
+/* Generated power-equipment backgrounds share a quiet left side for stable, legible copy. */
 .hero.hero-with-background {
   position: relative;
   isolation: isolate;
@@ -10,31 +10,36 @@
   background: #10283f;
 }
 .hero-background { position: absolute; inset: 0; z-index: -2; display: block; }
-.hero-background > img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.hero-slide { position: absolute; inset: 0; display: block; opacity: 0; transition: opacity 1.2s ease; }
+.hero-slide[data-active="true"] { opacity: 1; }
+.hero-background img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-with-background::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, #071d32ed 0%, #0b233bd9 38%, #0b233b59 100%);
+  background: linear-gradient(90deg, #071d324d 0%, #071d3226 43%, #071d3200 100%);
 }
 .hero-with-background .hero-grid { display: block; }
 .hero-with-background .hero-copy { max-width: 610px; padding: 0; }
-.hero-with-background .hero-kicker { display: block; font-size: .875rem; color: #dfebf7; letter-spacing: .12em; margin-bottom: 22px; }
+.hero-with-background .hero-kicker { display: block; font-size: 1rem; color: #fff; letter-spacing: .07em; margin-bottom: 22px; }
 .hero-with-background h1 { color: #fff; }
-.hero-with-background h1 > span { color: #d5e6fa; }
-.hero-with-background .hero-copy > p { color: #edf2f7; max-width: 43ch; }
+.hero-with-background h1 > span { color: #fff; }
+.hero-with-background .hero-copy > p { color: #fff; max-width: 43ch; }
 .hero-with-background .hero-explore { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
 .hero-with-background .hero-reassurance { color: #d5e1ed; }
 body:has(.hero-with-background) .header[data-scrolled="false"] .nav > .brand { background: #fff; border-radius: 8px; padding: 5px 8px; }
 body:has(.hero-with-background) .header[data-scrolled="false"]:not(:has(.product-nav-menu[open], .mobile-menu-toggle[aria-expanded="true"])) .desktop-nav > a,
 body:has(.hero-with-background) .header[data-scrolled="false"]:not(:has(.product-nav-menu[open], .mobile-menu-toggle[aria-expanded="true"])) .product-nav-menu > summary { color: #fff; }
+@media (max-width: 1100px) and (min-width: 801px) {
+  .hero-with-background::before { background: linear-gradient(90deg, #071d32e0 0%, #071d32bf 72%, #071d3280 100%); }
+}
 @media (max-width: 800px) {
   .hero.hero-with-background { min-height: clamp(450px, 68svh, 560px); padding-block: calc(var(--header-height) + 30px) 36px; }
-  .hero-background > img { object-position: 40% center; }
-  .hero-with-background::before { background: linear-gradient(180deg, #071d32c7 0%, #0b233bc2 48%, #071d32ed 100%); }
+  .hero-background img { object-position: 77% center; }
+  .hero-with-background::before { background: linear-gradient(90deg, #071d32e0 0%, #071d32c7 55%, #071d32b8 100%); }
   .hero-with-background .hero-copy { max-width: 560px; }
-  .hero-with-background .hero-kicker { margin-bottom: 18px; font-size: .875rem; line-height: 1.5; }
+  .hero-with-background .hero-kicker { margin-bottom: 18px; font-size: 1rem; line-height: 1.5; }
   .hero-with-background h1 { font-size: clamp(2.5rem, 10.8vw, 3.25rem); line-height: 1.07; margin-bottom: 18px; }
   .hero-with-background .hero-copy > p { font-size: 1rem; line-height: 1.7; }
   .hero-with-background .mobile-home-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 22px; }
@@ -42,7 +47,9 @@ body:has(.hero-with-background) .header[data-scrolled="false"]:not(:has(.product
   .hero-with-background .mobile-home-shortcuts > a:last-child { background: #ffffff0d; color: #fff; border-color: #ffffff91; }
   .hero-with-background .hero-actions, .hero-with-background .hero-explore,
   .hero-with-background .hero-copy > .hero-reassurance { display: none; }
+  body:has(.hero-with-background) .header[data-scrolled="false"] .nav > .brand { padding: 3px 6px; }
 }
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } }
 @media (max-width: 360px) {
   .hero-with-background .mobile-home-shortcuts > a { font-size: .875rem; gap: 6px; }
 }

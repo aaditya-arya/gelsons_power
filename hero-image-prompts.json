@@ -1,0 +1,34 @@
+{
+  "method": "Built-in image_gen",
+  "date": "2026-11-29",
+  "context": "Illustrative generated power equipment backgrounds; not photographs of Gelsons premises or specific supplied models.",
+  "assets": [
+    {
+      "scene": "ups",
+      "files": [
+        "public/images/hero/ups.webp",
+        "public/images/hero/ups-mobile.webp"
+      ],
+      "generatedFile": "exec-4a89ad32-7937-4e28-92c5-bc8b8d846c67.png",
+      "prompt": "Use case: ads-marketing. Create a premium photorealistic website hero BACKGROUND for Gelsons Power Solutions, a UPS and inverter supplier in Ahmedabad. Wide landscape 16:9, 2400x1350 or larger. Subject: real-looking modern unbranded industrial online UPS cabinets, two upright charcoal gray tower units with small blue LCD panels and vented lower fronts, professionally installed in a clean electrical equipment room. Equipment on RIGHT HALF, sharply detailed; LEFT HALF simple deep navy wall, calm darker negative space for white web heading that will be added in HTML. Subtle daylight, brushed metal, restrained blue and warm white accents, credible high-end commercial product photography. No computer servers, no network racks, no wires crossing scene, no people, no text, no letters, no logos, no watermark, no collages. Equipment visibly recognizable as power backup UPS, not data processing servers. Keep the room and equipment believable, no futuristic fantasy."
+    },
+    {
+      "scene": "inverter",
+      "files": [
+        "public/images/hero/inverter.webp",
+        "public/images/hero/inverter-mobile.webp"
+      ],
+      "generatedFile": "exec-e32be870-4ef8-4b98-abf8-f1930e917e4e.png",
+      "prompt": "Use case: ads-marketing. Create a premium photorealistic website hero BACKGROUND for a UPS/inverter and battery business. Wide landscape 16:9, 2400x1350 or larger. Subject: neatly arranged unbranded home/business sine wave inverter with dark gray housing and subtle LCD, beside two clean tall sealed tubular battery cases with covered terminals in an orderly installation. Subject placed on RIGHT HALF, hero product scale, foreground crisp. LEFT HALF uncluttered deep navy-blue interior wall with soft shadow, reserved for white HTML heading and paragraph. Natural commercial product lighting, sophisticated believable Indian power-backup installation context, gray metal and clean white battery cases. No server racks, no people, no exposed unsafe battery terminals, no text, no logos, no watermark, no collage, no solar panels taking over frame. Realistic professional power equipment photography, no fanciful technology."
+    },
+    {
+      "scene": "service",
+      "files": [
+        "public/images/hero/service.webp",
+        "public/images/hero/service-mobile.webp"
+      ],
+      "generatedFile": "exec-20593b9f-7bc7-46f3-8643-d733af0b142f.png",
+      "prompt": "Use case: ads-marketing. Create a premium photorealistic website hero BACKGROUND for a UPS service and power-protection business. Wide landscape 16:9, 2400x1350 or larger. Subject on RIGHT HALF: a clean unbranded three-phase servo voltage stabilizer cabinet and a compact UPS tower in a tidy electrical maintenance workshop; subtle hand-held testing instrument resting safely on a bench, closed cabinet doors, no people. LEFT HALF an unobtrusive dark navy workshop wall with very low visual clutter reserved for white HTML web copy. Beautiful realistic product surfaces, controlled soft industrial lighting, confident understated premium look consistent with dark navy electrical backup equipment photography. No generic computer server racks, no text, no digits, no logos, no watermark, no collage, no invented glowing cables, no exposed live conductors."
+    }
+  ]
+}

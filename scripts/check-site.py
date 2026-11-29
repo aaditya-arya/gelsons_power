@@ -13,6 +13,7 @@ PATHS += ['/products/'+x+'/' for x in ['online-ups','ups-inverter-batteries','se
 PATHS += ['/resources/'+x+'/' for x in ['choosing-a-ups','battery-replacement-checklist','ups-vs-voltage-stabilizer']]
 CATALOGUE=json.loads((Path(__file__).resolve().parents[1]/'lib/catalogue.json').read_text(encoding='utf-8'))
 BLOG=json.loads((Path(__file__).resolve().parents[1]/'lib/blog-posts.json').read_text(encoding='utf-8'))
+CLIENTS=json.loads((Path(__file__).resolve().parents[1]/'lib/official-clients.json').read_text(encoding='utf-8'))
 PATHS += ['/blog/']+['/blog/'+post['slug']+'/' for post in BLOG]
 PATHS += ['/catalogue/']+['/catalogue/'+c['slug']+'/' for c in CATALOGUE['categories']]+['/product/'+p['slug']+'/' for p in CATALOGUE['products']]
 COLLECTIONS=[('/catalogue/',len(CATALOGUE['products']))]+[('/catalogue/'+c['slug']+'/',len(c['productIds'])) for c in CATALOGUE['categories']]
@@ -39,6 +40,19 @@ class Page(HTMLParser):
  def handle_endtag(self,tag):
   if tag=='title':self.in_title=False
   if tag=='script' and self.schema:self.schemas.append(json.loads(self.schema_text));self.schema=False
+class SectorRows(HTMLParser):
+ def __init__(self):super().__init__();self.rows={};self.sector=None;self.depth=0
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=='div' and a.get('data-sector'):
+   assert self.sector is None,'Nested client sector row'
+   self.sector=a['data-sector'];self.rows[self.sector]=set();self.depth=1
+  elif self.sector and tag=='div':self.depth+=1
+  if self.sector and tag=='img':self.rows[self.sector].add(a['src'])
+ def handle_endtag(self,tag):
+  if self.sector and tag=='div':
+   self.depth-=1
+   if self.depth==0:self.sector=None
 def get(path):
  with urllib.request.urlopen(BASE+path,timeout=90) as r:return r.status,r.read().decode('utf-8')
 def check_page(path):
@@ -76,8 +90,16 @@ def check_page(path):
   assert 'client-motion-toggle' not in html,'Client pause control remains'
   showcase=html.split('class="client-showcase"',1)[1].split('</section>',1)[0]
   assert 'client-sector-tag' not in showcase and 'client-sector-filters' not in showcase,'Homepage client strip should show logos without sector controls or badges'
-  assert 'View the complete client portfolio' not in showcase,'Client portfolio link should be concise'
-  assert 'class="hero hero-with-background"' in html and 'class="hero-background"' in html and '/images/power-infrastructure-hero-mobile.webp' in html,'Homepage needs a responsive photographic hero background'
+  assert '/our-clients/' not in showcase,'Homepage client portfolio button should be removed'
+  assert 'Powering businesses across</h2>' in showcase,'Sector heading should lead directly into labelled logo rows'
+  sectors=SectorRows();sectors.feed(showcase)
+  assert set(sectors.rows)=={s['id'] for s in CLIENTS['sectors']},'Every client sector needs its own row'
+  for sector in CLIENTS['sectors']:
+   assert sectors.rows[sector['id']]=={c['src'] for c in CLIENTS['clients'] if c['sector']==sector['id']},('Clients mixed between sectors',sector['id'])
+  assert html.count('<picture class="hero-slide"')==3,'Homepage needs three generated background scenes'
+  for scene in ['ups','inverter','service']:
+   assert '/images/hero/'+scene+'.webp' in html and '/images/hero/'+scene+'-mobile.webp' in html,('Responsive hero scene missing',scene)
+  assert 'Need a UPS, a replacement battery or help with a power problem?' in html,'Original hero introduction should be restored'
   assert 'class="hero-equipment"' not in html,'Small equipment tiles should not replace the hero background'
   assert 'Say hi on WhatsApp' not in html and 'Start with a hi on WhatsApp' not in html,'Repeated homepage WhatsApp prompts remain'
   assert 'class="cta-actions"' in html and 'Message on WhatsApp' in html,'Help choosing section needs a clear WhatsApp action'

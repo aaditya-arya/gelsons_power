@@ -2048,5 +2048,47 @@
     "photographer": "Brett Sayles",
     "license": "https://www.pexels.com/license/",
     "context": "960px mobile version of the illustrative homepage background, selected with the picture element."
+  },
+  {
+    "file": "hero/ups.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-4a89ad32-7937-4e28-92c5-bc8b8d846c67.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 1672px width."
+  },
+  {
+    "file": "hero/ups-mobile.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-4a89ad32-7937-4e28-92c5-bc8b8d846c67.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 960px width."
+  },
+  {
+    "file": "hero/inverter.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-e32be870-4ef8-4b98-abf8-f1930e917e4e.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 1672px width."
+  },
+  {
+    "file": "hero/inverter-mobile.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-e32be870-4ef8-4b98-abf8-f1930e917e4e.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 960px width."
+  },
+  {
+    "file": "hero/service.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-20593b9f-7bc7-46f3-8643-d733af0b142f.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 1672px width."
+  },
+  {
+    "file": "hero/service-mobile.webp",
+    "source": "Built-in image_gen",
+    "generation": "exec-20593b9f-7bc7-46f3-8643-d733af0b142f.png",
+    "promptFile": "hero-image-prompts.json",
+    "context": "Illustrative generated power-equipment background; not a photograph of Gelsons premises or a specific supplied model. Optimized local WebP at 960px width."
   }
 ]

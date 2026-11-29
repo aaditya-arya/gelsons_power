@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { useState } from "react";
 import { BriefcaseBusiness, Landmark, Building2, Pill, HeartPulse, GraduationCap, LayoutGrid } from "lucide-react";
 import { clients, clientSectors, clientName, type Client } from "@/lib/clients";
@@ -73,33 +72,25 @@ function SectorFilters({
   );
 }
 export function ClientShowcase() {
-  const rows = [clients.filter((_, i) => i % 2 === 0), clients.filter((_, i) => i % 2 === 1)];
   return (
     <section
       className="client-showcase"
       aria-labelledby="client-showcase-title"
     >
       <div className="wrap client-showcase-heading">
-        <div>
-          <p className="eyebrow">OUR CLIENT PORTFOLIO</p>
-          <h2 id="client-showcase-title">
-            Powering businesses across six sectors.
-          </h2>
-        </div>
-        <div>
-          <p>
-            Corporate, banking, government, pharma, hospitals and education.
-          </p>
-        </div>
+        <h2 id="client-showcase-title">Powering businesses across</h2>
       </div>
-      <div className="client-marquee">
-        {rows.map((originalRow, index) => {
+      <div className="wrap client-sectors-grid">
+        {clientSectors.map((sector, index) => {
+          const originalRow = clients.filter((client) => client.sector === sector.id);
           const row = Array.from(
-            { length: Math.max(1, Math.ceil(24 / originalRow.length)) },
+            { length: Math.max(1, Math.ceil(6 / originalRow.length)) },
             () => originalRow,
           ).flat();
           return (
-            <div className="client-marquee-lane" key={index}>
+            <div className="client-sector-row" data-sector={sector.id} role="region" aria-labelledby={`client-sector-${sector.id}`} key={sector.id}>
+              <h3 id={`client-sector-${sector.id}`}>{sector.name}</h3>
+              <div className="client-marquee-lane">
               <div
                 className={`client-marquee-track${index ? " reverse" : ""}`}
                 style={{ animationDuration: `${row.length * 4}s` }}
@@ -107,7 +98,7 @@ export function ClientShowcase() {
                 <div
                   className="client-marquee-group"
                   role="list"
-                  aria-label={`Client logos, row ${index + 1}`}
+                  aria-label={`${sector.name} client logos`}
                 >
                   {row.map((client, i) => (
                     <ClientLogo
@@ -129,11 +120,11 @@ export function ClientShowcase() {
                   ))}
                 </div>
               </div>
+              </div>
             </div>
           );
         })}
       </div>
-      <div className="wrap client-showcase-footer"><Link prefetch={false} href="/our-clients/">Our clients</Link></div>
     </section>
   );
 }

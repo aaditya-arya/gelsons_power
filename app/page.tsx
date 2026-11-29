@@ -11,6 +11,7 @@ import {
 import { SectionLabel, ProductGrid, Faq, CTA } from "@/components/site";
 import { homeFaqs, services, phone } from "@/lib/content";
 import { ClientShowcase } from "@/components/client-portfolio";
+import { HeroBackground } from "@/components/hero-background";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
@@ -23,14 +24,11 @@ export default function Home() {
   return (
     <>
       <section className="hero hero-with-background">
-        <picture className="hero-background" aria-hidden="true">
-          <source media="(max-width: 800px)" srcSet="/images/power-infrastructure-hero-mobile.webp" />
-          <img src="/images/power-infrastructure-hero.webp" alt="" width="2400" height="1597" fetchPriority="high" />
-        </picture>
+        <HeroBackground />
         <div className="wrap hero-grid">
           <div className="hero-copy">
             <div className="hero-kicker">
-              UPS · BATTERIES · INVERTERS
+              AHMEDABAD, GUJARAT
             </div>
             <h1>
               Power on.
@@ -38,8 +36,9 @@ export default function Home() {
               <span>Business on.</span>
             </h1>
             <p>
-              UPS, batteries, inverters and repairs in Ahmedabad. Tell us what
-              you need to keep running. We’ll help you find the right next step.
+              Need a UPS, a replacement battery or help with a power problem?
+              Talk to Gelsons Power in Ahmedabad. We’ll help you find the right
+              equipment or service for your home or business.
             </p>
             <div className="hero-actions">
               <a href={phone.href} className="button">
